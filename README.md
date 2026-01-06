@@ -189,7 +189,7 @@ Après exécution, les fichiers sont générés dans `/outputs/`:
 
 ## 📜 Licence
 
-MIT License
+Allmine
 
 ## 👨‍💻 Auteur
 
