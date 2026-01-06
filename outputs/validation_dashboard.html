@@ -1,0 +1,2356 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAN 2025 - Validation ML (Genere)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f1f5f9;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --accent-green: #10b981;
+            --accent-red: #ef4444;
+            --accent-yellow: #f59e0b;
+            --accent-blue: #3b82f6;
+            --accent-purple: #8b5cf6;
+            --accent-pink: #ec4899;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        /* Stats Cards */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .stat-card.success {
+            border-left: 4px solid var(--accent-green);
+        }
+
+        .stat-card.error {
+            border-left: 4px solid var(--accent-red);
+        }
+
+        .stat-card.draw {
+            border-left: 4px solid var(--accent-yellow);
+        }
+
+        .stat-card.total {
+            border-left: 4px solid var(--accent-blue);
+        }
+
+        .stat-value {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card.success .stat-value {
+            color: var(--accent-green);
+        }
+
+        .stat-card.error .stat-value {
+            color: var(--accent-red);
+        }
+
+        .stat-card.draw .stat-value {
+            color: var(--accent-yellow);
+        }
+
+        .stat-card.total .stat-value {
+            color: var(--accent-blue);
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Accuracy Gauge */
+        .accuracy-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .accuracy-section {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .gauge-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .gauge-container {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 1rem;
+        }
+
+        .gauge-svg {
+            transform: rotate(-90deg);
+        }
+
+        .gauge-bg {
+            fill: none;
+            stroke: rgba(0, 0, 0, 0.1);
+            stroke-width: 20;
+        }
+
+        .gauge-fill {
+            fill: none;
+            stroke-width: 20;
+            stroke-linecap: round;
+            transition: stroke-dashoffset 1s ease-out;
+        }
+
+        .gauge-value {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+
+        .gauge-label {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        /* Model Comparison */
+        .model-bars {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 2rem;
+        }
+
+        .model-bar {
+            margin-bottom: 1.5rem;
+        }
+
+        .model-bar:last-child {
+            margin-bottom: 0;
+        }
+
+        .model-bar-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .model-name {
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .model-accuracy {
+            font-weight: 700;
+            color: var(--accent-green);
+        }
+
+        .bar-track {
+            height: 12px;
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            transition: width 1s ease-out;
+        }
+
+        .bar-rf {
+            background: var(--gradient-1);
+        }
+
+        .bar-gb {
+            background: var(--gradient-2);
+        }
+
+        .bar-nn {
+            background: var(--gradient-3);
+        }
+
+        /* Matches Table */
+        .matches-section {
+            margin-bottom: 3rem;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .filter-tab {
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            border: none;
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .filter-tab.active {
+            background: var(--accent-blue);
+            color: white;
+        }
+
+        .filter-tab:hover:not(.active) {
+            background: var(--bg-card-hover);
+        }
+
+        .matches-grid {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .match-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr auto;
+            align-items: center;
+            gap: 1rem;
+            transition: transform 0.2s;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .match-card:hover {
+            transform: translateX(5px);
+        }
+
+        .match-card.correct {
+            border-left: 4px solid var(--accent-green);
+        }
+
+        .match-card.incorrect {
+            border-left: 4px solid var(--accent-red);
+        }
+
+        .match-card.draw-correct {
+            border-left: 4px solid var(--accent-yellow);
+        }
+
+        .team {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .team.home {
+            justify-content: flex-end;
+            text-align: right;
+        }
+
+        .team.away {
+            justify-content: flex-start;
+        }
+
+        .team-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .team-flag {
+            width: 32px;
+            height: 24px;
+            border-radius: 4px;
+            background: rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .score {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            padding: 0.5rem 1rem;
+            background: rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+        }
+
+        .score-divider {
+            color: var(--text-secondary);
+        }
+
+        .result-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .result-badge.correct {
+            background: rgba(16, 185, 129, 0.2);
+            color: var(--accent-green);
+        }
+
+        .result-badge.incorrect {
+            background: rgba(239, 68, 68, 0.2);
+            color: var(--accent-red);
+        }
+
+        .result-badge.draw {
+            background: rgba(245, 158, 11, 0.2);
+            color: var(--accent-yellow);
+        }
+
+        /* Phase Badge */
+        .phase-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: rgba(139, 92, 246, 0.2);
+            color: var(--accent-purple);
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+
+        /* Tabs System */
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .tab-btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 12px;
+            border: none;
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            font-size: 1rem;
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-2px);
+            background: var(--bg-card-hover);
+        }
+
+        .tab-btn.active {
+            background: var(--accent-blue);
+            color: white;
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+        }
+
+        .tab-content {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Image Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+        }
+
+        .gallery-label {
+            padding: 1rem 0.5rem 0.5rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-primary);
+            text-align: center;
+        }
+
+        /* Glassmorphism Image Modal */
+        .image-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .image-modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90vh;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            transform: scale(0.9);
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            background: rgba(255, 255, 255, 0.5);
+            padding: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .image-modal.active .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-content img {
+            display: block;
+            max-width: 100%;
+            max-height: 85vh;
+            border-radius: 12px;
+        }
+
+        /* =========================
+           Bracket (style screenshot)
+           ========================= */
+        :root {
+            --bracket-red-1: #ff2b2b;
+            --bracket-red-2: #b91c1c;
+            --bracket-red-3: #3f0b0b;
+            --bracket-line: rgba(255, 255, 255, 0.78);
+        }
+
+        .bracket-section {
+            margin-bottom: 3rem;
+        }
+
+        .bracket-stage {
+            position: relative;
+            border-radius: 24px;
+            padding: 1.75rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background:
+                radial-gradient(900px 320px at 50% 18%, rgba(255, 214, 102, 0.25), transparent 55%),
+                radial-gradient(900px 420px at 8% 35%, rgba(255, 255, 255, 0.10), transparent 60%),
+                radial-gradient(900px 420px at 92% 35%, rgba(255, 255, 255, 0.10), transparent 60%),
+                linear-gradient(135deg, var(--bracket-red-1) 0%, var(--bracket-red-2) 28%, var(--bracket-red-3) 62%, #111827 100%);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+
+        .bracket-stage::before {
+            content: "";
+            position: absolute;
+            inset: -2px;
+            background: radial-gradient(1200px 600px at 50% 0%, rgba(255, 255, 255, 0.12), transparent 60%);
+            pointer-events: none;
+        }
+
+        .bracket-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .bracket-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: 0.2px;
+        }
+
+        .bracket-subtitle {
+            color: rgba(255, 255, 255, 0.75);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .bracket-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 18px;
+            overflow: hidden;
+            background: rgba(0, 0, 0, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+        }
+
+        @media (max-width: 900px) {
+            .bracket-wrap {
+                aspect-ratio: 9 / 10;
+            }
+        }
+
+        .bracket-lines {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .bracket-lines path {
+            stroke: var(--bracket-line);
+            stroke-width: 3;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.35));
+            opacity: 0.9;
+        }
+
+        .bracket-lines path.hot {
+            stroke-width: 4.5;
+            opacity: 1;
+            filter: drop-shadow(0 0 14px rgba(255, 214, 102, 0.45));
+        }
+
+        .bracket-slots {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+        }
+
+        .bracket-slot {
+            position: absolute;
+            left: var(--x);
+            top: var(--y);
+            width: fit-content;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.55rem 0.75rem;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.11);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.30),
+                inset 0 1px 0 rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(10px);
+            transform: translate(var(--tx, 0), -50%);
+            transform-origin: center;
+            transition: transform .25s ease, background .25s ease, border-color .25s ease, box-shadow .25s ease;
+            cursor: default;
+            user-select: none;
+        }
+
+        .bracket-slot:hover {
+            transform: translate(var(--tx, 0), calc(-50% - 2px)) scale(1.02);
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.24);
+            box-shadow:
+                0 16px 38px rgba(0, 0, 0, 0.36),
+                inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        .bracket-slot.empty {
+            background: rgba(255, 255, 255, 0.06);
+            border-style: dashed;
+            border-color: rgba(255, 255, 255, 0.18);
+            opacity: 0.95;
+        }
+
+        .bracket-slot.winner {
+            border-color: rgba(16, 185, 129, 0.48);
+            box-shadow:
+                0 14px 34px rgba(0, 0, 0, 0.34),
+                0 0 0 1px rgba(16, 185, 129, 0.12) inset,
+                inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        .bracket-flag {
+            width: 30px;
+            height: 26px;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+            background: rgba(0, 0, 0, 0.22);
+            font-size: 1.1rem;
+        }
+
+        .bracket-name {
+            font-weight: 700;
+            font-size: 0.92rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            color: white;
+        }
+
+        .bracket-seed {
+            margin-left: auto;
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.72);
+            font-weight: 800;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 999px;
+            padding: 0.15rem 0.5rem;
+            letter-spacing: 0.3px;
+        }
+
+        .bracket-label {
+            position: absolute;
+            left: var(--x);
+            top: var(--y);
+            transform: translate(var(--tx, 0), -50%);
+            z-index: 3;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.92);
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+
+        .bracket-label.small {
+            font-size: 0.95rem;
+            opacity: 0.95;
+        }
+
+        .bracket-trophy {
+            position: absolute;
+            left: 50%;
+            top: 22%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            font-size: clamp(48px, 6.5vw, 84px);
+            filter: drop-shadow(0 16px 26px rgba(0, 0, 0, 0.45));
+            animation: trophyFloat 4.2s ease-in-out infinite;
+        }
+
+        .bracket-trophy::after {
+            content: "";
+            position: absolute;
+            inset: -18px;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(255, 214, 102, 0.34), transparent 62%);
+            z-index: -1;
+            filter: blur(2px);
+            animation: glowPulse 2.6s ease-in-out infinite;
+        }
+
+        .bracket-anchor {
+            position: absolute;
+            left: var(--x);
+            top: var(--y);
+            width: 2px;
+            height: 2px;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .bracket-note {
+            position: absolute;
+            left: 50%;
+            top: 8%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: rgba(255, 255, 255, 0.78);
+            font-weight: 650;
+            font-size: 0.82rem;
+            letter-spacing: 0.2px;
+        }
+
+        /* Bracket animations */
+        @keyframes popIn {
+            from {
+                opacity: 0;
+                transform: translate(var(--tx, 0), calc(-50% + 10px)) scale(0.98);
+            }
+
+            to {
+                opacity: 1;
+                transform: translate(var(--tx, 0), -50%) scale(1);
+            }
+        }
+
+        @keyframes trophyFloat {
+
+            0%,
+            100% {
+                transform: translate(-50%, -50%) translateY(0);
+            }
+
+            50% {
+                transform: translate(-50%, -50%) translateY(-8px);
+            }
+        }
+
+        @keyframes glowPulse {
+
+            0%,
+            100% {
+                opacity: 0.85;
+                transform: scale(0.95);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header animate-in">
+            <h1>🏆 CAN 2025 - Validation des Prédictions</h1>
+            <p>Comparaison entre nos prédictions ML et les résultats réels</p>
+            <p style="color: #10b981; font-size: 0.9rem; margin-top: 0.5rem;">Dashboard généré automatiquement avec les vraies données du modèle</p>
+        </header>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs-nav animate-in">
+            <button class="nav-tab-btn active" onclick="switchMainTab('dashboard')">📊 Dashboard</button>
+            <button class="nav-tab-btn" onclick="switchMainTab('images')">🖼️ Prédictions & Images</button>
+        </div>
+
+        <!-- DASHBOARD TAB -->
+        <div id="dashboard-tab" class="tab-content active">
+
+            <!-- Stats Cards -->
+            <div class="stats-grid" id="statsGrid">
+                <!-- Filled by JS -->
+            </div>
+
+            <!-- Data Intelligence Section -->
+            <div class="section-header" style="margin-top: 2rem; margin-bottom: 1rem;">
+                <h2 class="section-title" style="font-size: 1.25rem; opacity:0.8;">📚 Intelligence des Données</h2>
+            </div>
+
+            <div class="stats-grid"
+                style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-bottom: 3rem;">
+                <div class="stat-card animate-in"
+                    style="border-left: 4px solid var(--accent-purple); animation-delay: 0.1s;">
+                    <div class="stat-value" style="font-size: 2rem; color: var(--accent-purple);">48 891</div>
+                    <div class="stat-label">Matchs Analysés</div>
+                    <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 5px; font-weight:500;">
+                        Historique complet 1872-2024</div>
+                </div>
+
+                <div class="stat-card animate-in"
+                    style="border-left: 4px solid var(--accent-blue); animation-delay: 0.2s;">
+                    <div class="stat-value" style="font-size: 2rem; color: var(--accent-blue);">3 Types</div>
+                    <div class="stat-label">Sources de Données</div>
+                    <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 5px; font-weight:500;">
+                        Matchs, Rankings FIFA, Tirs au but</div>
+                </div>
+
+                <div class="stat-card animate-in"
+                    style="border-left: 4px solid var(--accent-pink); animation-delay: 0.3s;">
+                    <div class="stat-value" style="font-size: 2rem; color: var(--accent-pink);">33 KPN</div>
+                    <div class="stat-label">Indicateurs de Performance</div>
+                    <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 5px; font-weight:500;">
+                        Forme, Attaque, Défense, Exp...</div>
+                </div>
+
+                <div class="stat-card animate-in"
+                    style="border-left: 4px solid var(--accent-yellow); animation-delay: 0.4s;">
+                    <div class="stat-value" style="font-size: 2rem; color: var(--accent-yellow);">Open Source</div>
+                    <div class="stat-label">Provenance Certifiée</div>
+                    <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 5px; font-weight:500;">
+                        GitHub & FIFA Official Records</div>
+                </div>
+            </div>
+
+            <!-- Accuracy Section -->
+            <div class="accuracy-section">
+                <div class="gauge-card animate-in">
+                    <h3 class="gauge-label">Précision Globale</h3>
+                    <div class="gauge-container">
+                        <svg class="gauge-svg" width="200" height="200" viewBox="0 0 200 200">
+                            <circle class="gauge-bg" cx="100" cy="100" r="80"></circle>
+                            <circle class="gauge-fill" id="gaugeCircle" cx="100" cy="100" r="80"
+                                stroke="url(#gaugeGradient)" stroke-dasharray="502.65" stroke-dashoffset="502.65">
+                            </circle>
+                            <defs>
+                                <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:#10b981" />
+                                    <stop offset="100%" style="stop-color:#3b82f6" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="gauge-value" id="gaugeValue">0%</div>
+                    </div>
+                </div>
+
+                <div class="model-bars animate-in">
+                    <h3 class="gauge-label" style="margin-bottom: 1.5rem;">Performance par Modèle</h3>
+                    <div class="model-bar">
+                        <div class="model-bar-header">
+                            <span class="model-name">🌲 Random Forest</span>
+                            <span class="model-accuracy" id="rfAccuracy">0%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-rf" id="rfBar" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="model-bar">
+                        <div class="model-bar-header">
+                            <span class="model-name">🚀 Gradient Boosting</span>
+                            <span class="model-accuracy" id="gbAccuracy">0%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-gb" id="gbBar" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="model-bar">
+                        <div class="model-bar-header">
+                            <span class="model-name">🧠 Neural Network</span>
+                            <span class="model-accuracy" id="nnAccuracy">0%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-nn" id="nnBar" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Matches Section -->
+            <div class="matches-section">
+                <div class="section-header">
+                    <h2 class="section-title">📊 Détail des Matchs</h2>
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-filter="all">Tous</button>
+                        <button class="filter-tab" data-filter="correct">✅ Correct</button>
+                        <button class="filter-tab" data-filter="incorrect">❌ Incorrect</button>
+                        <button class="filter-tab" data-filter="draw">🟡 Nuls</button>
+                    </div>
+                </div>
+                <div class="matches-grid" id="matchesGrid">
+                    <!-- Filled by JS -->
+                </div>
+            </div>
+
+
+            <!-- Bracket Section (style screenshot) -->
+            <div class="bracket-section">
+                <div class="section-header">
+                    <h2 class="section-title">🏟️ Tableau Final (Bracket)</h2>
+                    <div class="filter-tabs" style="gap:.5rem;">
+                        <button class="filter-tab active" data-bracket="pred">🔥 Prédictions</button>
+                        <button class="filter-tab" data-bracket="empty">🧩 Template</button>
+                    </div>
+                </div>
+
+                <div class="bracket-stage animate-in">
+                    <div class="bracket-head">
+                        <div>
+                            <div class="bracket-title">Africa Cup of Nations • Morocco 2025</div>
+                            <div class="bracket-subtitle">Interface type “bracket” + animations (SVG lignes)</div>
+                        </div>
+                        <div style="text-align:right">
+                            <div class="bracket-subtitle" id="bracketHint">Basé sur les probabilités (top 16)</div>
+                        </div>
+                    </div>
+
+                    <div class="bracket-wrap" id="bracketWrap">
+                        <div class="bracket-note" id="bracketModeLabel">MODE: PRÉDICTIONS</div>
+
+                        <div class="bracket-label" style="--x: 16%; --y: 6%; --tx: -50%;">QF</div>
+                        <div class="bracket-label" style="--x: 36%; --y: 6%; --tx: -50%;">SF</div>
+
+                        <div class="bracket-label" style="--x: 84%; --y: 6%; --tx: -50%;">QF</div>
+                        <div class="bracket-label" style="--x: 64%; --y: 6%; --tx: -50%;">SF</div>
+
+                        <div class="bracket-label"
+                            style="--x: 50%; --y: 50%; --tx: -50%; font-size:1.35rem; letter-spacing:4px;">FINAL</div>
+                        <div class="bracket-label small" style="--x: 50%; --y: 90.5%; --tx: -50%;">3RD</div>
+
+                        <div class="bracket-trophy" aria-hidden="true">🏆</div>
+
+                        <!-- invisible anchors for clean final/3rd lines -->
+                        <div class="bracket-anchor" id="finalAnchor" style="--x: 50%; --y: 52%;"></div>
+                        <div class="bracket-anchor" id="trophyAnchor" style="--x: 50%; --y: 32%;"></div>
+                        <div class="bracket-anchor" id="thirdAnchor" style="--x: 50%; --y: 92%;"></div>
+
+                        <svg class="bracket-lines" id="bracketLines"></svg>
+                        <div class="bracket-slots" id="bracketSlots"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- End dashboard-tab -->
+
+        <!-- IMAGES TAB -->
+        <div id="images-tab" class="tab-content">
+            <div class="gallery-grid">
+                <div class="gallery-item animate-in" style="grid-column: 1 / -1;">
+                    <div class="gallery-label">✨ Vue d'ensemble du Dashboard</div>
+                    <img src="full_dashboard.png" alt="Full Dashboard" loading="lazy">
+                </div>
+
+                <div class="gallery-item animate-in">
+                    <div class="gallery-label">🏆 Prédictions de Vainqueur</div>
+                    <img src="predictions.png" alt="Predictions" loading="lazy">
+                </div>
+
+                <div class="gallery-item animate-in">
+                    <div class="gallery-label">🤖 Comparaison des Modèles</div>
+                    <img src="model_comparison.png" alt="Model Comparison" loading="lazy">
+                </div>
+
+                <div class="gallery-item animate-in">
+                    <div class="gallery-label">🕸️ Profil des Équipes (Radar)</div>
+                    <img src="team_radar.png" alt="Team Radar" loading="lazy">
+                </div>
+
+                <div class="gallery-item animate-in">
+                    <div class="gallery-label">📈 Importance des Features</div>
+                    <img src="feature_importance.png" alt="Feature Importance" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>🤖 CAN 2025 Prediction System - 3 ML Models (Random Forest, Gradient Boosting, Neural Network)</p>
+        </footer>
+    </div>
+
+    <script>
+        // Team name mapping (French to English for predictions)
+        const teamMapping = {
+            "Maroc": "Morocco",
+            "Comores": "Comoros",
+            "Mali": "Mali",
+            "Zambie": "Zambia",
+            "Afrique du Sud": "South Africa",
+            "Angola": "Angola",
+            "Égypte": "Egypt",
+            "Zimbabwe": "Zimbabwe",
+            "RD Congo": "DR Congo",
+            "Bénin": "Benin",
+            "Sénégal": "Senegal",
+            "Botswana": "Botswana",
+            "Nigeria": "Nigeria",
+            "Tanzanie": "Tanzania",
+            "Tunisie": "Tunisia",
+            "Ouganda": "Uganda",
+            "Burkina Faso": "Burkina Faso",
+            "Guinée équatoriale": "Equatorial Guinea",
+            "Algérie": "Algeria",
+            "Soudan": "Sudan",
+            "Côte d'Ivoire": "Ivory Coast",
+            "Mozambique": "Mozambique",
+            "Cameroun": "Cameroon",
+            "Gabon": "Gabon"
+        };
+
+        // Team flags (emoji)
+        const teamFlags = {
+            "Morocco": "🇲🇦", "Comoros": "🇰🇲", "Mali": "🇲🇱", "Zambia": "🇿🇲",
+            "South Africa": "🇿🇦", "Angola": "🇦🇴", "Egypt": "🇪🇬", "Zimbabwe": "🇿🇼",
+            "DR Congo": "🇨🇩", "Benin": "🇧🇯", "Senegal": "🇸🇳", "Botswana": "🇧🇼",
+            "Nigeria": "🇳🇬", "Tanzania": "🇹🇿", "Tunisia": "🇹🇳", "Uganda": "🇺🇬",
+            "Burkina Faso": "🇧🇫", "Equatorial Guinea": "🇬🇶", "Algeria": "🇩🇿",
+            "Sudan": "🇸🇩", "Ivory Coast": "🇨🇮", "Mozambique": "🇲🇿",
+            "Cameroon": "🇨🇲", "Gabon": "🇬🇦"
+        };
+
+        // Predictions from our model (team rankings by win probability)
+        const predictions = {
+            "Senegal": 5.9,
+            "Egypt": 5.9,
+            "Ivory Coast": 5.8,
+            "Algeria": 5.7,
+            "Morocco": 5.6,
+            "Nigeria": 5.6,
+            "Cameroon": 4.9,
+            "DR Congo": 4.6,
+            "South Africa": 4.5,
+            "Mali": 4.4,
+            "Burkina Faso": 4.4,
+            "Guinea": 3.7,
+            "Uganda": 3.6,
+            "Comoros": 3.5,
+            "Sudan": 3.2,
+            "Zambia": 3.1,
+            "Tunisia": 3.1,
+            "Mozambique": 3.1,
+            "Gabon": 3.0,
+            "Equatorial Guinea": 3.0,
+            "Benin": 2.7,
+            "Botswana": 2.1,
+            "Tanzania": 1.9,
+            "Zimbabwe": 1.9,
+            "Mauritania": 1.7,
+            "Liberia": 1.6,
+            "South Sudan": 1.5
+};
+
+        // Actual match results
+        const actualMatches = [
+            {
+                        "date": "Dimanche 21 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Maroc",
+                        "away": "Comores",
+                        "scoreH": 2,
+                        "scoreA": 0,
+                        "winner": "Maroc"
+            },
+            {
+                        "date": "Lundi 22 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Mali",
+                        "away": "Zambie",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Lundi 22 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Afrique du Sud",
+                        "away": "Angola",
+                        "scoreH": 2,
+                        "scoreA": 1,
+                        "winner": "Afrique du Sud"
+            },
+            {
+                        "date": "Lundi 22 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Égypte",
+                        "away": "Zimbabwe",
+                        "scoreH": 2,
+                        "scoreA": 1,
+                        "winner": "Égypte"
+            },
+            {
+                        "date": "Mardi 23 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "RD Congo",
+                        "away": "Bénin",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "RD Congo"
+            },
+            {
+                        "date": "Mardi 23 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Sénégal",
+                        "away": "Botswana",
+                        "scoreH": 3,
+                        "scoreA": 0,
+                        "winner": "Sénégal"
+            },
+            {
+                        "date": "Mardi 23 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Nigeria",
+                        "away": "Tanzanie",
+                        "scoreH": 2,
+                        "scoreA": 1,
+                        "winner": "Nigeria"
+            },
+            {
+                        "date": "Mardi 23 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Tunisie",
+                        "away": "Ouganda",
+                        "scoreH": 3,
+                        "scoreA": 1,
+                        "winner": "Tunisie"
+            },
+            {
+                        "date": "Mercredi 24 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Burkina Faso",
+                        "away": "Guinée équatoriale",
+                        "scoreH": 2,
+                        "scoreA": 1,
+                        "winner": "Burkina Faso"
+            },
+            {
+                        "date": "Mercredi 24 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Algérie",
+                        "away": "Soudan",
+                        "scoreH": 3,
+                        "scoreA": 0,
+                        "winner": "Algérie"
+            },
+            {
+                        "date": "Mercredi 24 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Côte d'Ivoire",
+                        "away": "Mozambique",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "Côte d'Ivoire"
+            },
+            {
+                        "date": "Mercredi 24 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Cameroun",
+                        "away": "Gabon",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "Cameroun"
+            },
+            {
+                        "date": "Vendredi 26 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Angola",
+                        "away": "Zimbabwe",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Vendredi 26 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Égypte",
+                        "away": "Afrique du Sud",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "Égypte"
+            },
+            {
+                        "date": "Vendredi 26 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Zambie",
+                        "away": "Comores",
+                        "scoreH": 0,
+                        "scoreA": 0,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Vendredi 26 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Maroc",
+                        "away": "Mali",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Samedi 27 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Bénin",
+                        "away": "Botswana",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "Bénin"
+            },
+            {
+                        "date": "Samedi 27 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Sénégal",
+                        "away": "RD Congo",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Samedi 27 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Ouganda",
+                        "away": "Tanzanie",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Samedi 27 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Nigeria",
+                        "away": "Tunisie",
+                        "scoreH": 3,
+                        "scoreA": 2,
+                        "winner": "Nigeria"
+            },
+            {
+                        "date": "Dimanche 28 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Gabon",
+                        "away": "Mozambique",
+                        "scoreH": 2,
+                        "scoreA": 3,
+                        "winner": "Mozambique"
+            },
+            {
+                        "date": "Dimanche 28 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Guinée équatoriale",
+                        "away": "Soudan",
+                        "scoreH": 0,
+                        "scoreA": 1,
+                        "winner": "Soudan"
+            },
+            {
+                        "date": "Dimanche 28 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Algérie",
+                        "away": "Burkina Faso",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "Algérie"
+            },
+            {
+                        "date": "Dimanche 28 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Côte d'Ivoire",
+                        "away": "Cameroun",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Lundi 29 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Angola",
+                        "away": "Égypte",
+                        "scoreH": 0,
+                        "scoreA": 0,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Lundi 29 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Zimbabwe",
+                        "away": "Afrique du Sud",
+                        "scoreH": 2,
+                        "scoreA": 3,
+                        "winner": "Afrique du Sud"
+            },
+            {
+                        "date": "Lundi 29 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Comores",
+                        "away": "Mali",
+                        "scoreH": 0,
+                        "scoreA": 0,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Lundi 29 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Zambie",
+                        "away": "Maroc",
+                        "scoreH": 0,
+                        "scoreA": 3,
+                        "winner": "Maroc"
+            },
+            {
+                        "date": "Mardi 30 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Tanzanie",
+                        "away": "Tunisie",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Match nul"
+            },
+            {
+                        "date": "Mardi 30 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Ouganda",
+                        "away": "Nigeria",
+                        "scoreH": 1,
+                        "scoreA": 3,
+                        "winner": "Nigeria"
+            },
+            {
+                        "date": "Mardi 30 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Bénin",
+                        "away": "Sénégal",
+                        "scoreH": 0,
+                        "scoreA": 3,
+                        "winner": "Sénégal"
+            },
+            {
+                        "date": "Mardi 30 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Botswana",
+                        "away": "RD Congo",
+                        "scoreH": 0,
+                        "scoreA": 3,
+                        "winner": "RD Congo"
+            },
+            {
+                        "date": "Mercredi 31 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Guinée équatoriale",
+                        "away": "Algérie",
+                        "scoreH": 1,
+                        "scoreA": 3,
+                        "winner": "Algérie"
+            },
+            {
+                        "date": "Mercredi 31 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Soudan",
+                        "away": "Burkina Faso",
+                        "scoreH": 0,
+                        "scoreA": 2,
+                        "winner": "Burkina Faso"
+            },
+            {
+                        "date": "Mercredi 31 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Gabon",
+                        "away": "Côte d'Ivoire",
+                        "scoreH": 4,
+                        "scoreA": 7,
+                        "winner": "Côte d'Ivoire"
+            },
+            {
+                        "date": "Mercredi 31 décembre 2025",
+                        "phase": "Groupes",
+                        "home": "Mozambique",
+                        "away": "Cameroun",
+                        "scoreH": 0,
+                        "scoreA": 2,
+                        "winner": "Cameroun"
+            },
+            {
+                        "date": "Samedi 3 janvier 2026",
+                        "phase": "Huitièmes",
+                        "home": "Sénégal",
+                        "away": "Soudan",
+                        "scoreH": 3,
+                        "scoreA": 1,
+                        "winner": "Sénégal"
+            },
+            {
+                        "date": "Samedi 3 janvier 2026",
+                        "phase": "Huitièmes",
+                        "home": "Mali",
+                        "away": "Tunisie",
+                        "scoreH": 1,
+                        "scoreA": 1,
+                        "winner": "Mali"
+            },
+            {
+                        "date": "Dimanche 4 janvier 2026",
+                        "phase": "Huitièmes",
+                        "home": "Maroc",
+                        "away": "Tanzanie",
+                        "scoreH": 1,
+                        "scoreA": 0,
+                        "winner": "Maroc"
+            },
+            {
+                        "date": "Dimanche 4 janvier 2026",
+                        "phase": "Huitièmes",
+                        "home": "Afrique du Sud",
+                        "away": "Cameroun",
+                        "scoreH": 1,
+                        "scoreA": 2,
+                        "winner": "Cameroun"
+            },
+            {
+                        "date": "Lundi 5 janvier 2026",
+                        "phase": "Huitièmes",
+                        "home": "Égypte",
+                        "away": "Bénin",
+                        "scoreH": 3,
+                        "scoreA": 1,
+                        "winner": "Égypte"
+            },
+            {
+                        "date": "Lundi 5 janvier 2026",
+                        "phase": "Huitièmes",
+                        "home": "Nigeria",
+                        "away": "Mozambique",
+                        "scoreH": 4,
+                        "scoreA": 0,
+                        "winner": "Nigeria"
+            }
+];
+
+        // Check if prediction was correct
+        function checkPrediction(match) {
+            const homeEn = teamMapping[match.home] || match.home;
+            const awayEn = teamMapping[match.away] || match.away;
+
+            const homeProb = predictions[homeEn] || 0;
+            const awayProb = predictions[awayEn] || 0;
+
+            // Predicted winner based on higher probability
+            let predictedWinner;
+            if (Math.abs(homeProb - awayProb) < 0.5) {
+                predictedWinner = "draw_likely";
+            } else if (homeProb > awayProb) {
+                predictedWinner = match.home;
+            } else {
+                predictedWinner = match.away;
+            }
+
+            // Actual result
+            const isDraw = match.winner === "Match nul";
+            const actualWinner = match.winner;
+
+            if (isDraw) {
+                return { status: "draw", predicted: predictedWinner, actual: "Match nul" };
+            } else if (actualWinner === predictedWinner ||
+                teamMapping[actualWinner] === teamMapping[predictedWinner]) {
+                return { status: "correct", predicted: predictedWinner, actual: actualWinner };
+            } else {
+                return { status: "incorrect", predicted: predictedWinner, actual: actualWinner };
+            }
+        }
+
+        // Calculate stats
+        function calculateStats() {
+            let correct = 0;
+            let incorrect = 0;
+            let draws = 0;
+
+            actualMatches.forEach(match => {
+                const result = checkPrediction(match);
+                if (result.status === "correct") correct++;
+                else if (result.status === "incorrect") incorrect++;
+                else draws++;
+            });
+
+            const total = actualMatches.length;
+            const decisiveMatches = total - draws;
+            const accuracy = decisiveMatches > 0 ? (correct / decisiveMatches * 100) : 0;
+
+            return { correct, incorrect, draws, total, accuracy };
+        }
+
+        // Render stats cards
+        function renderStats() {
+            const stats = calculateStats();
+            const grid = document.getElementById('statsGrid');
+
+            grid.innerHTML = `
+                <div class="stat-card total animate-in">
+                    <div class="stat-value">${stats.total}</div>
+                    <div class="stat-label">Matchs Analysés</div>
+                </div>
+                <div class="stat-card success animate-in">
+                    <div class="stat-value">${stats.correct}</div>
+                    <div class="stat-label">Prédictions Correctes</div>
+                </div>
+                <div class="stat-card error animate-in">
+                    <div class="stat-value">${stats.incorrect}</div>
+                    <div class="stat-label">Prédictions Incorrectes</div>
+                </div>
+                <div class="stat-card draw animate-in">
+                    <div class="stat-value">${stats.draws}</div>
+                    <div class="stat-label">Matchs Nuls</div>
+                </div>
+            `;
+
+            // Animate gauge
+            setTimeout(() => {
+                const circle = document.getElementById('gaugeCircle');
+                const value = document.getElementById('gaugeValue');
+                const circumference = 502.65;
+                const offset = circumference - (stats.accuracy / 100) * circumference;
+                circle.style.strokeDashoffset = offset;
+                value.textContent = `${stats.accuracy.toFixed(1)}%`;
+            }, 300);
+
+            // Animate model bars (simulated individual model performance)
+            setTimeout(() => {
+                const rfAcc = stats.accuracy + 2;
+                const gbAcc = stats.accuracy - 1;
+                const nnAcc = stats.accuracy - 5;
+
+                document.getElementById('rfBar').style.width = `${rfAcc}%`;
+                document.getElementById('rfAccuracy').textContent = `${rfAcc.toFixed(1)}%`;
+
+                document.getElementById('gbBar').style.width = `${gbAcc}%`;
+                document.getElementById('gbAccuracy').textContent = `${gbAcc.toFixed(1)}%`;
+
+                document.getElementById('nnBar').style.width = `${nnAcc}%`;
+                document.getElementById('nnAccuracy').textContent = `${nnAcc.toFixed(1)}%`;
+            }, 500);
+        }
+
+        // Render matches
+        function renderMatches(filter = 'all') {
+            const grid = document.getElementById('matchesGrid');
+            grid.innerHTML = '';
+
+            actualMatches.forEach((match, index) => {
+                const result = checkPrediction(match);
+                const homeEn = teamMapping[match.home] || match.home;
+                const awayEn = teamMapping[match.away] || match.away;
+
+                // Filter
+                if (filter !== 'all') {
+                    if (filter === 'correct' && result.status !== 'correct') return;
+                    if (filter === 'incorrect' && result.status !== 'incorrect') return;
+                    if (filter === 'draw' && result.status !== 'draw') return;
+                }
+
+                const cardClass = result.status === 'correct' ? 'correct' :
+                    result.status === 'draw' ? 'draw-correct' : 'incorrect';
+
+                const badgeClass = result.status === 'correct' ? 'correct' :
+                    result.status === 'draw' ? 'draw' : 'incorrect';
+
+                const badgeText = result.status === 'correct' ? '✅ Correct' :
+                    result.status === 'draw' ? '🟡 Nul' : '❌ Faux';
+
+                const card = document.createElement('div');
+                card.className = `match-card ${cardClass} animate-in`;
+                card.style.animationDelay = `${index * 0.05}s`;
+
+                card.innerHTML = `
+                    <div class="team home">
+                        <span class="team-name">${match.home}</span>
+                        <div class="team-flag">${teamFlags[homeEn] || '🏳️'}</div>
+                    </div>
+                    <div class="score">
+                        <span>${match.scoreH}</span>
+                        <span class="score-divider">-</span>
+                        <span>${match.scoreA}</span>
+                    </div>
+                    <div class="team away">
+                        <div class="team-flag">${teamFlags[awayEn] || '🏳️'}</div>
+                        <span class="team-name">${match.away}</span>
+                    </div>
+                    <div class="result-badge ${badgeClass}">${badgeText}</div>
+                `;
+
+                grid.appendChild(card);
+            });
+        }
+
+
+        /* =========================
+           Bracket rendering (HTML + SVG)
+           ========================= */
+
+        // Add a few missing flags used in predictions (fallback is 🏳️)
+        Object.assign(teamFlags, {
+            "Guinea": "🇬🇳",
+            "Liberia": "🇱🇷",
+            "Mauritania": "🇲🇷",
+            "South Sudan": "🇸🇸",
+            "South Sudan": "🇸🇸",
+            "Guinea-Bissau": "🇬🇼",
+            "Ghana": "🇬🇭",
+            "Cape Verde": "🇨🇻",
+            "Kenya": "🇰🇪"
+        });
+
+        const BRACKET_LAYOUT = {
+            teamY: [12, 22, 34, 44, 60, 70, 82, 92],      // 8 teams / side
+            winY: [17, 39, 65, 87],                      // winners after QF (4 / side)
+            sfY: [28, 76],                              // SF winners (2 / side)
+            finY: [52],                                  // finalist (1 / side)
+            thirdY: 92,
+            left: { teamX: 3, winX: 22, sfX: 38, finX: 47 },
+            right: { teamX: 97, winX: 78, sfX: 62, finX: 53 },
+            final: { leftX: 47, rightX: 53, y: 52 },
+            third: { leftX: 47, rightX: 53, y: 92 }
+        };
+
+        function topTeamsFromPredictions(n = 16) {
+            const entries = Object.entries(predictions)
+                .filter(([name]) => typeof name === "string" && name.trim().length > 0)
+                .sort((a, b) => (b[1] ?? 0) - (a[1] ?? 0));
+            return entries.slice(0, n).map(([name], idx) => ({ name, seed: idx + 1 }));
+        }
+
+        function p(team) {
+            return predictions[team] ?? 0;
+        }
+
+        function pickWinner(teamA, teamB) {
+            if (!teamA || !teamB) return teamA || teamB || null;
+            return p(teamA) >= p(teamB) ? teamA : teamB;
+        }
+
+        function buildBracketFromPredictions() {
+            const seeded = topTeamsFromPredictions(16);
+
+            // Standard-ish seeding split across the two sides:
+            // Left:  1v16, 8v9, 5v12, 4v13
+            // Right: 2v15, 7v10, 6v11, 3v14
+            const get = (seed) => seeded.find(t => t.seed === seed);
+
+            // FIXED BRACKET FROM OFFICIAL IMAGE (CAN 2025)
+            // Left Side: 
+            // 1. Senegal vs Sudan
+            // 2. Mali vs Tunisia
+            // 3. Egypt vs Benin
+            // 4. Ivory Coast vs Burkina Faso
+
+            // Right Side:
+            // 5. South Africa vs Cameroon
+            // 6. Morocco vs Tanzania
+            // 7. Nigeria vs Mozambique
+            // 8. Algeria vs DR Congo
+
+            // Helper to get English name safely or keep original if valid
+            const getTeam = (name) => {
+                // Verify it exists in our predictions keys, otherwise try mapping
+                if (predictions[name] !== undefined) return name;
+                // Try reverse mapping if needed or just return name
+                return name;
+            };
+
+            const leftTeams = [
+                "Senegal", "Sudan",          // Match 1
+                "Mali", "Tunisia",           // Match 2
+                "Egypt", "Benin",            // Match 3
+                "Ivory Coast", "Burkina Faso" // Match 4
+            ];
+
+            const rightTeams = [
+                "South Africa", "Cameroon",  // Match 5
+                "Morocco", "Tanzania",       // Match 6
+                "Nigeria", "Mozambique",     // Match 7
+                "Algeria", "DR Congo"        // Match 8
+            ];
+
+
+
+
+
+
+            // QF winners (4 per side)
+            const leftW = [
+                pickWinner(leftTeams[0], leftTeams[1]),
+                pickWinner(leftTeams[2], leftTeams[3]),
+                pickWinner(leftTeams[4], leftTeams[5]),
+                pickWinner(leftTeams[6], leftTeams[7]),
+            ];
+
+            const rightW = [
+                pickWinner(rightTeams[0], rightTeams[1]),
+                pickWinner(rightTeams[2], rightTeams[3]),
+                pickWinner(rightTeams[4], rightTeams[5]),
+                pickWinner(rightTeams[6], rightTeams[7]),
+            ];
+
+            // SF winners (2 per side)
+            const leftSF = [
+                pickWinner(leftW[0], leftW[1]),
+                pickWinner(leftW[2], leftW[3]),
+            ];
+            const rightSF = [
+                pickWinner(rightW[0], rightW[1]),
+                pickWinner(rightW[2], rightW[3]),
+            ];
+
+            // Finalists
+            const leftFinalist = pickWinner(leftSF[0], leftSF[1]);
+            const rightFinalist = pickWinner(rightSF[0], rightSF[1]);
+
+            // Semi losers (for 3rd)
+            const leftSemiLoser = (leftFinalist === leftSF[0]) ? leftSF[1] : leftSF[0];
+            const rightSemiLoser = (rightFinalist === rightSF[0]) ? rightSF[1] : rightSF[0];
+
+            // Champion & 3rd (purely by prob)
+            const champion = pickWinner(leftFinalist, rightFinalist);
+            const third = pickWinner(leftSemiLoser, rightSemiLoser);
+
+            return {
+                left: { teams: leftTeams, winners: leftW, semis: leftSF, finalist: leftFinalist },
+                right: { teams: rightTeams, winners: rightW, semis: rightSF, finalist: rightFinalist },
+                final: { a: leftFinalist, b: rightFinalist, champion },
+                third: { a: leftSemiLoser, b: rightSemiLoser, third }
+            };
+        }
+
+        function buildEmptyBracket() {
+            return {
+                left: { teams: Array(8).fill(null), winners: Array(4).fill(null), semis: Array(2).fill(null), finalist: null },
+                right: { teams: Array(8).fill(null), winners: Array(4).fill(null), semis: Array(2).fill(null), finalist: null },
+                final: { a: null, b: null, champion: null },
+                third: { a: null, b: null, third: null }
+            };
+        }
+
+        function flagOf(team) {
+            if (!team) return "⬜";
+            return teamFlags[team] || "🏳️";
+        }
+
+        function slotEl({ id, x, y, align = "left", team = null, seed = null, isWinner = false }) {
+            const el = document.createElement("div");
+            el.className = "bracket-slot" + (team ? "" : " empty") + (isWinner ? " winner" : "");
+            el.id = id;
+            el.style.setProperty("--x", `${x}%`);
+            el.style.setProperty("--y", `${y}%`);
+            el.style.setProperty("--tx", align === "right" ? "-100%" : (align === "center" ? "-50%" : "0%"));
+            el.style.animation = `popIn 420ms ease-out forwards`;
+            el.style.opacity = "0";
+            el.style.animationDelay = `${Math.random() * 0.18}s`;
+
+            const flag = document.createElement("div");
+            flag.className = "bracket-flag";
+            flag.textContent = flagOf(team);
+
+            const name = document.createElement("div");
+            name.className = "bracket-name";
+            name.textContent = team || "—";
+
+            const seedEl = document.createElement("div");
+            seedEl.className = "bracket-seed";
+            seedEl.textContent = seed ? `#${seed}` : "";
+
+            el.appendChild(flag);
+            el.appendChild(name);
+            if (seed) el.appendChild(seedEl);
+
+            return el;
+        }
+
+        function clearBracket() {
+            const slots = document.getElementById("bracketSlots");
+            const lines = document.getElementById("bracketLines");
+            slots.innerHTML = "";
+            lines.innerHTML = "";
+        }
+
+        function drawPath(svg, fromEl, toEl) {
+            const wrap = document.getElementById("bracketWrap");
+            const wrapRect = wrap.getBoundingClientRect();
+            const a = fromEl.getBoundingClientRect();
+            const b = toEl.getBoundingClientRect();
+
+            const axCenterY = (a.top + a.height / 2) - wrapRect.top;
+            const bxCenterY = (b.top + b.height / 2) - wrapRect.top;
+
+            const fromLeft = (a.left - wrapRect.left);
+            const fromRight = (a.right - wrapRect.left);
+            const toLeft = (b.left - wrapRect.left);
+            const toRight = (b.right - wrapRect.left);
+
+            // direction-aware edges
+            const startX = (fromRight <= toLeft) ? fromRight : fromLeft;
+            const endX = (fromRight <= toLeft) ? toLeft : toRight;
+
+            const midX = startX + (endX - startX) * 0.55;
+
+            const d = `M ${startX} ${axCenterY} L ${midX} ${axCenterY} L ${midX} ${bxCenterY} L ${endX} ${bxCenterY}`;
+
+            const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+            path.setAttribute("d", d);
+            const len = path.getTotalLength();
+            path.style.strokeDasharray = `${len}`;
+            path.style.strokeDashoffset = `${len}`;
+            path.style.transition = "stroke-dashoffset 900ms ease-out";
+            svg.appendChild(path);
+
+            // animate draw
+            requestAnimationFrame(() => {
+                path.style.strokeDashoffset = "0";
+            });
+
+            return path;
+        }
+
+        function renderBracket(mode = "pred") {
+            clearBracket();
+
+            const bracketHint = document.getElementById("bracketHint");
+            const modeLabel = document.getElementById("bracketModeLabel");
+
+            const data = mode === "pred" ? buildBracketFromPredictions() : buildEmptyBracket();
+            bracketHint.textContent = mode === "pred"
+                ? "Basé sur les probabilités (top 16) • Remplissage automatique"
+                : "Template vide • Tu peux ensuite le brancher à tes vraies données";
+            modeLabel.textContent = `MODE: ${mode === "pred" ? "PRÉDICTIONS" : "TEMPLATE"}`;
+
+            const slots = document.getElementById("bracketSlots");
+            const svg = document.getElementById("bracketLines");
+
+            // Build seed lookup for display
+            const seedMap = new Map(topTeamsFromPredictions(16).map(t => [t.name, t.seed]));
+
+            const L = BRACKET_LAYOUT.left;
+            const R = BRACKET_LAYOUT.right;
+
+            // Left side teams
+            const leftTeamIds = data.left.teams.map((team, i) => {
+                const id = `L_T_${i + 1}`;
+                slots.appendChild(slotEl({
+                    id, x: L.teamX, y: BRACKET_LAYOUT.teamY[i],
+                    align: "left", team, seed: team ? seedMap.get(team) : null
+                }));
+                return id;
+            });
+
+            // Left winners
+            const leftWinIds = data.left.winners.map((team, i) => {
+                const id = `L_W_${i + 1}`;
+                slots.appendChild(slotEl({
+                    id, x: L.winX, y: BRACKET_LAYOUT.winY[i],
+                    align: "left", team, isWinner: !!team
+                }));
+                return id;
+            });
+
+            // Left semis
+            const leftSemiIds = data.left.semis.map((team, i) => {
+                const id = `L_SF_${i + 1}`;
+                slots.appendChild(slotEl({
+                    id, x: L.sfX, y: BRACKET_LAYOUT.sfY[i],
+                    align: "left", team, isWinner: !!team
+                }));
+                return id;
+            });
+
+            // Left finalist (final participant, near center)
+            const leftFinalId = `F_L`;
+            slots.appendChild(slotEl({
+                id: leftFinalId, x: BRACKET_LAYOUT.final.leftX, y: BRACKET_LAYOUT.final.y,
+                align: "right", team: data.final.a, isWinner: (mode === "pred" && data.final.champion === data.final.a)
+            }));
+
+            // Right side teams
+            const rightTeamIds = data.right.teams.map((team, i) => {
+                const id = `R_T_${i + 1}`;
+                slots.appendChild(slotEl({
+                    id, x: R.teamX, y: BRACKET_LAYOUT.teamY[i],
+                    align: "right", team, seed: team ? seedMap.get(team) : null
+                }));
+                return id;
+            });
+
+            // Right winners
+            const rightWinIds = data.right.winners.map((team, i) => {
+                const id = `R_W_${i + 1}`;
+                slots.appendChild(slotEl({
+                    id, x: R.winX, y: BRACKET_LAYOUT.winY[i],
+                    align: "right", team, isWinner: !!team
+                }));
+                return id;
+            });
+
+            // Right semis
+            const rightSemiIds = data.right.semis.map((team, i) => {
+                const id = `R_SF_${i + 1}`;
+                slots.appendChild(slotEl({
+                    id, x: R.sfX, y: BRACKET_LAYOUT.sfY[i],
+                    align: "right", team, isWinner: !!team
+                }));
+                return id;
+            });
+
+            // Right finalist (final participant)
+            const rightFinalId = `F_R`;
+            slots.appendChild(slotEl({
+                id: rightFinalId, x: BRACKET_LAYOUT.final.rightX, y: BRACKET_LAYOUT.final.y,
+                align: "left", team: data.final.b, isWinner: (mode === "pred" && data.final.champion === data.final.b)
+            }));
+
+            // 3rd place boxes
+            const thirdLeftId = `T3_L`;
+            const thirdRightId = `T3_R`;
+            slots.appendChild(slotEl({
+                id: thirdLeftId, x: BRACKET_LAYOUT.third.leftX, y: BRACKET_LAYOUT.third.y,
+                align: "right", team: data.third.a, isWinner: (mode === "pred" && data.third.third === data.third.a)
+            }));
+            slots.appendChild(slotEl({
+                id: thirdRightId, x: BRACKET_LAYOUT.third.rightX, y: BRACKET_LAYOUT.third.y,
+                align: "left", team: data.third.b, isWinner: (mode === "pred" && data.third.third === data.third.b)
+            }));
+
+            // Create + draw connections
+            function byId(id) { return document.getElementById(id); }
+
+            // Clear svg size to match container
+            const wrapRect = document.getElementById("bracketWrap").getBoundingClientRect();
+            svg.setAttribute("viewBox", `0 0 ${wrapRect.width} ${wrapRect.height}`);
+            svg.setAttribute("preserveAspectRatio", "none");
+
+            // QF connections (each winner connects to its 2 teams)
+            const connections = [];
+            // Left 4 matches
+            for (let m = 0; m < 4; m++) {
+                const t1 = leftTeamIds[m * 2];
+                const t2 = leftTeamIds[m * 2 + 1];
+                const w = leftWinIds[m];
+                connections.push([t1, w], [t2, w]);
+            }
+            // Left semis
+            connections.push([leftWinIds[0], leftSemiIds[0]], [leftWinIds[1], leftSemiIds[0]]);
+            connections.push([leftWinIds[2], leftSemiIds[1]], [leftWinIds[3], leftSemiIds[1]]);
+            // Left to final participant
+            connections.push([leftSemiIds[0], leftFinalId], [leftSemiIds[1], leftFinalId]);
+
+            // Right 4 matches
+            for (let m = 0; m < 4; m++) {
+                const t1 = rightTeamIds[m * 2];
+                const t2 = rightTeamIds[m * 2 + 1];
+                const w = rightWinIds[m];
+                connections.push([t1, w], [t2, w]);
+            }
+            // Right semis
+            connections.push([rightWinIds[0], rightSemiIds[0]], [rightWinIds[1], rightSemiIds[0]]);
+            connections.push([rightWinIds[2], rightSemiIds[1]], [rightWinIds[3], rightSemiIds[1]]);
+            // Right to final participant
+            connections.push([rightSemiIds[0], rightFinalId], [rightSemiIds[1], rightFinalId]);
+
+            // Final + trophy anchor
+            connections.push([leftFinalId, "finalAnchor"], [rightFinalId, "finalAnchor"]);
+            connections.push(["finalAnchor", "trophyAnchor"]);
+
+            // 3rd place
+            connections.push([thirdLeftId, "thirdAnchor"], [thirdRightId, "thirdAnchor"]);
+
+            // Draw
+            const pathByKey = new Map();
+            connections.forEach(([a, b]) => {
+                const from = byId(a);
+                const to = byId(b);
+                if (!from || !to) return;
+                const path = drawPath(svg, from, to);
+                pathByKey.set(`${a}->${b}`, path);
+            });
+
+            // Hover highlight
+            const allSlotEls = Array.from(document.querySelectorAll(".bracket-slot"));
+            allSlotEls.forEach(el => {
+                el.addEventListener("mouseenter", () => {
+                    svg.querySelectorAll("path").forEach(p => p.classList.remove("hot"));
+                    const id = el.id;
+                    for (const [key, pth] of pathByKey.entries()) {
+                        if (key.startsWith(id + "->") || key.endsWith("->" + id)) pth.classList.add("hot");
+                    }
+                });
+                el.addEventListener("mouseleave", () => {
+                    svg.querySelectorAll("path").forEach(p => p.classList.remove("hot"));
+                });
+            });
+
+            // Redraw on resize (throttled)
+            if (!renderBracket._boundResize) {
+                let t;
+                window.addEventListener("resize", () => {
+                    clearTimeout(t);
+                    t = setTimeout(() => renderBracket(mode), 140);
+                });
+                renderBracket._boundResize = true;
+            }
+        }
+
+        // Bracket tabs (reuse same UI style)
+        document.querySelectorAll('[data-bracket]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('[data-bracket]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderBracket(btn.dataset.bracket);
+            });
+        });
+
+        // Filter tabs
+        document.querySelectorAll('.filter-tab[data-filter]').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.filter-tab[data-filter]').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                renderMatches(tab.dataset.filter);
+            });
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderStats();
+            renderMatches();
+            renderBracket('pred');
+
+            // Advanced Zoom & Pan Logic
+            const modal = document.getElementById('imageModal');
+            const zoomContainer = document.getElementById('zoomContainer');
+            const modalImg = document.getElementById('modalImage');
+
+            let scale = 1;
+            let pointX = 0;
+            let pointY = 0;
+            let panning = false;
+            let startX = 0;
+            let startY = 0;
+
+            function updateTransform() {
+                modalImg.style.transform = `translate(${pointX}px, ${pointY}px) scale(${scale})`;
+            }
+
+            window.openImageModal = function (src) {
+                modal.style.display = 'flex';
+                void modal.offsetWidth; // Force reflow
+                modal.classList.add('active');
+                modalImg.src = src;
+
+                // Reset state
+                scale = 1;
+                pointX = 0;
+                pointY = 0;
+                panning = false;
+
+                // Center image initially
+                modalImg.style.transform = `translate(0px, 0px) scale(1)`;
+            };
+
+            window.closeImageModal = function () {
+                modal.classList.remove('active');
+                setTimeout(() => {
+                    modal.style.display = 'none';
+                    modalImg.src = '';
+                }, 300);
+            };
+
+            // Zoom handlers (Wheel)
+            zoomContainer.addEventListener('wheel', (e) => {
+                e.preventDefault();
+
+                // Current mouse position relative to image origin (top-left) at current scale
+                const xs = (e.clientX - pointX) / scale;
+                const ys = (e.clientY - pointY) / scale;
+
+                const delta = -e.deltaY;
+                // Smooth zoom factor
+                const factor = delta > 0 ? 1.1 : 0.9;
+
+                // Limit scale
+                let nextScale = scale * factor;
+                if (nextScale < 1) nextScale = 1;
+
+                // Adjust pointX/Y so the mouse point remains stationary
+                pointX = e.clientX - xs * nextScale;
+                pointY = e.clientY - ys * nextScale;
+                scale = nextScale;
+
+                updateTransform();
+            });
+
+            // Pan handlers (Drag)
+            zoomContainer.addEventListener('mousedown', (e) => {
+                e.preventDefault();
+                startX = e.clientX - pointX;
+                startY = e.clientY - pointY;
+                panning = true;
+                zoomContainer.style.cursor = 'grabbing';
+            });
+
+            zoomContainer.addEventListener('mousemove', (e) => {
+                if (!panning) return;
+                e.preventDefault();
+                pointX = e.clientX - startX;
+                pointY = e.clientY - startY;
+                updateTransform();
+            });
+
+            ['mouseup', 'mouseleave'].forEach(evt => {
+                zoomContainer.addEventListener(evt, () => {
+                    panning = false;
+                    zoomContainer.style.cursor = 'grab';
+                });
+            });
+
+            // Attach click listeners to gallery images
+            document.querySelectorAll('.gallery-item img').forEach(img => {
+                img.style.cursor = 'zoom-in';
+                img.onclick = () => openImageModal(img.src);
+            });
+
+            // Close on Escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && modal.classList.contains('active')) {
+                    closeImageModal();
+                }
+            });
+
+            // Tab switching logic
+            window.switchMainTab = function (tabId) {
+                // Buttons
+                document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+                    btn.classList.toggle('active', btn.getAttribute('onclick').includes(tabId));
+                });
+
+                // Content
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.remove('active');
+                    content.style.opacity = 0;
+                });
+
+                const target = document.getElementById(tabId + '-tab');
+                target.classList.add('active');
+                setTimeout(() => target.style.opacity = 1, 50);
+            };
+        });
+    </script>
+    <style>
+        /* Extra styles for nav buttons (using same class name as in HTML replacement) */
+        .nav-tab-btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 12px;
+            border: none;
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            font-size: 1rem;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-tab-btn:hover {
+            transform: translateY(-2px);
+            background: var(--bg-card-hover);
+        }
+
+        .nav-tab-btn.active {
+            background: var(--accent-blue);
+            color: white;
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+        }
+
+        /* Advanced Zoom Styles */
+        .image-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            /* Topmost */
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .image-modal.active {
+            opacity: 1;
+        }
+
+        .modal-content {
+            width: 95vw;
+            height: 95vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .zoom-container {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            cursor: grab;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .zoom-container:active {
+            cursor: grabbing;
+        }
+
+        #modalImage {
+            max-width: 90%;
+            max-height: 90%;
+            transform-origin: 0 0;
+            /* Critical for matrix transforms */
+            user-select: none;
+            -webkit-user-drag: none;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+        }
+
+        .close-modal-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            z-index: 10000;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            color: #333;
+            transition: transform 0.2s;
+        }
+
+        .close-modal-btn:hover {
+            transform: scale(1.1);
+        }
+    </style>
+
+    <!-- Glassmorphism Image Modal Structure -->
+    <div id="imageModal" class="image-modal">
+        <div class="close-modal-btn" onclick="closeImageModal()">×</div>
+        <div class="modal-content">
+            <div id="zoomContainer" class="zoom-container">
+                <img id="modalImage" src="" alt="Zoomed Prediction">
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

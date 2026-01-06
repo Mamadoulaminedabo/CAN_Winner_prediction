@@ -1,0 +1,1891 @@
+date,home_team,away_team,team,scorer,minute,own_goal,penalty
+2010-01-10,Angola,Mali,Angola,Flávio Amado,36,False,False
+2010-01-10,Angola,Mali,Angola,Flávio Amado,42,False,False
+2010-01-10,Angola,Mali,Angola,Sebastião Gilberto,67,False,True
+2010-01-10,Angola,Mali,Angola,Manucho,74,False,True
+2010-01-10,Angola,Mali,Mali,Seydou Keita,79,False,False
+2010-01-10,Angola,Mali,Mali,Frédéric Kanouté,88,False,False
+2010-01-10,Angola,Mali,Mali,Seydou Keita,90,False,False
+2010-01-10,Angola,Mali,Mali,Mustapha Yatabaré,90,False,False
+2010-01-11,Malawi,Algeria,Malawi,Russel Mwafulirwa,17,False,False
+2010-01-11,Malawi,Algeria,Malawi,Elvis Kafoteka,35,False,False
+2010-01-11,Malawi,Algeria,Malawi,Davi Banda,48,False,False
+2010-01-12,Egypt,Nigeria,Nigeria,Chinedu Obasi,12,False,False
+2010-01-12,Egypt,Nigeria,Egypt,Emad Moteab,34,False,False
+2010-01-12,Egypt,Nigeria,Egypt,Ahmed Hassan,54,False,False
+2010-01-12,Egypt,Nigeria,Egypt,Gedo,87,False,False
+2010-01-12,Mozambique,Benin,Benin,Razak Omotoyossi,14,False,True
+2010-01-12,Mozambique,Benin,Benin,Dario Khan,20,True,False
+2010-01-12,Mozambique,Benin,Mozambique,Almiro Lobo,29,False,False
+2010-01-12,Mozambique,Benin,Mozambique,Carlos Fumo Gonçalves,54,False,False
+2010-01-13,Cameroon,Gabon,Gabon,Daniel Cousin,17,False,False
+2010-01-13,Zambia,Tunisia,Zambia,Jacob Mulenga,19,False,False
+2010-01-13,Zambia,Tunisia,Tunisia,Zouheir Dhaouadi,40,False,False
+2010-01-14,Angola,Malawi,Angola,Flávio Amado,49,False,False
+2010-01-14,Angola,Malawi,Angola,Manucho,55,False,False
+2010-01-14,Mali,Algeria,Algeria,Rafik Halliche,43,False,False
+2010-01-15,Ivory Coast,Ghana,Ivory Coast,Gervinho,23,False,False
+2010-01-15,Ivory Coast,Ghana,Ivory Coast,Siaka Tiéné,66,False,False
+2010-01-15,Ivory Coast,Ghana,Ivory Coast,Didier Drogba,90,False,False
+2010-01-15,Ivory Coast,Ghana,Ghana,Asamoah Gyan,90,False,True
+2010-01-16,Egypt,Mozambique,Egypt,Dario Khan,47,True,False
+2010-01-16,Egypt,Mozambique,Egypt,Gedo,81,False,False
+2010-01-16,Nigeria,Benin,Nigeria,Yakubu,42,False,True
+2010-01-17,Cameroon,Zambia,Zambia,Jacob Mulenga,8,False,False
+2010-01-17,Cameroon,Zambia,Cameroon,Geremi Njitap,68,False,False
+2010-01-17,Cameroon,Zambia,Cameroon,Samuel Eto'o,72,False,False
+2010-01-17,Cameroon,Zambia,Zambia,Christopher Katongo,81,False,True
+2010-01-17,Cameroon,Zambia,Cameroon,Mohammadou Idrissou,86,False,False
+2010-01-18,Mali,Malawi,Mali,Frédéric Kanouté,1,False,False
+2010-01-18,Mali,Malawi,Mali,Seydou Keita,3,False,False
+2010-01-18,Mali,Malawi,Malawi,Russel Mwafulirwa,58,False,False
+2010-01-18,Mali,Malawi,Mali,Mamadou Bagayoko,85,False,False
+2010-01-19,Burkina Faso,Ghana,Ghana,André Ayew,30,False,False
+2010-01-20,Egypt,Benin,Egypt,Ahmed Elmohamady,7,False,False
+2010-01-20,Egypt,Benin,Egypt,Emad Moteab,23,False,False
+2010-01-20,Nigeria,Mozambique,Nigeria,Peter Odemwingie,45,False,False
+2010-01-20,Nigeria,Mozambique,Nigeria,Peter Odemwingie,47,False,False
+2010-01-20,Nigeria,Mozambique,Nigeria,Obafemi Martins,86,False,False
+2010-01-21,Cameroon,Tunisia,Tunisia,Amine Chermiti,1,False,False
+2010-01-21,Cameroon,Tunisia,Cameroon,Samuel Eto'o,47,False,False
+2010-01-21,Cameroon,Tunisia,Tunisia,Aurélien Chedjou,63,True,False
+2010-01-21,Cameroon,Tunisia,Cameroon,Landry N'Guémo,64,False,False
+2010-01-21,Gabon,Zambia,Zambia,Rainford Kalaba,28,False,False
+2010-01-21,Gabon,Zambia,Zambia,James Chamanga,62,False,False
+2010-01-21,Gabon,Zambia,Gabon,Fabrice Do Marcolino,83,False,False
+2010-01-24,Angola,Ghana,Ghana,Asamoah Gyan,15,False,False
+2010-01-24,Ivory Coast,Algeria,Ivory Coast,Salomon Kalou,4,False,False
+2010-01-24,Ivory Coast,Algeria,Algeria,Karim Matmour,39,False,False
+2010-01-24,Ivory Coast,Algeria,Ivory Coast,Abdul Kader Keïta,89,False,False
+2010-01-24,Ivory Coast,Algeria,Algeria,Madjid Bougherra,90,False,False
+2010-01-24,Ivory Coast,Algeria,Algeria,Hameur Bouazza,92,False,False
+2010-01-25,Egypt,Cameroon,Cameroon,Achille Emaná,25,False,False
+2010-01-25,Egypt,Cameroon,Egypt,Ahmed Hassan,37,False,False
+2010-01-25,Egypt,Cameroon,Egypt,Gedo,92,False,False
+2010-01-25,Egypt,Cameroon,Egypt,Ahmed Hassan,104,False,False
+2010-01-28,Algeria,Egypt,Egypt,Hosny Abd Rabo,38,False,True
+2010-01-28,Algeria,Egypt,Egypt,Mohamed Zidan,65,False,False
+2010-01-28,Algeria,Egypt,Egypt,Mohamed Abdel-Shafy,80,False,False
+2010-01-28,Algeria,Egypt,Egypt,Gedo,90,False,False
+2010-01-28,Ghana,Nigeria,Ghana,Asamoah Gyan,21,False,False
+2010-01-30,Nigeria,Algeria,Nigeria,Victor Obinna,56,False,False
+2010-01-31,Ghana,Egypt,Egypt,Gedo,85,False,False
+2010-06-11,South Africa,Mexico,South Africa,Siphiwe Tshabalala,55,False,False
+2010-06-11,South Africa,Mexico,Mexico,Rafael Márquez,79,False,False
+2010-06-12,Argentina,Nigeria,Argentina,Gabriel Heinze,6,False,False
+2010-06-13,Algeria,Slovenia,Slovenia,Robert Koren,79,False,False
+2010-06-13,Serbia,Ghana,Ghana,Asamoah Gyan,85,False,True
+2010-06-14,Japan,Cameroon,Japan,Keisuke Honda,39,False,False
+2010-06-16,South Africa,Uruguay,Uruguay,Diego Forlán,24,False,False
+2010-06-16,South Africa,Uruguay,Uruguay,Diego Forlán,80,False,True
+2010-06-16,South Africa,Uruguay,Uruguay,Álvaro Pereira,90,False,False
+2010-06-17,Greece,Nigeria,Nigeria,Kalu Uche,16,False,False
+2010-06-17,Greece,Nigeria,Greece,Dimitris Salpingidis,44,False,False
+2010-06-17,Greece,Nigeria,Greece,Vasilis Torosidis,71,False,False
+2010-06-19,Cameroon,Denmark,Cameroon,Samuel Eto'o,10,False,False
+2010-06-19,Cameroon,Denmark,Denmark,Nicklas Bendtner,33,False,False
+2010-06-19,Cameroon,Denmark,Denmark,Dennis Rommedahl,61,False,False
+2010-06-19,Ghana,Australia,Australia,Brett Holman,11,False,False
+2010-06-19,Ghana,Australia,Ghana,Asamoah Gyan,25,False,True
+2010-06-20,Brazil,Ivory Coast,Brazil,Luís Fabiano,25,False,False
+2010-06-20,Brazil,Ivory Coast,Brazil,Luís Fabiano,50,False,False
+2010-06-20,Brazil,Ivory Coast,Brazil,Elano,62,False,False
+2010-06-20,Brazil,Ivory Coast,Ivory Coast,Didier Drogba,79,False,False
+2010-06-22,Nigeria,South Korea,Nigeria,Kalu Uche,12,False,False
+2010-06-22,Nigeria,South Korea,South Korea,Lee Jung-soo,38,False,False
+2010-06-22,Nigeria,South Korea,South Korea,Park Chu-young,49,False,False
+2010-06-22,Nigeria,South Korea,Nigeria,Yakubu,69,False,True
+2010-06-22,South Africa,France,South Africa,Bongani Khumalo,20,False,False
+2010-06-22,South Africa,France,South Africa,Katlego Mphela,37,False,False
+2010-06-22,South Africa,France,France,Florent Malouda,70,False,False
+2010-06-23,Ghana,Germany,Germany,Mesut Özil,60,False,False
+2010-06-23,United States,Algeria,United States,Landon Donovan,90,False,False
+2010-06-24,Cameroon,Netherlands,Netherlands,Robin van Persie,36,False,False
+2010-06-24,Cameroon,Netherlands,Cameroon,Samuel Eto'o,65,False,True
+2010-06-24,Cameroon,Netherlands,Netherlands,Klaas-Jan Huntelaar,83,False,False
+2010-06-25,North Korea,Ivory Coast,Ivory Coast,Yaya Touré,14,False,False
+2010-06-25,North Korea,Ivory Coast,Ivory Coast,Romaric,20,False,False
+2010-06-25,North Korea,Ivory Coast,Ivory Coast,Salomon Kalou,82,False,False
+2010-06-26,United States,Ghana,Ghana,Kevin-Prince Boateng,5,False,False
+2010-06-26,United States,Ghana,United States,Landon Donovan,62,False,True
+2010-06-26,United States,Ghana,Ghana,Asamoah Gyan,93,False,False
+2010-07-02,Uruguay,Ghana,Ghana,Sulley Muntari,45,False,False
+2010-07-02,Uruguay,Ghana,Uruguay,Diego Forlán,55,False,False
+2011-11-11,Chad,Tanzania,Tanzania,Mrisho Ngassa,11,False,False
+2011-11-11,Chad,Tanzania,Chad,Mahamat Labbo,16,False,False
+2011-11-11,Chad,Tanzania,Tanzania,Nurdin Bakari,80,False,False
+2011-11-11,Comoros,Mozambique,Mozambique,Almiro Lobo,54,False,True
+2011-11-11,Djibouti,Namibia,Namibia,Rudolf Bester,13,False,False
+2011-11-11,Djibouti,Namibia,Namibia,Lazarus Kaimbi,50,False,False
+2011-11-11,Djibouti,Namibia,Namibia,Rudolf Bester,52,False,False
+2011-11-11,Djibouti,Namibia,Namibia,Sydney Urikhob,88,False,False
+2011-11-11,Equatorial Guinea,Madagascar,Equatorial Guinea,Juvenal Edjogo-Owono,20,False,True
+2011-11-11,Equatorial Guinea,Madagascar,Equatorial Guinea,Iban Iyanga,74,False,False
+2011-11-11,Eritrea,Rwanda,Eritrea,Tesfalem Tekle,35,False,False
+2011-11-11,Eritrea,Rwanda,Rwanda,Elias Uzamukunda,58,False,False
+2011-11-11,Eswatini,DR Congo,DR Congo,Dioko Kaluyituka,18,False,False
+2011-11-11,Eswatini,DR Congo,DR Congo,Trésor Mputu,22,False,False
+2011-11-11,Eswatini,DR Congo,Eswatini,Sidumo Shongwe,63,False,False
+2011-11-11,Eswatini,DR Congo,DR Congo,Gladys Bokese,72,False,False
+2011-11-11,Guinea-Bissau,Togo,Togo,Serge Gakpé,32,False,False
+2011-11-11,Guinea-Bissau,Togo,Guinea-Bissau,Basile de Carvalho,38,False,False
+2011-11-11,Lesotho,Burundi,Lesotho,Lehlomela Ramabele,82,False,False
+2011-11-11,Seychelles,Kenya,Kenya,Pascal Ochieng,41,False,False
+2011-11-11,Seychelles,Kenya,Kenya,Dennis Oliech,75,False,False
+2011-11-11,Seychelles,Kenya,Kenya,Dennis Oliech,81,False,False
+2011-11-11,São Tomé and Príncipe,Congo,Congo,Matt Moussilou,1,False,False
+2011-11-11,São Tomé and Príncipe,Congo,Congo,Ladislas Douniama,5,False,False
+2011-11-11,São Tomé and Príncipe,Congo,Congo,Chris Malonga,27,False,False
+2011-11-11,São Tomé and Príncipe,Congo,Congo,Prince Oniangué,54,False,False
+2011-11-11,São Tomé and Príncipe,Congo,Congo,Harris Tchilimbou,69,False,False
+2011-11-15,Burundi,Lesotho,Lesotho,Thapelo Tale,16,False,False
+2011-11-15,Burundi,Lesotho,Lesotho,Bokang Mothoana,22,False,False
+2011-11-15,Burundi,Lesotho,Burundi,Cédric Amissi,29,False,False
+2011-11-15,Burundi,Lesotho,Burundi,Selemani Ndikumana,88,False,True
+2011-11-15,Congo,São Tomé and Príncipe,São Tomé and Príncipe,Orlando Gando,50,False,False
+2011-11-15,Congo,São Tomé and Príncipe,Congo,Francis N'Ganga,56,False,False
+2011-11-15,DR Congo,Eswatini,DR Congo,Trésor Mputu,8,False,False
+2011-11-15,DR Congo,Eswatini,DR Congo,Dioko Kaluyituka,46,False,False
+2011-11-15,DR Congo,Eswatini,DR Congo,Trésor Mputu,49,False,False
+2011-11-15,DR Congo,Eswatini,DR Congo,Dioko Kaluyituka,61,False,False
+2011-11-15,DR Congo,Eswatini,Eswatini,Sidumo Shongwe,63,False,False
+2011-11-15,DR Congo,Eswatini,DR Congo,Yves Diba Ilunga,66,False,False
+2011-11-15,Kenya,Seychelles,Kenya,Brian Onyango,19,False,False
+2011-11-15,Kenya,Seychelles,Kenya,Dennis Oliech,36,False,False
+2011-11-15,Kenya,Seychelles,Kenya,Titus Mulama,45,False,False
+2011-11-15,Kenya,Seychelles,Kenya,Victor Wanyama,74,False,False
+2011-11-15,Madagascar,Equatorial Guinea,Equatorial Guinea,Viera Ellong,24,False,False
+2011-11-15,Madagascar,Equatorial Guinea,Madagascar,Yvan Rajoarimanana,54,False,False
+2011-11-15,Madagascar,Equatorial Guinea,Madagascar,Falimery Ramanamahefa,90,False,False
+2011-11-15,Mozambique,Comoros,Mozambique,Domingues,26,False,False
+2011-11-15,Mozambique,Comoros,Mozambique,Jerry Sitoe,45,False,False
+2011-11-15,Mozambique,Comoros,Mozambique,Francisco Massinga,59,False,False
+2011-11-15,Mozambique,Comoros,Comoros,Mohamed Youssouf,72,False,False
+2011-11-15,Mozambique,Comoros,Mozambique,Clésio Baúque,84,False,False
+2011-11-15,Namibia,Djibouti,Namibia,Heinrich Isaacks,17,False,False
+2011-11-15,Namibia,Djibouti,Namibia,Lazarus Kaimbi,34,False,False
+2011-11-15,Namibia,Djibouti,Namibia,Lazarus Kaimbi,58,False,False
+2011-11-15,Namibia,Djibouti,Namibia,Sydney Urikhob,81,False,False
+2011-11-15,Rwanda,Eritrea,Rwanda,Olivier Karekezi,4,False,False
+2011-11-15,Rwanda,Eritrea,Rwanda,Jean-Claude Iranzi,70,False,False
+2011-11-15,Rwanda,Eritrea,Rwanda,Labama Bokota,79,False,False
+2011-11-15,Rwanda,Eritrea,Eritrea,Abraham Tedros,89,False,False
+2011-11-15,Tanzania,Chad,Chad,Mahamat Labbo,47,False,False
+2011-11-15,Togo,Guinea-Bissau,Togo,Jonas Mendes,3,True,False
+2011-11-16,Ethiopia,Somalia,Ethiopia,Oumed Oukri,5,False,False
+2011-11-16,Ethiopia,Somalia,Ethiopia,Shimelis Bekele,62,False,False
+2011-11-16,Ethiopia,Somalia,Ethiopia,Shimelis Bekele,65,False,False
+2011-11-16,Ethiopia,Somalia,Ethiopia,Getaneh Kebede,87,False,False
+2011-11-16,Ethiopia,Somalia,Ethiopia,Getaneh Kebede,90,False,False
+2012-01-21,Equatorial Guinea,Libya,Equatorial Guinea,Javier Balboa,87,False,False
+2012-01-21,Senegal,Zambia,Zambia,Emmanuel Mayuka,12,False,False
+2012-01-21,Senegal,Zambia,Zambia,Rainford Kalaba,20,False,False
+2012-01-21,Senegal,Zambia,Senegal,Dame N'Doye,73,False,False
+2012-01-22,Burkina Faso,Angola,Angola,Mateus Galiano da Costa,48,False,False
+2012-01-22,Burkina Faso,Angola,Burkina Faso,Alain Traoré,58,False,False
+2012-01-22,Burkina Faso,Angola,Angola,Manucho,68,False,False
+2012-01-22,Ivory Coast,Sudan,Ivory Coast,Didier Drogba,39,False,False
+2012-01-23,Gabon,Niger,Gabon,Pierre-Emerick Aubameyang,31,False,False
+2012-01-23,Gabon,Niger,Gabon,Stéphane N'Guéma,42,False,False
+2012-01-23,Morocco,Tunisia,Tunisia,Khaled Korbi,34,False,False
+2012-01-23,Morocco,Tunisia,Tunisia,Youssef Msakni,76,False,False
+2012-01-23,Morocco,Tunisia,Morocco,Houssine Kharja,86,False,False
+2012-01-24,Ghana,Botswana,Ghana,John Mensah,25,False,False
+2012-01-24,Mali,Guinea,Mali,Bakaye Traoré,30,False,False
+2012-01-25,Equatorial Guinea,Senegal,Equatorial Guinea,Iban Iyanga,61,False,False
+2012-01-25,Equatorial Guinea,Senegal,Senegal,Moussa Sow,89,False,False
+2012-01-25,Equatorial Guinea,Senegal,Equatorial Guinea,Kily Álvarez,90,False,False
+2012-01-25,Libya,Zambia,Libya,Ahmed Saad Osman,5,False,False
+2012-01-25,Libya,Zambia,Zambia,Emmanuel Mayuka,29,False,False
+2012-01-25,Libya,Zambia,Libya,Ahmed Saad Osman,48,False,False
+2012-01-25,Libya,Zambia,Zambia,Christopher Katongo,54,False,False
+2012-01-26,Ivory Coast,Burkina Faso,Ivory Coast,Salomon Kalou,16,False,False
+2012-01-26,Ivory Coast,Burkina Faso,Ivory Coast,Bakary Koné,82,True,False
+2012-01-26,Sudan,Angola,Angola,Manucho,4,False,False
+2012-01-26,Sudan,Angola,Sudan,Mohamed Ahmed Bashir,32,False,False
+2012-01-26,Sudan,Angola,Angola,Manucho,50,False,True
+2012-01-26,Sudan,Angola,Sudan,Mohamed Ahmed Bashir,74,False,False
+2012-01-27,Gabon,Morocco,Morocco,Houssine Kharja,24,False,False
+2012-01-27,Gabon,Morocco,Gabon,Pierre-Emerick Aubameyang,76,False,False
+2012-01-27,Gabon,Morocco,Gabon,Daniel Cousin,79,False,False
+2012-01-27,Gabon,Morocco,Gabon,Bruno Zita Mbanangoyé,90,False,False
+2012-01-27,Gabon,Morocco,Morocco,Houssine Kharja,90,False,True
+2012-01-27,Niger,Tunisia,Tunisia,Youssef Msakni,4,False,False
+2012-01-27,Niger,Tunisia,Niger,William N'Gounou,9,False,False
+2012-01-27,Niger,Tunisia,Tunisia,Issam Jemâa,89,False,False
+2012-01-28,Botswana,Guinea,Guinea,Sadio Diallo,15,False,False
+2012-01-28,Botswana,Guinea,Botswana,Dipsy Selolwane,23,False,True
+2012-01-28,Botswana,Guinea,Guinea,Sadio Diallo,27,False,False
+2012-01-28,Botswana,Guinea,Guinea,Abdoul Camara,42,False,False
+2012-01-28,Botswana,Guinea,Guinea,Ibrahima Traoré,45,False,False
+2012-01-28,Botswana,Guinea,Guinea,Mamadou Bah,83,False,False
+2012-01-28,Botswana,Guinea,Guinea,Naby Soumah,86,False,False
+2012-01-28,Ghana,Mali,Ghana,Asamoah Gyan,64,False,False
+2012-01-28,Ghana,Mali,Ghana,André Ayew,71,False,False
+2012-01-29,Equatorial Guinea,Zambia,Zambia,Christopher Katongo,68,False,False
+2012-01-29,Libya,Senegal,Libya,Ihaab Boussefi,5,False,False
+2012-01-29,Libya,Senegal,Senegal,Deme N'Diaye,10,False,False
+2012-01-29,Libya,Senegal,Libya,Ihaab Boussefi,84,False,False
+2012-01-30,Ivory Coast,Angola,Ivory Coast,Emmanuel Eboué,33,False,False
+2012-01-30,Ivory Coast,Angola,Ivory Coast,Wilfried Bony,64,False,False
+2012-01-30,Sudan,Burkina Faso,Sudan,Mudather El Tahir,33,False,False
+2012-01-30,Sudan,Burkina Faso,Sudan,Mudather El Tahir,79,False,False
+2012-01-30,Sudan,Burkina Faso,Burkina Faso,Issiaka Ouédraogo,90,False,False
+2012-01-31,Gabon,Tunisia,Gabon,Pierre-Emerick Aubameyang,61,False,False
+2012-01-31,Niger,Morocco,Morocco,Younès Belhanda,78,False,False
+2012-02-01,Botswana,Mali,Botswana,Mogakolodi Ngele,50,False,False
+2012-02-01,Botswana,Mali,Mali,Garra Dembélé,56,False,False
+2012-02-01,Botswana,Mali,Mali,Seydou Keita,75,False,False
+2012-02-01,Ghana,Guinea,Ghana,Emmanuel Agyemang-Badu,27,False,False
+2012-02-01,Ghana,Guinea,Guinea,Abdoul Camara,45,False,False
+2012-02-04,Equatorial Guinea,Ivory Coast,Ivory Coast,Didier Drogba,35,False,False
+2012-02-04,Equatorial Guinea,Ivory Coast,Ivory Coast,Didier Drogba,69,False,False
+2012-02-04,Equatorial Guinea,Ivory Coast,Ivory Coast,Yaya Touré,81,False,False
+2012-02-04,Zambia,Sudan,Zambia,Stophira Sunzu,15,False,False
+2012-02-04,Zambia,Sudan,Zambia,Christopher Katongo,66,False,False
+2012-02-04,Zambia,Sudan,Zambia,James Chamanga,86,False,False
+2012-02-05,Gabon,Mali,Gabon,Éric Mouloungui,54,False,False
+2012-02-05,Gabon,Mali,Mali,Cheick Diabaté,85,False,False
+2012-02-05,Ghana,Tunisia,Ghana,John Mensah,9,False,False
+2012-02-05,Ghana,Tunisia,Tunisia,Saber Khelifa,41,False,False
+2012-02-05,Ghana,Tunisia,Ghana,André Ayew,100,False,False
+2012-02-08,Mali,Ivory Coast,Ivory Coast,Gervinho,45,False,False
+2012-02-08,Zambia,Ghana,Zambia,Emmanuel Mayuka,78,False,False
+2012-02-11,Ghana,Mali,Mali,Cheick Diabaté,23,False,False
+2012-02-11,Ghana,Mali,Mali,Cheick Diabaté,80,False,False
+2012-06-01,Egypt,Mozambique,Egypt,Mahmoud Fathalla,55,False,False
+2012-06-01,Egypt,Mozambique,Egypt,Mohamed Zidan,62,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Sulley Muntari,15,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Dominic Adiyiah,24,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Jordan Ayew,45,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Dominic Adiyiah,49,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Christian Atsu Twasam,86,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Jordan Ayew,89,False,False
+2012-06-01,Ghana,Lesotho,Ghana,Jerry Akaminko,90,False,False
+2012-06-02,Algeria,Rwanda,Algeria,Sofiane Feghouli,26,False,False
+2012-06-02,Algeria,Rwanda,Algeria,Hillal Soudani,31,False,False
+2012-06-02,Algeria,Rwanda,Algeria,Islam Slimani,79,False,False
+2012-06-02,Algeria,Rwanda,Algeria,Hillal Soudani,82,False,False
+2012-06-02,Cameroon,DR Congo,Cameroon,Eric Maxim Choupo-Moting,54,False,True
+2012-06-02,Central African Republic,Botswana,Central African Republic,Foxi Kéthévoama,19,False,False
+2012-06-02,Central African Republic,Botswana,Central African Republic,Foxi Kéthévoama,49,False,False
+2012-06-02,Gambia,Morocco,Gambia,Abdou Jammeh,15,False,False
+2012-06-02,Gambia,Morocco,Morocco,Houssine Kharja,76,False,False
+2012-06-02,Ivory Coast,Tanzania,Ivory Coast,Salomon Kalou,10,False,False
+2012-06-02,Ivory Coast,Tanzania,Ivory Coast,Didier Drogba,71,False,False
+2012-06-02,Senegal,Liberia,Liberia,Francis Doe,15,False,False
+2012-06-02,Senegal,Liberia,Senegal,Ibrahima Baldé,33,False,False
+2012-06-02,Senegal,Liberia,Senegal,Dame N'Doye,71,False,False
+2012-06-02,Senegal,Liberia,Senegal,Sadio Mané,83,False,False
+2012-06-02,Sierra Leone,Cape Verde,Sierra Leone,Mohamed Kamara,11,False,False
+2012-06-02,Sierra Leone,Cape Verde,Sierra Leone,Sheriff Suma,26,False,False
+2012-06-02,Sierra Leone,Cape Verde,Cape Verde,Marco Soares,90,False,False
+2012-06-02,Tunisia,Equatorial Guinea,Equatorial Guinea,Iban Iyanga,34,False,False
+2012-06-02,Tunisia,Equatorial Guinea,Tunisia,Issam Jemâa,51,False,False
+2012-06-02,Tunisia,Equatorial Guinea,Tunisia,Chadi Hammami,56,False,False
+2012-06-02,Tunisia,Equatorial Guinea,Tunisia,Chadi Hammami,86,False,False
+2012-06-03,Angola,Uganda,Angola,Djalma Campos,7,False,False
+2012-06-03,Angola,Uganda,Uganda,Emmanuel Okwi,88,False,False
+2012-06-03,Benin,Mali,Benin,Razak Omotoyossi,18,False,False
+2012-06-03,Nigeria,Namibia,Nigeria,Ikechukwu Uche,80,False,False
+2012-06-03,South Africa,Ethiopia,Ethiopia,Saladin Said,28,False,False
+2012-06-03,South Africa,Ethiopia,South Africa,Katlego Mphela,77,False,False
+2012-06-03,Togo,Libya,Togo,Kalen Damessi,8,False,False
+2012-06-03,Togo,Libya,Libya,Ahmed Zuway,16,False,False
+2012-06-03,Zimbabwe,Guinea,Guinea,Ibrahima Traoré,27,False,False
+2012-06-09,Botswana,South Africa,South Africa,Morgan Gould,14,False,False
+2012-06-09,Botswana,South Africa,Botswana,Ofentse Nato,38,False,False
+2012-06-09,Cape Verde,Tunisia,Tunisia,Saber Khelifa,14,False,False
+2012-06-09,Cape Verde,Tunisia,Cape Verde,Odaïr Fortes,26,False,False
+2012-06-09,Cape Verde,Tunisia,Tunisia,Issam Jemâa,46,False,False
+2012-06-09,Congo,Niger,Congo,Chris Malonga,89,False,False
+2012-06-09,Equatorial Guinea,Sierra Leone,Equatorial Guinea,Juvenal Edjogo-Owono,14,False,False
+2012-06-09,Equatorial Guinea,Sierra Leone,Sierra Leone,Samuel Barlay,22,False,False
+2012-06-09,Equatorial Guinea,Sierra Leone,Sierra Leone,Teteh Bangura,25,False,False
+2012-06-09,Equatorial Guinea,Sierra Leone,Equatorial Guinea,Juvenal Edjogo-Owono,40,False,False
+2012-06-09,Gabon,Burkina Faso,Gabon,Rémy Ebanega,57,False,False
+2012-06-09,Malawi,Nigeria,Nigeria,Azubuike Egwuekwe,89,False,False
+2012-06-09,Malawi,Nigeria,Malawi,John Banda,90,False,False
+2012-06-09,Morocco,Ivory Coast,Ivory Coast,Salomon Kalou,8,False,False
+2012-06-09,Morocco,Ivory Coast,Morocco,Houssine Kharja,42,False,True
+2012-06-09,Morocco,Ivory Coast,Ivory Coast,Kolo Touré,60,False,False
+2012-06-09,Morocco,Ivory Coast,Morocco,Hamza Abourazzouk,89,False,False
+2012-06-09,Namibia,Kenya,Namibia,Henrico Botes,75,False,False
+2012-06-09,Uganda,Senegal,Senegal,Papiss Cissé,37,False,False
+2012-06-09,Uganda,Senegal,Uganda,Godfrey Walusimbi,87,False,True
+2012-06-09,Zambia,Ghana,Zambia,Christopher Katongo,15,False,False
+2012-06-10,DR Congo,Togo,DR Congo,Trésor Mputu,23,False,False
+2012-06-10,DR Congo,Togo,DR Congo,Dieumerci Mbokani,81,False,True
+2012-06-10,Ethiopia,Central African Republic,Ethiopia,Saladin Said,36,False,False
+2012-06-10,Ethiopia,Central African Republic,Ethiopia,Saladin Said,88,False,False
+2012-06-10,Guinea,Egypt,Guinea,Abdoul Camara,20,False,True
+2012-06-10,Guinea,Egypt,Egypt,Mohamed Aboutrika,58,False,False
+2012-06-10,Guinea,Egypt,Egypt,Mohamed Aboutrika,66,False,True
+2012-06-10,Guinea,Egypt,Guinea,Alhassane Bangoura,88,False,False
+2012-06-10,Guinea,Egypt,Egypt,Mohamed Salah,90,False,False
+2012-06-10,Libya,Cameroon,Libya,Ahmed Zuway,6,False,False
+2012-06-10,Libya,Cameroon,Cameroon,Eric Maxim Choupo-Moting,15,False,False
+2012-06-10,Libya,Cameroon,Libya,Hamed Snousi,90,False,False
+2012-06-10,Mali,Algeria,Algeria,Islam Slimani,6,False,False
+2012-06-10,Mali,Algeria,Mali,Mahamadou N'Diaye,30,False,False
+2012-06-10,Mali,Algeria,Mali,Modibo Maïga,81,False,False
+2012-06-10,Rwanda,Benin,Benin,Razak Omotoyossi,74,False,False
+2012-06-10,Rwanda,Benin,Rwanda,Labama Bokota,86,False,True
+2012-06-10,Tanzania,Gambia,Gambia,Momodou Ceesay,8,False,False
+2012-06-10,Tanzania,Gambia,Tanzania,Shomari Kapombe,61,False,False
+2012-06-10,Tanzania,Gambia,Tanzania,Erasto Nyoni,85,False,True
+2013-01-20,Ghana,DR Congo,Ghana,Emmanuel Agyemang-Badu,40,False,False
+2013-01-20,Ghana,DR Congo,Ghana,Kwadwo Asamoah,49,False,False
+2013-01-20,Ghana,DR Congo,DR Congo,Trésor Mputu,53,False,False
+2013-01-20,Ghana,DR Congo,DR Congo,Dieumerci Mbokani,69,False,True
+2013-01-20,Mali,Niger,Mali,Seydou Keita,84,False,False
+2013-01-21,Nigeria,Burkina Faso,Nigeria,Emmanuel Emenike,23,False,False
+2013-01-21,Nigeria,Burkina Faso,Burkina Faso,Alain Traoré,90,False,False
+2013-01-21,Zambia,Ethiopia,Zambia,Collins Mbesuma,45,False,False
+2013-01-21,Zambia,Ethiopia,Ethiopia,Adane Girma,65,False,False
+2013-01-22,Ivory Coast,Togo,Ivory Coast,Yaya Touré,8,False,False
+2013-01-22,Ivory Coast,Togo,Togo,Jonathan Ayité,45,False,False
+2013-01-22,Ivory Coast,Togo,Ivory Coast,Gervinho,88,False,False
+2013-01-22,Tunisia,Algeria,Tunisia,Youssef Msakni,90,False,False
+2013-01-23,Morocco,Cape Verde,Cape Verde,Platini,35,False,False
+2013-01-23,Morocco,Cape Verde,Morocco,Youssef El-Arabi,78,False,False
+2013-01-23,South Africa,Angola,South Africa,Siyabonga Sangweni,30,False,False
+2013-01-23,South Africa,Angola,South Africa,Lehlohonolo Majoro,62,False,False
+2013-01-24,Ghana,Mali,Ghana,Mubarak Wakaso,38,False,True
+2013-01-25,Burkina Faso,Ethiopia,Burkina Faso,Alain Traoré,34,False,False
+2013-01-25,Burkina Faso,Ethiopia,Burkina Faso,Alain Traoré,74,False,False
+2013-01-25,Burkina Faso,Ethiopia,Burkina Faso,Djakaridja Koné,79,False,False
+2013-01-25,Burkina Faso,Ethiopia,Burkina Faso,Jonathan Pitroipa,90,False,False
+2013-01-25,Zambia,Nigeria,Nigeria,Emmanuel Emenike,57,False,False
+2013-01-25,Zambia,Nigeria,Zambia,Kennedy Mweene,85,False,True
+2013-01-26,Algeria,Togo,Togo,Emmanuel Adebayor,31,False,False
+2013-01-26,Algeria,Togo,Togo,Dové Womé,90,False,False
+2013-01-26,Ivory Coast,Tunisia,Ivory Coast,Gervinho,21,False,False
+2013-01-26,Ivory Coast,Tunisia,Ivory Coast,Yaya Touré,87,False,False
+2013-01-26,Ivory Coast,Tunisia,Ivory Coast,Didier Ya Konan,90,False,False
+2013-01-27,Cape Verde,Angola,Angola,Nando Maria Neves,33,True,False
+2013-01-27,Cape Verde,Angola,Cape Verde,Fernando Varela,81,False,False
+2013-01-27,Cape Verde,Angola,Cape Verde,Héldon Ramos,90,False,False
+2013-01-27,South Africa,Morocco,Morocco,Issam El Adoua,10,False,False
+2013-01-27,South Africa,Morocco,South Africa,May Mahlangu,71,False,False
+2013-01-27,South Africa,Morocco,Morocco,Abdelilah Hafidi,82,False,False
+2013-01-27,South Africa,Morocco,South Africa,Siyabonga Sangweni,86,False,False
+2013-01-28,DR Congo,Mali,DR Congo,Dieumerci Mbokani,3,False,True
+2013-01-28,DR Congo,Mali,Mali,Mamadou Samassa,15,False,False
+2013-01-28,Niger,Ghana,Ghana,Asamoah Gyan,6,False,False
+2013-01-28,Niger,Ghana,Ghana,Christian Atsu Twasam,23,False,False
+2013-01-28,Niger,Ghana,Ghana,John Boye,49,False,False
+2013-01-29,Ethiopia,Nigeria,Nigeria,Victor Moses,80,False,True
+2013-01-29,Ethiopia,Nigeria,Nigeria,Victor Moses,90,False,True
+2013-01-30,Algeria,Ivory Coast,Algeria,Sofiane Feghouli,64,False,True
+2013-01-30,Algeria,Ivory Coast,Algeria,Hillal Soudani,70,False,False
+2013-01-30,Algeria,Ivory Coast,Ivory Coast,Didier Drogba,77,False,False
+2013-01-30,Algeria,Ivory Coast,Ivory Coast,Wilfried Bony,81,False,False
+2013-01-30,Togo,Tunisia,Togo,Serge Gakpé,13,False,False
+2013-01-30,Togo,Tunisia,Tunisia,Khaled Mouelhi,30,False,True
+2013-02-02,Ghana,Cape Verde,Ghana,Mubarak Wakaso,54,False,True
+2013-02-02,Ghana,Cape Verde,Ghana,Mubarak Wakaso,90,False,False
+2013-02-02,South Africa,Mali,South Africa,Tokelo Rantie,31,False,False
+2013-02-02,South Africa,Mali,Mali,Seydou Keita,58,False,False
+2013-02-03,Burkina Faso,Togo,Burkina Faso,Jonathan Pitroipa,105,False,False
+2013-02-03,Ivory Coast,Nigeria,Nigeria,Emmanuel Emenike,43,False,False
+2013-02-03,Ivory Coast,Nigeria,Ivory Coast,Cheick Tioté,50,False,False
+2013-02-03,Ivory Coast,Nigeria,Nigeria,Sunday Mba,78,False,False
+2013-02-06,Burkina Faso,Ghana,Ghana,Mubarak Wakaso,13,False,True
+2013-02-06,Burkina Faso,Ghana,Burkina Faso,Aristide Bancé,60,False,False
+2013-02-06,Mali,Nigeria,Nigeria,Uwa Elderson Echiéjilé,25,False,False
+2013-02-06,Mali,Nigeria,Nigeria,Brown Ideye,30,False,False
+2013-02-06,Mali,Nigeria,Nigeria,Emmanuel Emenike,44,False,False
+2013-02-06,Mali,Nigeria,Nigeria,Ahmed Musa,60,False,False
+2013-02-06,Mali,Nigeria,Mali,Cheick Fantamady Diarra,75,False,False
+2013-02-09,Mali,Ghana,Mali,Mamadou Samassa,21,False,False
+2013-02-09,Mali,Ghana,Mali,Seydou Keita,48,False,False
+2013-02-09,Mali,Ghana,Ghana,Kwadwo Asamoah,82,False,False
+2013-02-09,Mali,Ghana,Mali,Sigamary Diarra,90,False,False
+2013-02-10,Nigeria,Burkina Faso,Nigeria,Sunday Mba,40,False,False
+2013-03-23,Burkina Faso,Niger,Burkina Faso,Jonathan Pitroipa,3,False,False
+2013-03-23,Burkina Faso,Niger,Burkina Faso,Aristide Bancé,34,False,False
+2013-03-23,Burkina Faso,Niger,Burkina Faso,Charles Kaboré,77,False,False
+2013-03-23,Burkina Faso,Niger,Burkina Faso,Préjuce Nakoulma,86,False,False
+2013-03-23,Cameroon,Togo,Cameroon,Samuel Eto'o,41,False,True
+2013-03-23,Cameroon,Togo,Togo,Dové Womé,45,False,False
+2013-03-23,Cameroon,Togo,Cameroon,Samuel Eto'o,82,False,False
+2013-03-23,Congo,Gabon,Congo,Christopher Samba,61,False,False
+2013-03-23,Ivory Coast,Gambia,Ivory Coast,Wilfried Bony,51,False,True
+2013-03-23,Ivory Coast,Gambia,Ivory Coast,Yaya Touré,57,False,False
+2013-03-23,Ivory Coast,Gambia,Ivory Coast,Salomon Kalou,70,False,False
+2013-03-23,Namibia,Malawi,Malawi,Gabadinho Mhango,71,False,False
+2013-03-23,Nigeria,Kenya,Kenya,Francis Kahata,35,False,False
+2013-03-23,Nigeria,Kenya,Nigeria,Nnamdi Oduamadi,90,False,False
+2013-03-23,Senegal,Angola,Senegal,Moussa Sow,40,False,False
+2013-03-23,Senegal,Angola,Angola,Amaro,75,False,False
+2013-03-23,South Africa,Central African Republic,South Africa,Thabo Matlaba,33,False,False
+2013-03-23,South Africa,Central African Republic,South Africa,Bernard Parker,71,False,False
+2013-03-23,Tunisia,Sierra Leone,Tunisia,Oussama Darragi,57,False,False
+2013-03-23,Tunisia,Sierra Leone,Tunisia,Wahbi Khazri,72,False,False
+2013-03-23,Tunisia,Sierra Leone,Sierra Leone,Alhassan Kamara,74,False,False
+2013-03-24,Ethiopia,Botswana,Ethiopia,Getaneh Kebede,89,False,False
+2013-03-24,Ghana,Sudan,Ghana,Asamoah Gyan,19,False,False
+2013-03-24,Ghana,Sudan,Ghana,Mubarak Wakaso,38,False,False
+2013-03-24,Ghana,Sudan,Ghana,Abdul Majeed Waris,80,False,False
+2013-03-24,Ghana,Sudan,Ghana,Emmanuel Agyemang-Badu,83,False,False
+2013-03-24,Lesotho,Zambia,Zambia,Collins Mbesuma,74,False,False
+2013-03-24,Lesotho,Zambia,Lesotho,Litsepe Marabe,88,False,False
+2013-03-24,Liberia,Uganda,Liberia,Patrick Ronaldinho Wleh,32,False,False
+2013-03-24,Liberia,Uganda,Liberia,Anthony Laffor,50,False,False
+2013-03-24,Rwanda,Mali,Rwanda,Meddie Kagere,36,False,False
+2013-03-24,Rwanda,Mali,Mali,Mamadou Samassa,49,False,False
+2013-03-24,Rwanda,Mali,Mali,Abdou Traoré,54,False,False
+2013-03-24,Tanzania,Morocco,Tanzania,Thomas Ulimwengu,46,False,False
+2013-03-24,Tanzania,Morocco,Tanzania,Mbwana Samatta,67,False,False
+2013-03-24,Tanzania,Morocco,Tanzania,Mbwana Samatta,79,False,False
+2013-03-24,Tanzania,Morocco,Morocco,Youssef El-Arabi,90,False,False
+2013-03-26,Algeria,Benin,Algeria,Sofiane Feghouli,10,False,False
+2013-03-26,Algeria,Benin,Benin,Rudy Gestede,26,False,False
+2013-03-26,Algeria,Benin,Algeria,Saphir Sliti Taïder,59,False,False
+2013-03-26,Algeria,Benin,Algeria,Islam Slimani,90,False,False
+2013-03-26,Egypt,Zimbabwe,Egypt,Hosny Abd Rabo,64,False,False
+2013-03-26,Egypt,Zimbabwe,Zimbabwe,Knowledge Musona,74,False,False
+2013-03-26,Egypt,Zimbabwe,Egypt,Mohamed Aboutrika,88,False,True
+2013-06-05,Kenya,Nigeria,Nigeria,Ahmed Musa,80,False,False
+2013-06-07,Sudan,Ghana,Ghana,Asamoah Gyan,20,False,False
+2013-06-07,Sudan,Ghana,Sudan,Mudather El Tahir,26,False,True
+2013-06-07,Sudan,Ghana,Ghana,Asamoah Gyan,57,False,False
+2013-06-07,Sudan,Ghana,Ghana,Sulley Muntari,83,False,False
+2013-06-08,Angola,Senegal,Senegal,Papiss Cissé,23,False,False
+2013-06-08,Angola,Senegal,Angola,Guilherme Afonso,51,False,False
+2013-06-08,Central African Republic,South Africa,South Africa,Bernard Parker,26,False,False
+2013-06-08,Central African Republic,South Africa,South Africa,Siphiwe Tshabalala,41,False,False
+2013-06-08,Central African Republic,South Africa,South Africa,Katlego Mashego,90,False,False
+2013-06-08,Gambia,Ivory Coast,Ivory Coast,Lacina Traoré,12,False,False
+2013-06-08,Gambia,Ivory Coast,Ivory Coast,Wilfried Bony,61,False,False
+2013-06-08,Gambia,Ivory Coast,Ivory Coast,Yaya Touré,89,False,False
+2013-06-08,Morocco,Tanzania,Tanzania,Amri Kiemba,26,False,False
+2013-06-08,Morocco,Tanzania,Morocco,Abderrazak Hamdallah,39,False,True
+2013-06-08,Morocco,Tanzania,Morocco,Youssef El-Arabi,51,False,False
+2013-06-08,Sierra Leone,Tunisia,Sierra Leone,Kei Kamara,38,False,False
+2013-06-08,Sierra Leone,Tunisia,Tunisia,Oussama Darragi,55,False,True
+2013-06-08,Sierra Leone,Tunisia,Sierra Leone,Sheriff Suma,70,False,False
+2013-06-08,Sierra Leone,Tunisia,Tunisia,Fakhreddine Ben Youssef,89,False,False
+2013-06-08,Uganda,Liberia,Uganda,Tony Mawejje,4,False,False
+2013-06-08,Zambia,Lesotho,Zambia,Jacob Mulenga,36,False,False
+2013-06-08,Zambia,Lesotho,Zambia,Christopher Katongo,61,False,False
+2013-06-08,Zambia,Lesotho,Zambia,Jacob Mulenga,63,False,False
+2013-06-08,Zambia,Lesotho,Zambia,Collins Mbesuma,83,False,False
+2013-06-09,Benin,Algeria,Benin,Rudy Gestede,31,False,False
+2013-06-09,Benin,Algeria,Algeria,Islam Slimani,38,False,False
+2013-06-09,Benin,Algeria,Algeria,Islam Slimani,42,False,False
+2013-06-09,Benin,Algeria,Algeria,Nabil Ghilas,78,False,False
+2013-06-09,Guinea,Mozambique,Guinea,Mohamed Yattara,15,False,False
+2013-06-09,Guinea,Mozambique,Guinea,Sadio Diallo,33,False,False
+2013-06-09,Guinea,Mozambique,Mozambique,Domingues,44,False,True
+2013-06-09,Guinea,Mozambique,Guinea,Sadio Diallo,45,False,True
+2013-06-09,Guinea,Mozambique,Guinea,Ibrahima Traoré,76,False,False
+2013-06-09,Guinea,Mozambique,Guinea,Mohammed Diarra,81,False,False
+2013-06-09,Guinea,Mozambique,Guinea,Mohamed Yattara,90,False,False
+2013-06-09,Mali,Rwanda,Rwanda,Meddie Kagere,33,False,False
+2013-06-09,Mali,Rwanda,Mali,Mahamadou N'Diaye,78,False,False
+2013-06-09,Niger,Burkina Faso,Burkina Faso,Jonathan Pitroipa,80,False,False
+2013-06-09,Zimbabwe,Egypt,Egypt,Mohamed Aboutrika,5,False,False
+2013-06-09,Zimbabwe,Egypt,Zimbabwe,Knowledge Musona,21,False,False
+2013-06-09,Zimbabwe,Egypt,Egypt,Mohamed Salah,40,False,False
+2013-06-09,Zimbabwe,Egypt,Egypt,Mohamed Salah,76,False,False
+2013-06-09,Zimbabwe,Egypt,Zimbabwe,Lincoln Zvasiya,81,False,False
+2013-06-09,Zimbabwe,Egypt,Egypt,Mohamed Salah,83,False,False
+2013-06-12,Malawi,Kenya,Malawi,Robin Ngalande,47,False,False
+2013-06-12,Malawi,Kenya,Kenya,Andrew Murunga,53,False,False
+2013-06-12,Malawi,Kenya,Malawi,Robert Ng'ambi,81,False,False
+2013-06-12,Malawi,Kenya,Kenya,Moses Chavula,88,True,False
+2013-06-12,Namibia,Nigeria,Namibia,Deon Kavendji,77,False,False
+2013-06-12,Namibia,Nigeria,Nigeria,Godfrey Oboabona,82,False,False
+2013-06-14,Libya,Togo,Libya,Faisal Al Badri,7,False,True
+2013-06-14,Libya,Togo,Libya,Komlan Amewou,17,True,False
+2013-06-15,Botswana,Central African Republic,Central African Republic,Nicaise Zimbori-Auzingoni,29,False,False
+2013-06-15,Botswana,Central African Republic,Botswana,Jerome Ramatlhakwane,37,False,True
+2013-06-15,Botswana,Central African Republic,Central African Republic,Nicaise Zimbori-Auzingoni,50,False,False
+2013-06-15,Botswana,Central African Republic,Botswana,Mogakolodi Ngele,74,False,False
+2013-06-15,Botswana,Central African Republic,Botswana,Ofentse Nato,86,False,False
+2013-06-15,Cape Verde,Sierra Leone,Cape Verde,Héldon Ramos,13,False,False
+2013-06-15,Congo,Burkina Faso,Burkina Faso,Aristide Bancé,38,False,False
+2013-06-15,Gabon,Niger,Niger,Yacouba Ali,14,False,False
+2013-06-15,Gabon,Niger,Gabon,Pierre-Emerick Aubameyang,42,False,True
+2013-06-15,Gabon,Niger,Gabon,Pierre-Emerick Aubameyang,87,False,True
+2013-06-15,Gabon,Niger,Gabon,Pierre-Emerick Aubameyang,90,False,True
+2013-06-15,Gabon,Niger,Gabon,Bruno Ecuele Manga,90,False,False
+2013-06-15,Morocco,Gambia,Morocco,Abdelaziz Barrada,3,False,False
+2013-06-15,Morocco,Gambia,Morocco,Younès Belhanda,51,False,False
+2013-06-15,Uganda,Angola,Angola,Job,57,False,False
+2013-06-15,Uganda,Angola,Uganda,Emmanuel Okwi,83,False,False
+2013-06-15,Uganda,Angola,Uganda,Tony Mawejje,89,False,False
+2013-06-15,Zambia,Sudan,Zambia,Jacob Mulenga,69,False,False
+2013-06-15,Zambia,Sudan,Sudan,Salah Ibrahim,70,False,False
+2013-06-16,Equatorial Guinea,Tunisia,Equatorial Guinea,Juvenal Edjogo-Owono,36,False,True
+2013-06-16,Equatorial Guinea,Tunisia,Tunisia,Oussama Darragi,64,False,True
+2013-06-16,Ethiopia,South Africa,South Africa,Bernard Parker,34,False,False
+2013-06-16,Ethiopia,South Africa,Ethiopia,Getaneh Kebede,43,False,False
+2013-06-16,Ethiopia,South Africa,Ethiopia,Bernard Parker,70,True,False
+2013-06-16,Guinea,Zimbabwe,Guinea,Mohamed Yattara,37,False,False
+2013-06-16,Lesotho,Ghana,Ghana,John Boye,45,False,False
+2013-06-16,Lesotho,Ghana,Ghana,Asamoah Gyan,82,False,False
+2013-06-16,Liberia,Senegal,Senegal,Papiss Cissé,18,False,True
+2013-06-16,Liberia,Senegal,Senegal,Papiss Cissé,53,False,False
+2013-06-16,Mali,Benin,Benin,Stéphane Sessègnon,7,False,False
+2013-06-16,Mali,Benin,Mali,Mamadou Samassa,14,False,True
+2013-06-16,Mali,Benin,Benin,Razak Omotoyossi,31,False,False
+2013-06-16,Mali,Benin,Mali,Cheick Diabaté,69,False,False
+2013-06-16,Mozambique,Egypt,Egypt,Mohamed Salah,40,False,False
+2013-06-16,Rwanda,Algeria,Algeria,Saphir Sliti Taïder,51,False,False
+2013-06-16,Tanzania,Ivory Coast,Tanzania,Amri Kiemba,2,False,False
+2013-06-16,Tanzania,Ivory Coast,Ivory Coast,Lacina Traoré,13,False,False
+2013-06-16,Tanzania,Ivory Coast,Ivory Coast,Yaya Touré,23,False,False
+2013-06-16,Tanzania,Ivory Coast,Tanzania,Thomas Ulimwengu,34,False,False
+2013-06-16,Tanzania,Ivory Coast,Ivory Coast,Yaya Touré,43,False,True
+2013-06-16,Tanzania,Ivory Coast,Ivory Coast,Wilfried Bony,90,False,False
+2013-06-17,Tahiti,Nigeria,Nigeria,Nicolas Vallar,5,True,False
+2013-06-17,Tahiti,Nigeria,Nigeria,Nnamdi Oduamadi,10,False,False
+2013-06-17,Tahiti,Nigeria,Nigeria,Nnamdi Oduamadi,26,False,False
+2013-06-17,Tahiti,Nigeria,Tahiti,Jonathan Tehau,54,False,False
+2013-06-17,Tahiti,Nigeria,Nigeria,Jonathan Tehau,69,True,False
+2013-06-17,Tahiti,Nigeria,Nigeria,Nnamdi Oduamadi,76,False,False
+2013-06-17,Tahiti,Nigeria,Nigeria,Uwa Elderson Echiéjilé,80,False,False
+2013-06-20,Nigeria,Uruguay,Uruguay,Diego Lugano,19,False,False
+2013-06-20,Nigeria,Uruguay,Nigeria,Mikel John Obi,37,False,False
+2013-06-20,Nigeria,Uruguay,Uruguay,Diego Forlán,51,False,False
+2013-06-23,Nigeria,Spain,Spain,Jordi Alba,3,False,False
+2013-06-23,Nigeria,Spain,Spain,Fernando Torres,62,False,False
+2013-06-23,Nigeria,Spain,Spain,Jordi Alba,88,False,False
+2013-09-06,Ghana,Zambia,Ghana,Abdul Majeed Waris,17,False,False
+2013-09-06,Ghana,Zambia,Ghana,Kwadwo Asamoah,60,False,False
+2013-09-06,Ghana,Zambia,Zambia,Nathan Sinkala,71,False,False
+2013-09-07,Angola,Liberia,Angola,Guedes Lupapa,2,False,False
+2013-09-07,Angola,Liberia,Angola,Mabululu,48,False,False
+2013-09-07,Angola,Liberia,Angola,Guilherme Afonso,61,False,False
+2013-09-07,Angola,Liberia,Angola,Abdul Nzayinawo,64,False,False
+2013-09-07,Angola,Liberia,Liberia,Marcus Macauley,79,False,False
+2013-09-07,Burkina Faso,Gabon,Burkina Faso,Préjuce Nakoulma,53,False,False
+2013-09-07,Central African Republic,Ethiopia,Central African Republic,Salif Kéïta,22,False,False
+2013-09-07,Central African Republic,Ethiopia,Ethiopia,Saladin Said,48,False,False
+2013-09-07,Central African Republic,Ethiopia,Ethiopia,Minyahil Teshome,61,False,False
+2013-09-07,Gambia,Tanzania,Gambia,Mustapha Jarju,44,False,False
+2013-09-07,Gambia,Tanzania,Gambia,Mustapha Jarju,51,False,False
+2013-09-07,Ivory Coast,Morocco,Morocco,Youssef El-Arabi,52,False,False
+2013-09-07,Ivory Coast,Morocco,Ivory Coast,Didier Drogba,83,False,True
+2013-09-07,Niger,Congo,Niger,Mahamane Cissé,35,False,False
+2013-09-07,Niger,Congo,Congo,Fabrice N'Guessi,66,False,False
+2013-09-07,Niger,Congo,Niger,Kamilou Daouda,70,False,False
+2013-09-07,Niger,Congo,Congo,Ulrich Kapolongo,76,False,False
+2013-09-07,Nigeria,Malawi,Nigeria,Emmanuel Emenike,45,False,False
+2013-09-07,Nigeria,Malawi,Nigeria,Victor Moses,50,False,True
+2013-09-07,Senegal,Uganda,Senegal,Sadio Mané,85,False,False
+2013-09-07,Sierra Leone,Equatorial Guinea,Sierra Leone,Moustapha Bangura,20,False,False
+2013-09-07,Sierra Leone,Equatorial Guinea,Sierra Leone,Ibrahim Kargbo,38,False,True
+2013-09-07,Sierra Leone,Equatorial Guinea,Sierra Leone,Alhassan Kamara,68,False,False
+2013-09-07,Sierra Leone,Equatorial Guinea,Equatorial Guinea,Jimmy Bermúdez,85,False,False
+2013-09-07,Sierra Leone,Equatorial Guinea,Equatorial Guinea,Juvenal Edjogo-Owono,88,False,False
+2013-09-07,South Africa,Botswana,South Africa,Kermit Erasmus,28,False,False
+2013-09-07,South Africa,Botswana,South Africa,Dean Furman,45,False,False
+2013-09-07,South Africa,Botswana,Botswana,Jerome Ramatlhakwane,73,False,False
+2013-09-07,South Africa,Botswana,South Africa,Bernard Parker,84,False,False
+2013-09-07,South Africa,Botswana,South Africa,Bernard Parker,89,False,True
+2013-09-08,Benin,Rwanda,Benin,Mickaël Poté,36,False,False
+2013-09-08,Benin,Rwanda,Benin,Babatounde Bello,53,False,False
+2013-09-08,Cameroon,Libya,Cameroon,Aurélien Chedjou,41,False,False
+2013-09-08,Kenya,Namibia,Kenya,David Owino,6,False,False
+2013-09-08,Sudan,Lesotho,Sudan,Bakri Almadina,2,False,False
+2013-09-08,Sudan,Lesotho,Lesotho,Tsepo Seturumane,45,False,False
+2013-09-08,Sudan,Lesotho,Lesotho,Tsepo Lekhoana,75,False,False
+2013-09-08,Sudan,Lesotho,Lesotho,Tsoanelo Koetle,77,False,False
+2013-09-08,Togo,DR Congo,Togo,Lalawélé Atakora,35,False,False
+2013-09-08,Togo,DR Congo,DR Congo,Patou Ebunga-Simbi,81,False,False
+2013-09-08,Togo,DR Congo,Togo,Backer Aloenouvo,90,False,False
+2013-09-08,Zimbabwe,Mozambique,Zimbabwe,Masimba Mambare,42,False,False
+2013-09-08,Zimbabwe,Mozambique,Mozambique,Maninho,69,False,False
+2013-09-10,Algeria,Mali,Algeria,Hillal Soudani,50,False,False
+2013-09-10,Egypt,Guinea,Guinea,Adam El-Abd,4,True,False
+2013-09-10,Egypt,Guinea,Egypt,Hossam Ghaly,38,False,False
+2013-09-10,Egypt,Guinea,Egypt,Mohamed Aboutrika,51,False,True
+2013-09-10,Egypt,Guinea,Guinea,Seydouba Soumah,57,False,False
+2013-09-10,Egypt,Guinea,Egypt,Mohamed Salah,83,False,False
+2013-09-10,Egypt,Guinea,Egypt,Amr Zaki,86,False,False
+2013-10-12,Burkina Faso,Algeria,Burkina Faso,Jonathan Pitroipa,45,False,False
+2013-10-12,Burkina Faso,Algeria,Algeria,Sofiane Feghouli,50,False,False
+2013-10-12,Burkina Faso,Algeria,Burkina Faso,Djakaridja Koné,65,False,False
+2013-10-12,Burkina Faso,Algeria,Algeria,Carl Medjani,68,False,False
+2013-10-12,Burkina Faso,Algeria,Burkina Faso,Aristide Bancé,86,False,True
+2013-10-12,Ivory Coast,Senegal,Ivory Coast,Didier Drogba,3,False,True
+2013-10-12,Ivory Coast,Senegal,Ivory Coast,Ludovic Sané,14,True,False
+2013-10-12,Ivory Coast,Senegal,Ivory Coast,Salomon Kalou,49,False,False
+2013-10-12,Ivory Coast,Senegal,Senegal,Papiss Cissé,90,False,False
+2013-10-13,Ethiopia,Nigeria,Ethiopia,Behailu Assefa,57,False,False
+2013-10-13,Ethiopia,Nigeria,Nigeria,Emmanuel Emenike,67,False,False
+2013-10-13,Ethiopia,Nigeria,Nigeria,Emmanuel Emenike,90,False,True
+2013-10-15,Ghana,Egypt,Ghana,Asamoah Gyan,5,False,False
+2013-10-15,Ghana,Egypt,Ghana,Wael Gomaa,23,True,False
+2013-10-15,Ghana,Egypt,Egypt,Mohamed Aboutrika,41,False,True
+2013-10-15,Ghana,Egypt,Ghana,Abdul Majeed Waris,44,False,False
+2013-10-15,Ghana,Egypt,Ghana,Asamoah Gyan,53,False,False
+2013-10-15,Ghana,Egypt,Ghana,Sulley Muntari,72,False,True
+2013-10-15,Ghana,Egypt,Ghana,Christian Atsu,88,False,False
+2013-11-16,Nigeria,Ethiopia,Nigeria,Victor Moses,20,False,True
+2013-11-16,Nigeria,Ethiopia,Nigeria,Victor Obinna,81,False,False
+2013-11-16,Senegal,Ivory Coast,Senegal,Moussa Sow,72,False,True
+2013-11-16,Senegal,Ivory Coast,Ivory Coast,Salomon Kalou,90,False,False
+2013-11-17,Cameroon,Tunisia,Cameroon,Pierre Webó,3,False,False
+2013-11-17,Cameroon,Tunisia,Cameroon,Benjamin Moukandjo,29,False,False
+2013-11-17,Cameroon,Tunisia,Tunisia,Ahmed Akaïchi,50,False,False
+2013-11-17,Cameroon,Tunisia,Cameroon,Jean Makoun,65,False,False
+2013-11-17,Cameroon,Tunisia,Cameroon,Jean Makoun,85,False,False
+2013-11-19,Algeria,Burkina Faso,Algeria,Madjid Bougherra,49,False,False
+2013-11-19,Egypt,Ghana,Egypt,Amr Zaki,25,False,False
+2013-11-19,Egypt,Ghana,Egypt,Mohamed Nagy,83,False,False
+2013-11-19,Egypt,Ghana,Ghana,Kevin-Prince Boateng,88,False,False
+2014-06-13,Mexico,Cameroon,Mexico,Oribe Peralta,61,False,False
+2014-06-14,Ivory Coast,Japan,Japan,Keisuke Honda,16,False,False
+2014-06-14,Ivory Coast,Japan,Ivory Coast,Wilfried Bony,64,False,False
+2014-06-14,Ivory Coast,Japan,Ivory Coast,Gervinho,66,False,False
+2014-06-16,Ghana,United States,United States,Clint Dempsey,1,False,False
+2014-06-16,Ghana,United States,Ghana,André Ayew,82,False,False
+2014-06-16,Ghana,United States,United States,John Brooks,86,False,False
+2014-06-17,Belgium,Algeria,Algeria,Sofiane Feghouli,25,False,True
+2014-06-17,Belgium,Algeria,Belgium,Marouane Fellaini,70,False,False
+2014-06-17,Belgium,Algeria,Belgium,Dries Mertens,80,False,False
+2014-06-18,Cameroon,Croatia,Croatia,Ivica Olić,11,False,False
+2014-06-18,Cameroon,Croatia,Croatia,Ivan Perišić,48,False,False
+2014-06-18,Cameroon,Croatia,Croatia,Mario Mandžukić,61,False,False
+2014-06-18,Cameroon,Croatia,Croatia,Mario Mandžukić,73,False,False
+2014-06-19,Colombia,Ivory Coast,Colombia,James Rodríguez,64,False,False
+2014-06-19,Colombia,Ivory Coast,Colombia,Juan Fernando Quintero,70,False,False
+2014-06-19,Colombia,Ivory Coast,Ivory Coast,Gervinho,73,False,False
+2014-06-21,Germany,Ghana,Germany,Mario Götze,51,False,False
+2014-06-21,Germany,Ghana,Ghana,André Ayew,54,False,False
+2014-06-21,Germany,Ghana,Ghana,Asamoah Gyan,63,False,False
+2014-06-21,Germany,Ghana,Germany,Miroslav Klose,71,False,False
+2014-06-21,Nigeria,Bosnia and Herzegovina,Nigeria,Peter Odemwingie,29,False,False
+2014-06-22,South Korea,Algeria,Algeria,Islam Slimani,26,False,False
+2014-06-22,South Korea,Algeria,Algeria,Rafik Halliche,28,False,False
+2014-06-22,South Korea,Algeria,Algeria,Abdelmoumene Djabou,38,False,False
+2014-06-22,South Korea,Algeria,South Korea,Son Heung-min,50,False,False
+2014-06-22,South Korea,Algeria,Algeria,Yacine Brahimi,62,False,False
+2014-06-22,South Korea,Algeria,South Korea,Koo Ja-cheol,72,False,False
+2014-06-23,Brazil,Cameroon,Brazil,Neymar,17,False,False
+2014-06-23,Brazil,Cameroon,Cameroon,Joël Matip,26,False,False
+2014-06-23,Brazil,Cameroon,Brazil,Neymar,35,False,False
+2014-06-23,Brazil,Cameroon,Brazil,Fred,49,False,False
+2014-06-23,Brazil,Cameroon,Brazil,Fernandinho,84,False,False
+2014-06-24,Greece,Ivory Coast,Greece,Andreas Samaris,42,False,False
+2014-06-24,Greece,Ivory Coast,Ivory Coast,Wilfried Bony,74,False,False
+2014-06-24,Greece,Ivory Coast,Greece,Georgios Samaras,90,False,True
+2014-06-25,Nigeria,Argentina,Argentina,Lionel Messi,3,False,False
+2014-06-25,Nigeria,Argentina,Nigeria,Ahmed Musa,4,False,False
+2014-06-25,Nigeria,Argentina,Argentina,Lionel Messi,45,False,False
+2014-06-25,Nigeria,Argentina,Nigeria,Ahmed Musa,47,False,False
+2014-06-25,Nigeria,Argentina,Argentina,Marcos Rojo,50,False,False
+2014-06-26,Algeria,Russia,Russia,Aleksandr Kokorin,6,False,False
+2014-06-26,Algeria,Russia,Algeria,Islam Slimani,60,False,False
+2014-06-26,Portugal,Ghana,Portugal,John Boye,31,True,False
+2014-06-26,Portugal,Ghana,Ghana,Asamoah Gyan,57,False,False
+2014-06-26,Portugal,Ghana,Portugal,Cristiano Ronaldo,80,False,False
+2014-06-30,France,Nigeria,France,Paul Pogba,79,False,False
+2014-06-30,France,Nigeria,France,Joseph Yobo,90,True,False
+2014-06-30,Germany,Algeria,Germany,André Schürrle,92,False,False
+2014-06-30,Germany,Algeria,Germany,Mesut Özil,120,False,False
+2014-06-30,Germany,Algeria,Algeria,Abdelmoumene Djabou,120,False,False
+2015-01-17,Burkina Faso,Gabon,Gabon,Pierre-Emerick Aubameyang,19,False,False
+2015-01-17,Burkina Faso,Gabon,Gabon,Malick Evouna,72,False,False
+2015-01-17,Equatorial Guinea,Congo,Equatorial Guinea,Emilio Nsue,16,False,False
+2015-01-17,Equatorial Guinea,Congo,Congo,Thievy Bifouma,87,False,False
+2015-01-18,Tunisia,Cape Verde,Tunisia,Mohamed Ali Manser,70,False,False
+2015-01-18,Tunisia,Cape Verde,Cape Verde,Héldon Ramos,78,False,True
+2015-01-18,Zambia,DR Congo,Zambia,Given Singuluma,2,False,False
+2015-01-18,Zambia,DR Congo,DR Congo,Yannick Bolasie,66,False,False
+2015-01-19,Algeria,South Africa,South Africa,Thuso Phala,51,False,False
+2015-01-19,Algeria,South Africa,Algeria,Thulani Hlatshwayo,67,True,False
+2015-01-19,Algeria,South Africa,Algeria,Faouzi Ghoulam,72,False,False
+2015-01-19,Algeria,South Africa,Algeria,Islam Slimani,83,False,False
+2015-01-19,Ghana,Senegal,Ghana,André Ayew,14,False,True
+2015-01-19,Ghana,Senegal,Senegal,Mame Biram Diouf,58,False,False
+2015-01-19,Ghana,Senegal,Senegal,Moussa Sow,90,False,False
+2015-01-20,Ivory Coast,Guinea,Guinea,Mohamed Yattara,36,False,False
+2015-01-20,Ivory Coast,Guinea,Ivory Coast,Seydou Doumbia,72,False,False
+2015-01-20,Mali,Cameroon,Mali,Sambou Yatabaré,71,False,False
+2015-01-20,Mali,Cameroon,Cameroon,Ambroise Oyongo,84,False,False
+2015-01-21,Gabon,Congo,Congo,Prince Oniangué,48,False,False
+2015-01-22,Zambia,Tunisia,Zambia,Emmanuel Mayuka,60,False,False
+2015-01-22,Zambia,Tunisia,Tunisia,Ahmed Akaïchi,70,False,False
+2015-01-22,Zambia,Tunisia,Tunisia,Yassine Chikhaoui,89,False,False
+2015-01-23,Ghana,Algeria,Ghana,Asamoah Gyan,90,False,False
+2015-01-23,South Africa,Senegal,South Africa,Oupa Manyisa,47,False,False
+2015-01-23,South Africa,Senegal,Senegal,Kara Mbodji,60,False,False
+2015-01-24,Cameroon,Guinea,Cameroon,Benjamin Moukandjo,13,False,False
+2015-01-24,Cameroon,Guinea,Guinea,Ibrahima Traoré,42,False,False
+2015-01-24,Ivory Coast,Mali,Mali,Bakary Sako,7,False,False
+2015-01-24,Ivory Coast,Mali,Ivory Coast,Max Gradel,86,False,False
+2015-01-25,Congo,Burkina Faso,Congo,Thievy Bifouma,51,False,False
+2015-01-25,Congo,Burkina Faso,Burkina Faso,Aristide Bancé,86,False,False
+2015-01-25,Congo,Burkina Faso,Congo,Fabrice Ondama,87,False,False
+2015-01-25,Equatorial Guinea,Gabon,Equatorial Guinea,Javier Balboa,55,False,True
+2015-01-25,Equatorial Guinea,Gabon,Equatorial Guinea,Iban Salvador,85,False,False
+2015-01-26,DR Congo,Tunisia,Tunisia,Ahmed Akaïchi,31,False,False
+2015-01-26,DR Congo,Tunisia,DR Congo,Jeremy Bokila,66,False,False
+2015-01-27,Senegal,Algeria,Algeria,Riyad Mahrez,11,False,False
+2015-01-27,Senegal,Algeria,Algeria,Nabil Bentaleb,82,False,False
+2015-01-27,South Africa,Ghana,South Africa,Mandla Masango,17,False,False
+2015-01-27,South Africa,Ghana,Ghana,John Boye,73,False,False
+2015-01-27,South Africa,Ghana,Ghana,André Ayew,83,False,False
+2015-01-28,Cameroon,Ivory Coast,Ivory Coast,Max Gradel,35,False,False
+2015-01-28,Guinea,Mali,Guinea,Kévin Constant,15,False,True
+2015-01-28,Guinea,Mali,Mali,Modibo Maïga,47,False,False
+2015-01-31,Congo,DR Congo,Congo,Férébory Doré,55,False,False
+2015-01-31,Congo,DR Congo,Congo,Thievy Bifouma,62,False,False
+2015-01-31,Congo,DR Congo,DR Congo,Dieumerci Mbokani,65,False,False
+2015-01-31,Congo,DR Congo,DR Congo,Jeremy Bokila,75,False,False
+2015-01-31,Congo,DR Congo,DR Congo,Joël Kimwaki,81,False,False
+2015-01-31,Congo,DR Congo,DR Congo,Dieumerci Mbokani,90,False,False
+2015-01-31,Equatorial Guinea,Tunisia,Tunisia,Ahmed Akaïchi,70,False,False
+2015-01-31,Equatorial Guinea,Tunisia,Equatorial Guinea,Javier Balboa,90,False,True
+2015-01-31,Equatorial Guinea,Tunisia,Equatorial Guinea,Javier Balboa,102,False,False
+2015-02-01,Ghana,Guinea,Ghana,Christian Atsu,4,False,False
+2015-02-01,Ghana,Guinea,Ghana,Kwesi Appiah,44,False,False
+2015-02-01,Ghana,Guinea,Ghana,Christian Atsu,61,False,False
+2015-02-01,Ivory Coast,Algeria,Ivory Coast,Wilfried Bony,26,False,False
+2015-02-01,Ivory Coast,Algeria,Algeria,Hillal Soudani,51,False,False
+2015-02-01,Ivory Coast,Algeria,Ivory Coast,Wilfried Bony,68,False,False
+2015-02-01,Ivory Coast,Algeria,Ivory Coast,Gervinho,90,False,False
+2015-02-04,DR Congo,Ivory Coast,Ivory Coast,Yaya Touré,20,False,False
+2015-02-04,DR Congo,Ivory Coast,DR Congo,Dieumerci Mbokani,24,False,True
+2015-02-04,DR Congo,Ivory Coast,Ivory Coast,Gervinho,41,False,False
+2015-02-04,DR Congo,Ivory Coast,Ivory Coast,Wilfried Kanon,68,False,False
+2015-02-05,Equatorial Guinea,Ghana,Ghana,Jordan Ayew,42,False,True
+2015-02-05,Equatorial Guinea,Ghana,Ghana,Mubarak Wakaso,45,False,False
+2015-02-05,Equatorial Guinea,Ghana,Ghana,André Ayew,75,False,False
+2015-10-07,Mauritius,Kenya,Kenya,Johanna Omolo,19,False,False
+2015-10-07,Mauritius,Kenya,Kenya,Ayub Masika,23,False,False
+2015-10-07,Mauritius,Kenya,Kenya,Haron Shakava,49,False,False
+2015-10-07,Mauritius,Kenya,Mauritius,Andy Sophie,67,False,True
+2015-10-07,Mauritius,Kenya,Mauritius,Jonathan Bru,78,False,False
+2015-10-07,Mauritius,Kenya,Kenya,Johanna Omolo,82,False,False
+2015-10-07,Mauritius,Kenya,Kenya,Michael Olunga,87,False,False
+2015-10-07,Seychelles,Burundi,Burundi,Fiston Abdul Razak,15,False,False
+2015-10-07,South Sudan,Mauritania,Mauritania,Boubacar Bagili,3,False,False
+2015-10-07,South Sudan,Mauritania,South Sudan,Dominic Abui Pretino,5,False,False
+2015-10-07,Tanzania,Malawi,Tanzania,Mbwana Samatta,19,False,False
+2015-10-07,Tanzania,Malawi,Tanzania,Thomas Ulimwengu,23,False,False
+2015-10-08,Liberia,Guinea-Bissau,Liberia,William Jebor,35,False,True
+2015-10-08,Liberia,Guinea-Bissau,Guinea-Bissau,Amido Baldé,62,False,False
+2015-10-08,São Tomé and Príncipe,Ethiopia,São Tomé and Príncipe,Luís Leal,86,False,False
+2015-10-09,Gambia,Namibia,Namibia,Willy Stephanus,61,False,False
+2015-10-09,Gambia,Namibia,Gambia,Abdou Jammeh,78,False,False
+2015-10-09,Somalia,Niger,Niger,Moussa Maâzou,58,False,False
+2015-10-09,Somalia,Niger,Niger,Moussa Maâzou,61,False,True
+2015-10-10,Chad,Sierra Leone,Chad,Léger Djimrangar,47,False,False
+2015-10-10,Eritrea,Botswana,Botswana,Galabgwe Moyana,22,False,False
+2015-10-10,Eritrea,Botswana,Botswana,Joel Mogorosi,64,False,False
+2015-10-10,Madagascar,Central African Republic,Madagascar,Michael Rabeson,26,False,False
+2015-10-10,Madagascar,Central African Republic,Madagascar,Njiva Rakotoharimalala,39,False,False
+2015-10-10,Madagascar,Central African Republic,Madagascar,Johann Paul,66,False,False
+2015-10-11,Ethiopia,São Tomé and Príncipe,Ethiopia,Dawit Fekadu,1,False,False
+2015-10-11,Ethiopia,São Tomé and Príncipe,Ethiopia,Gatoch Panom,47,False,True
+2015-10-11,Ethiopia,São Tomé and Príncipe,Ethiopia,Ramkel Lok,74,False,False
+2015-10-11,Malawi,Tanzania,Malawi,John Banda,42,False,False
+2015-10-13,Botswana,Eritrea,Eritrea,Henok Goitom,9,False,False
+2015-10-13,Botswana,Eritrea,Botswana,Mogakolodi Ngele,15,False,False
+2015-10-13,Botswana,Eritrea,Botswana,Joel Mogorosi,21,False,False
+2015-10-13,Botswana,Eritrea,Botswana,Mogakolodi Ngele,79,False,False
+2015-10-13,Burundi,Seychelles,Burundi,Fiston Abdul Razak,71,False,True
+2015-10-13,Burundi,Seychelles,Burundi,Fiston Abdul Razak,81,False,False
+2015-10-13,Guinea-Bissau,Liberia,Liberia,William Jebor,9,False,False
+2015-10-13,Guinea-Bissau,Liberia,Liberia,William Jebor,12,False,False
+2015-10-13,Guinea-Bissau,Liberia,Guinea-Bissau,Ibraime Cassamá,45,False,False
+2015-10-13,Guinea-Bissau,Liberia,Liberia,William Jebor,90,False,False
+2015-10-13,Lesotho,Comoros,Lesotho,Tsepo Seturumane,18,False,False
+2015-10-13,Lesotho,Comoros,Comoros,Mohamed M'Changama,70,False,False
+2015-10-13,Madagascar,Central African Republic,Central African Republic,Eudes Dagoulou,7,False,False
+2015-10-13,Madagascar,Central African Republic,Madagascar,Falimery Ramanamahefa,18,False,False
+2015-10-13,Madagascar,Central African Republic,Madagascar,Anicet Abel,37,False,False
+2015-10-13,Madagascar,Central African Republic,Central African Republic,Demba Malick,45,False,False
+2015-10-13,Mauritania,South Sudan,Mauritania,Bessam,3,False,False
+2015-10-13,Mauritania,South Sudan,Mauritania,Boubacar Bagili,61,False,False
+2015-10-13,Mauritania,South Sudan,Mauritania,Moussa Samba,84,False,False
+2015-10-13,Mauritania,South Sudan,Mauritania,Ismaël Diakité,90,False,False
+2015-10-13,Namibia,Gambia,Gambia,Pa Dibba,9,False,False
+2015-10-13,Namibia,Gambia,Namibia,Willy Stephanus,42,False,False
+2015-10-13,Namibia,Gambia,Namibia,Hendrik Somaeb,64,False,False
+2015-10-13,Niger,Somalia,Niger,Mahamane Cissé,13,False,False
+2015-10-13,Niger,Somalia,Niger,Moussa Maâzou,18,False,False
+2015-10-13,Niger,Somalia,Niger,Moussa Maâzou,32,False,False
+2015-10-13,Niger,Somalia,Niger,Mahamane Cissé,67,False,False
+2015-10-13,Sierra Leone,Chad,Chad,Léger Djimrangar,45,False,False
+2015-10-13,Sierra Leone,Chad,Sierra Leone,Alhaji Kamara,70,False,False
+2015-10-13,Sierra Leone,Chad,Sierra Leone,Abdul Sesay,81,False,False
+2015-11-11,Mozambique,Gabon,Mozambique,Hélder Pelembe,54,False,False
+2015-11-11,Sudan,Zambia,Zambia,Winston Kalengo,28,False,False
+2015-11-12,Benin,Burkina Faso,Benin,Stéphane Sessègnon,45,False,True
+2015-11-12,Benin,Burkina Faso,Burkina Faso,Préjuce Nakoulma,51,False,False
+2015-11-12,Benin,Burkina Faso,Benin,Babatounde Bello,84,False,False
+2015-11-12,Burundi,DR Congo,DR Congo,Yannick Bolasie,5,False,False
+2015-11-12,Burundi,DR Congo,Burundi,Cédric Amissi,38,False,False
+2015-11-12,Burundi,DR Congo,Burundi,Cédric Amissi,83,False,False
+2015-11-12,Burundi,DR Congo,DR Congo,Firmin Ndombe Mubele,86,False,False
+2015-11-12,Burundi,DR Congo,DR Congo,Firmin Ndombe Mubele,88,False,False
+2015-11-12,Morocco,Equatorial Guinea,Morocco,Youssef El-Arabi,30,False,False
+2015-11-12,Morocco,Equatorial Guinea,Morocco,Yacine Bammou,66,False,False
+2015-11-12,Namibia,Guinea,Guinea,Naby Keïta,27,False,False
+2015-11-12,Togo,Uganda,Uganda,Farouk Miya,39,False,False
+2015-11-13,Angola,South Africa,Angola,Gelson,2,False,False
+2015-11-13,Angola,South Africa,South Africa,Tokelo Rantie,13,False,False
+2015-11-13,Angola,South Africa,South Africa,Thamsanqa Gabuza,20,False,False
+2015-11-13,Angola,South Africa,South Africa,Andile Jali,80,False,True
+2015-11-13,Kenya,Cape Verde,Kenya,Michael Olunga,9,False,False
+2015-11-13,Liberia,Ivory Coast,Ivory Coast,Gohi Bi Zoro Cyriac,44,False,False
+2015-11-13,Libya,Rwanda,Libya,Faisal Al Badri,46,False,True
+2015-11-13,Madagascar,Senegal,Madagascar,Faneva Imà Andriatsima,27,False,False
+2015-11-13,Madagascar,Senegal,Madagascar,Njiva Rakotoharimalala,59,False,False
+2015-11-13,Madagascar,Senegal,Senegal,Mame Biram Diouf,71,False,False
+2015-11-13,Madagascar,Senegal,Senegal,Sadio Mané,81,False,False
+2015-11-13,Mauritania,Tunisia,Mauritania,Oumar N'Diaye,22,False,False
+2015-11-13,Mauritania,Tunisia,Tunisia,Wahbi Khazri,62,False,False
+2015-11-13,Mauritania,Tunisia,Tunisia,Yassine Chikhaoui,68,False,False
+2015-11-13,Niger,Cameroon,Cameroon,Stéphane Mbia,36,False,False
+2015-11-13,Niger,Cameroon,Cameroon,Vincent Aboubakar,39,False,False
+2015-11-13,Niger,Cameroon,Cameroon,Edgar Salli,40,False,False
+2015-11-14,Botswana,Mali,Botswana,Tapiwa Gadibolae,14,False,False
+2015-11-14,Botswana,Mali,Botswana,Joel Mogorosi,24,False,False
+2015-11-14,Botswana,Mali,Mali,Samba Sow,56,False,False
+2015-11-14,Chad,Egypt,Chad,Ezechiel N'Douassel,73,False,False
+2015-11-14,Ethiopia,Congo,Ethiopia,Getaneh Kebede,41,False,False
+2015-11-14,Ethiopia,Congo,Congo,Thievy Bifouma,43,False,False
+2015-11-14,Ethiopia,Congo,Congo,Fabrice Ondama,63,False,False
+2015-11-14,Ethiopia,Congo,Congo,Delvin N'Dinga,75,False,False
+2015-11-14,Ethiopia,Congo,Congo,Hardy Binguila,81,False,False
+2015-11-14,Ethiopia,Congo,Ethiopia,Dawit Fekadu,82,False,False
+2015-11-14,Ethiopia,Congo,Ethiopia,Shimelis Bekele,90,False,False
+2015-11-14,Gabon,Mozambique,Gabon,Malick Evouna,2,False,False
+2015-11-14,Tanzania,Algeria,Tanzania,Elias Maguri,43,False,False
+2015-11-14,Tanzania,Algeria,Tanzania,Mbwana Samatta,55,False,False
+2015-11-14,Tanzania,Algeria,Algeria,Islam Slimani,72,False,False
+2015-11-14,Tanzania,Algeria,Algeria,Islam Slimani,75,False,False
+2015-11-15,Equatorial Guinea,Morocco,Equatorial Guinea,Rui da Gracia,14,False,False
+2015-11-15,Guinea,Namibia,Guinea,Idrissa Sylla,43,False,False
+2015-11-15,Guinea,Namibia,Guinea,Naby Keïta,79,False,False
+2015-11-15,Uganda,Togo,Uganda,Geofrey Massa,4,False,False
+2015-11-15,Uganda,Togo,Uganda,Farouk Miya,41,False,False
+2015-11-15,Uganda,Togo,Uganda,Farouk Miya,45,False,False
+2015-11-15,Zambia,Sudan,Zambia,Lubambo Musonda,59,False,False
+2015-11-15,Zambia,Sudan,Zambia,Winston Kalengo,81,False,False
+2015-11-17,Algeria,Tanzania,Algeria,Yacine Brahimi,1,False,False
+2015-11-17,Algeria,Tanzania,Algeria,Faouzi Ghoulam,23,False,False
+2015-11-17,Algeria,Tanzania,Algeria,Riyad Mahrez,43,False,False
+2015-11-17,Algeria,Tanzania,Algeria,Islam Slimani,49,False,True
+2015-11-17,Algeria,Tanzania,Algeria,Faouzi Ghoulam,59,False,True
+2015-11-17,Algeria,Tanzania,Algeria,Carl Medjani,72,False,False
+2015-11-17,Algeria,Tanzania,Algeria,Islam Slimani,75,False,False
+2015-11-17,Burkina Faso,Benin,Burkina Faso,Jonathan Pitroipa,17,False,True
+2015-11-17,Burkina Faso,Benin,Burkina Faso,Bertrand Traoré,70,False,False
+2015-11-17,Cape Verde,Kenya,Cape Verde,Héldon Ramos,45,False,False
+2015-11-17,Cape Verde,Kenya,Cape Verde,Héldon Ramos,52,False,False
+2015-11-17,Congo,Ethiopia,Ethiopia,Getaneh Kebede,28,False,False
+2015-11-17,Congo,Ethiopia,Congo,Francis N'Ganga,48,False,False
+2015-11-17,Congo,Ethiopia,Congo,Thievy Bifouma,53,False,False
+2015-11-17,Egypt,Chad,Egypt,Mohamed Elneny,5,False,False
+2015-11-17,Egypt,Chad,Egypt,Abdallah El Said,10,False,False
+2015-11-17,Egypt,Chad,Egypt,Ahmed Hassan Mahgoub,36,False,False
+2015-11-17,Egypt,Chad,Egypt,Ahmed Hassan Mahgoub,40,False,False
+2015-11-17,Ghana,Comoros,Ghana,Mubarak Wakaso,18,False,False
+2015-11-17,Ghana,Comoros,Ghana,Jordan Ayew,85,False,False
+2015-11-17,Ivory Coast,Liberia,Ivory Coast,Giovanni Sio,16,False,False
+2015-11-17,Ivory Coast,Liberia,Ivory Coast,Giovanni Sio,35,False,False
+2015-11-17,Ivory Coast,Liberia,Ivory Coast,Jean Seri,64,False,False
+2015-11-17,Mali,Botswana,Mali,Cheick Diabaté,10,False,True
+2015-11-17,Mali,Botswana,Mali,Bakary Sako,30,False,False
+2015-11-17,Nigeria,Eswatini,Nigeria,Moses Simon,51,False,False
+2015-11-17,Nigeria,Eswatini,Nigeria,Efe Ambrose,87,False,False
+2015-11-17,Rwanda,Libya,Libya,Mohamed El Monir,36,False,False
+2015-11-17,Rwanda,Libya,Rwanda,Jacques Tuyisenge,45,False,False
+2015-11-17,Rwanda,Libya,Libya,Mohamed Al Ghanodi,48,False,False
+2015-11-17,Rwanda,Libya,Libya,Mohamed El Monir,90,False,False
+2015-11-17,Senegal,Madagascar,Senegal,Cheikhou Kouyaté,20,False,False
+2015-11-17,Senegal,Madagascar,Senegal,Moussa Konaté,53,False,False
+2015-11-17,Senegal,Madagascar,Senegal,Mame Biram Diouf,82,False,False
+2015-11-17,South Africa,Angola,South Africa,Manucho Diniz,66,True,False
+2015-11-17,Tunisia,Mauritania,Tunisia,Syam Ben Youssef,51,False,False
+2015-11-17,Tunisia,Mauritania,Mauritania,Cheikh Moulaye Ahmed,71,False,False
+2015-11-17,Tunisia,Mauritania,Tunisia,Saad Bguir,84,False,False
+2016-10-08,Burkina Faso,South Africa,South Africa,Dean Furman,80,False,False
+2016-10-08,Burkina Faso,South Africa,Burkina Faso,Banou Diawara,89,False,False
+2016-10-08,DR Congo,Libya,DR Congo,Dieumerci Mbokani,6,False,False
+2016-10-08,DR Congo,Libya,DR Congo,Jonathan Bolingi,45,False,False
+2016-10-08,DR Congo,Libya,DR Congo,Dieumerci Mbokani,57,False,False
+2016-10-08,DR Congo,Libya,DR Congo,Firmin Ndombe Mubele,68,False,False
+2016-10-08,Ivory Coast,Mali,Mali,Sambou Yatabaré,18,False,False
+2016-10-08,Ivory Coast,Mali,Ivory Coast,Jonathan Kodjia,26,False,False
+2016-10-08,Ivory Coast,Mali,Ivory Coast,Salif Coulibaly,31,True,False
+2016-10-08,Ivory Coast,Mali,Ivory Coast,Gervinho,34,False,False
+2016-10-08,Senegal,Cape Verde,Senegal,Keita Baldé,24,False,False
+2016-10-08,Senegal,Cape Verde,Senegal,Moussa Sow,80,False,False
+2016-10-09,Algeria,Cameroon,Algeria,Hillal Soudani,7,False,False
+2016-10-09,Algeria,Cameroon,Cameroon,Benjamin Moukandjo,24,False,False
+2016-10-09,Congo,Egypt,Congo,Férébory Doré,24,False,False
+2016-10-09,Congo,Egypt,Egypt,Mohamed Salah,41,False,False
+2016-10-09,Congo,Egypt,Egypt,Abdallah El Said,58,False,False
+2016-10-09,Tunisia,Guinea,Tunisia,Aymen Abdennour,58,False,False
+2016-10-09,Tunisia,Guinea,Tunisia,Änis Ben-Hatira,79,False,False
+2016-10-09,Zambia,Nigeria,Nigeria,Alex Iwobi,33,False,False
+2016-10-09,Zambia,Nigeria,Nigeria,Kelechi Iheanacho,43,False,False
+2016-10-09,Zambia,Nigeria,Zambia,Collins Mbesuma,71,False,False
+2016-11-11,Libya,Tunisia,Tunisia,Wahbi Khazri,50,False,True
+2016-11-12,Cameroon,Zambia,Zambia,Collins Mbesuma,34,False,False
+2016-11-12,Cameroon,Zambia,Cameroon,Vincent Aboubakar,45,False,True
+2016-11-12,Cape Verde,Burkina Faso,Burkina Faso,Issoufou Dayo,2,False,False
+2016-11-12,Cape Verde,Burkina Faso,Burkina Faso,Préjuce Nakoulma,28,False,False
+2016-11-12,Nigeria,Algeria,Nigeria,Victor Moses,24,False,False
+2016-11-12,Nigeria,Algeria,Nigeria,Mikel John Obi,41,False,False
+2016-11-12,Nigeria,Algeria,Algeria,Nabil Bentaleb,66,False,False
+2016-11-12,Nigeria,Algeria,Nigeria,Victor Moses,90,False,False
+2016-11-12,Uganda,Congo,Uganda,Farouk Miya,17,False,False
+2016-11-13,Egypt,Ghana,Egypt,Mohamed Salah,42,False,True
+2016-11-13,Egypt,Ghana,Egypt,Abdallah El Said,85,False,False
+2016-11-13,Guinea,DR Congo,Guinea,Seydouba Soumah,23,False,True
+2016-11-13,Guinea,DR Congo,DR Congo,Neeskens Kebano,54,False,False
+2016-11-13,Guinea,DR Congo,DR Congo,Yannick Bolasie,57,False,False
+2017-01-14,Burkina Faso,Cameroon,Cameroon,Benjamin Moukandjo,35,False,False
+2017-01-14,Burkina Faso,Cameroon,Burkina Faso,Issoufou Dayo,75,False,False
+2017-01-14,Gabon,Guinea-Bissau,Gabon,Pierre-Emerick Aubameyang,52,False,False
+2017-01-14,Gabon,Guinea-Bissau,Guinea-Bissau,Juary Soares,90,False,False
+2017-01-15,Algeria,Zimbabwe,Algeria,Riyad Mahrez,12,False,False
+2017-01-15,Algeria,Zimbabwe,Zimbabwe,Kudakwashe Mahachi,17,False,False
+2017-01-15,Algeria,Zimbabwe,Zimbabwe,Nyasha Mushekwi,29,False,True
+2017-01-15,Algeria,Zimbabwe,Algeria,Riyad Mahrez,82,False,False
+2017-01-15,Tunisia,Senegal,Senegal,Sadio Mané,10,False,True
+2017-01-15,Tunisia,Senegal,Senegal,Kara Mbodji,30,False,False
+2017-01-16,DR Congo,Morocco,DR Congo,Junior Kabananga,55,False,False
+2017-01-17,Ghana,Uganda,Ghana,André Ayew,32,False,True
+2017-01-18,Cameroon,Guinea-Bissau,Guinea-Bissau,Piqueti,13,False,False
+2017-01-18,Cameroon,Guinea-Bissau,Cameroon,Sébastien Siani,61,False,False
+2017-01-18,Cameroon,Guinea-Bissau,Cameroon,Michael Ngadeu-Ngadjui,78,False,False
+2017-01-18,Gabon,Burkina Faso,Burkina Faso,Préjuce Nakoulma,23,False,False
+2017-01-18,Gabon,Burkina Faso,Gabon,Pierre-Emerick Aubameyang,38,False,True
+2017-01-19,Algeria,Tunisia,Tunisia,Aïssa Mandi,50,True,False
+2017-01-19,Algeria,Tunisia,Tunisia,Naïm Sliti,66,False,True
+2017-01-19,Algeria,Tunisia,Algeria,Sofiane Hanni,90,False,False
+2017-01-19,Senegal,Zimbabwe,Senegal,Sadio Mané,9,False,False
+2017-01-19,Senegal,Zimbabwe,Senegal,Henri Saivet,13,False,False
+2017-01-20,Ivory Coast,DR Congo,DR Congo,Neeskens Kebano,10,False,False
+2017-01-20,Ivory Coast,DR Congo,Ivory Coast,Wilfried Bony,25,False,False
+2017-01-20,Ivory Coast,DR Congo,DR Congo,Junior Kabananga,28,False,False
+2017-01-20,Ivory Coast,DR Congo,Ivory Coast,Serey Dié,67,False,False
+2017-01-20,Morocco,Togo,Togo,Mathieu Dossevi,5,False,False
+2017-01-20,Morocco,Togo,Morocco,Aziz Bouhaddouz,14,False,False
+2017-01-20,Morocco,Togo,Morocco,Romain Saïss,21,False,False
+2017-01-20,Morocco,Togo,Morocco,Youssef En-Nesyri,72,False,False
+2017-01-21,Egypt,Uganda,Egypt,Abdallah El Said,89,False,False
+2017-01-21,Ghana,Mali,Ghana,Asamoah Gyan,21,False,False
+2017-01-22,Guinea-Bissau,Burkina Faso,Burkina Faso,Rudinilson Silva,12,True,False
+2017-01-22,Guinea-Bissau,Burkina Faso,Burkina Faso,Bertrand Traoré,58,False,False
+2017-01-23,Senegal,Algeria,Algeria,Islam Slimani,10,False,False
+2017-01-23,Senegal,Algeria,Senegal,Papakouli Diop,43,False,False
+2017-01-23,Senegal,Algeria,Algeria,Islam Slimani,52,False,False
+2017-01-23,Senegal,Algeria,Senegal,Moussa Sow,53,False,False
+2017-01-23,Zimbabwe,Tunisia,Tunisia,Naïm Sliti,9,False,False
+2017-01-23,Zimbabwe,Tunisia,Tunisia,Youssef Msakni,22,False,False
+2017-01-23,Zimbabwe,Tunisia,Tunisia,Taha Yassine Khenissi,36,False,False
+2017-01-23,Zimbabwe,Tunisia,Zimbabwe,Knowledge Musona,42,False,False
+2017-01-23,Zimbabwe,Tunisia,Tunisia,Wahbi Khazri,45,False,True
+2017-01-23,Zimbabwe,Tunisia,Zimbabwe,Tendai Ndoro,58,False,False
+2017-01-24,Morocco,Ivory Coast,Morocco,Rachid Alioui,64,False,False
+2017-01-24,Togo,DR Congo,DR Congo,Junior Kabananga,29,False,False
+2017-01-24,Togo,DR Congo,DR Congo,Firmin Ndombe Mubele,54,False,False
+2017-01-24,Togo,DR Congo,Togo,Kodjo Fo-Doh Laba,69,False,False
+2017-01-24,Togo,DR Congo,DR Congo,Paul-José M'Poku,80,False,False
+2017-01-25,Egypt,Ghana,Egypt,Mohamed Salah,11,False,False
+2017-01-25,Uganda,Mali,Uganda,Farouk Miya,70,False,False
+2017-01-25,Uganda,Mali,Mali,Yves Bissouma,73,False,False
+2017-01-28,Burkina Faso,Tunisia,Burkina Faso,Aristide Bancé,81,False,False
+2017-01-28,Burkina Faso,Tunisia,Burkina Faso,Préjuce Nakoulma,85,False,False
+2017-01-29,DR Congo,Ghana,Ghana,Jordan Ayew,63,False,False
+2017-01-29,DR Congo,Ghana,DR Congo,Paul-José M'Poku,68,False,False
+2017-01-29,DR Congo,Ghana,Ghana,André Ayew,78,False,True
+2017-01-29,Egypt,Morocco,Egypt,Kahraba,88,False,False
+2017-02-01,Burkina Faso,Egypt,Egypt,Mohamed Salah,66,False,False
+2017-02-01,Burkina Faso,Egypt,Burkina Faso,Aristide Bancé,73,False,False
+2017-02-02,Cameroon,Ghana,Cameroon,Michael Ngadeu-Ngadjui,72,False,False
+2017-02-02,Cameroon,Ghana,Cameroon,Christian Bassogog,90,False,False
+2017-02-04,Burkina Faso,Ghana,Burkina Faso,Alain Traoré,89,False,False
+2017-02-05,Egypt,Cameroon,Egypt,Mohamed Elneny,22,False,False
+2017-02-05,Egypt,Cameroon,Cameroon,Nicolas Nkoulou,59,False,False
+2017-02-05,Egypt,Cameroon,Cameroon,Vincent Aboubakar,88,False,False
+2017-06-18,Cameroon,Chile,Chile,Arturo Vidal,81,False,False
+2017-06-18,Cameroon,Chile,Chile,Eduardo Vargas,90,False,False
+2017-06-22,Cameroon,Australia,Cameroon,André-Frank Zambo Anguissa,45,False,False
+2017-06-22,Cameroon,Australia,Australia,Mark Milligan,60,False,True
+2017-06-25,Germany,Cameroon,Germany,Kerem Demirbay,48,False,False
+2017-06-25,Germany,Cameroon,Germany,Timo Werner,66,False,False
+2017-06-25,Germany,Cameroon,Cameroon,Vincent Aboubakar,78,False,False
+2017-06-25,Germany,Cameroon,Germany,Timo Werner,81,False,False
+2017-08-31,Guinea,Libya,Guinea,Naby Keïta,8,False,False
+2017-08-31,Guinea,Libya,Guinea,Demba Camara,23,False,False
+2017-08-31,Guinea,Libya,Libya,Motasem Sabbou,87,False,False
+2017-08-31,Guinea,Libya,Libya,Akram Zuway,88,False,False
+2017-08-31,Guinea,Libya,Guinea,Alkhaly Bangoura,90,False,False
+2017-08-31,Uganda,Egypt,Uganda,Emmanuel Okwi,51,False,False
+2017-09-01,Cape Verde,South Africa,South Africa,Tokelo Rantie,14,False,False
+2017-09-01,Cape Verde,South Africa,Cape Verde,Nuno Miguel Monteiro Rocha,33,False,False
+2017-09-01,Cape Verde,South Africa,Cape Verde,Nuno Miguel Monteiro Rocha,38,False,True
+2017-09-01,Ghana,Congo,Congo,Thievy Bifouma,18,False,False
+2017-09-01,Ghana,Congo,Ghana,Thomas Partey,86,False,False
+2017-09-01,Morocco,Mali,Morocco,Hakim Ziyech,19,False,True
+2017-09-01,Morocco,Mali,Morocco,Khalid Boutaïb,27,False,False
+2017-09-01,Morocco,Mali,Morocco,Hakim Ziyech,60,False,False
+2017-09-01,Morocco,Mali,Morocco,Achraf Hakimi,72,False,False
+2017-09-01,Morocco,Mali,Morocco,Fayçal Fajr,80,False,False
+2017-09-01,Morocco,Mali,Morocco,Mimoun Mahi,88,False,False
+2017-09-01,Nigeria,Cameroon,Nigeria,Odion Ighalo,29,False,False
+2017-09-01,Nigeria,Cameroon,Nigeria,Mikel John Obi,43,False,False
+2017-09-01,Nigeria,Cameroon,Nigeria,Victor Moses,56,False,False
+2017-09-01,Nigeria,Cameroon,Nigeria,Kelechi Iheanacho,76,False,False
+2017-09-01,Tunisia,DR Congo,Tunisia,Yassine Meriah,18,False,True
+2017-09-01,Tunisia,DR Congo,DR Congo,Cédric Bakambu,43,False,False
+2017-09-01,Tunisia,DR Congo,Tunisia,Ghailene Chaalali,47,False,False
+2017-09-02,Gabon,Ivory Coast,Ivory Coast,Max Gradel,53,False,False
+2017-09-02,Gabon,Ivory Coast,Ivory Coast,Seydou Doumbia,77,False,False
+2017-09-02,Gabon,Ivory Coast,Ivory Coast,Seydou Doumbia,83,False,False
+2017-09-02,Zambia,Algeria,Zambia,Brian Mwila,6,False,False
+2017-09-02,Zambia,Algeria,Zambia,Brian Mwila,32,False,False
+2017-09-02,Zambia,Algeria,Algeria,Yacine Brahimi,54,False,False
+2017-09-02,Zambia,Algeria,Zambia,Enock Mwepu,88,False,False
+2017-09-04,Cameroon,Nigeria,Nigeria,Moses Simon,30,False,False
+2017-09-04,Cameroon,Nigeria,Cameroon,Vincent Aboubakar,74,False,True
+2017-09-04,Libya,Guinea,Libya,Hamdou Elhouni,36,False,False
+2017-09-05,Algeria,Zambia,Zambia,Patson Daka,66,False,False
+2017-09-05,Burkina Faso,Senegal,Burkina Faso,Bertrand Traoré,8,False,False
+2017-09-05,Burkina Faso,Senegal,Senegal,Ismaïla Sarr,26,False,False
+2017-09-05,Burkina Faso,Senegal,Senegal,Sadio Mané,75,False,False
+2017-09-05,Burkina Faso,Senegal,Burkina Faso,Alain Traoré,88,False,False
+2017-09-05,Congo,Ghana,Ghana,Richmond Boakye,22,False,False
+2017-09-05,Congo,Ghana,Ghana,Thomas Partey,26,False,False
+2017-09-05,Congo,Ghana,Congo,Vladis-Emmerson Illoy-Ayyet,43,False,False
+2017-09-05,Congo,Ghana,Ghana,Richmond Boakye,45,False,False
+2017-09-05,Congo,Ghana,Ghana,Thomas Partey,68,False,False
+2017-09-05,Congo,Ghana,Ghana,Richmond Boakye,84,False,False
+2017-09-05,DR Congo,Tunisia,DR Congo,Chancel Mbemba,10,False,False
+2017-09-05,DR Congo,Tunisia,DR Congo,Paul-José M'Poku,47,False,False
+2017-09-05,DR Congo,Tunisia,Tunisia,Wilfred Moke,77,True,False
+2017-09-05,DR Congo,Tunisia,Tunisia,Anice Badri,78,False,False
+2017-09-05,Egypt,Uganda,Egypt,Mohamed Salah,6,False,False
+2017-09-05,Ivory Coast,Gabon,Gabon,Axel Méyé,20,False,False
+2017-09-05,Ivory Coast,Gabon,Gabon,Mario Lemina,30,False,False
+2017-09-05,Ivory Coast,Gabon,Ivory Coast,Maxwel Cornet,58,False,False
+2017-09-05,South Africa,Cape Verde,Cape Verde,Garry Rodrigues,51,False,False
+2017-09-05,South Africa,Cape Verde,Cape Verde,Garry Rodrigues,66,False,False
+2017-09-05,South Africa,Cape Verde,South Africa,Andile Jali,89,False,False
+2017-10-07,Cameroon,Algeria,Cameroon,Clinton N'Jie,25,False,False
+2017-10-07,Cameroon,Algeria,Cameroon,Franck Pangop,88,False,False
+2017-10-07,Cape Verde,Senegal,Senegal,Diafra Sakho,82,False,False
+2017-10-07,Cape Verde,Senegal,Senegal,Cheikh N'Doye,90,False,False
+2017-10-07,Guinea,Tunisia,Guinea,Naby Keïta,36,False,False
+2017-10-07,Guinea,Tunisia,Tunisia,Youssef Msakni,45,False,False
+2017-10-07,Guinea,Tunisia,Tunisia,Youssef Msakni,74,False,False
+2017-10-07,Guinea,Tunisia,Tunisia,Mohamed Amine Ben Amor,83,False,False
+2017-10-07,Guinea,Tunisia,Tunisia,Youssef Msakni,90,False,False
+2017-10-07,Libya,DR Congo,DR Congo,Cédric Bakambu,50,False,False
+2017-10-07,Libya,DR Congo,Libya,Ali Elmusrati,68,False,False
+2017-10-07,Libya,DR Congo,DR Congo,Firmin Ndombe Mubele,74,False,False
+2017-10-07,Morocco,Gabon,Morocco,Khalid Boutaïb,38,False,False
+2017-10-07,Morocco,Gabon,Morocco,Khalid Boutaïb,56,False,False
+2017-10-07,Morocco,Gabon,Morocco,Khalid Boutaïb,71,False,False
+2017-10-07,Nigeria,Zambia,Nigeria,Alex Iwobi,73,False,False
+2017-10-07,South Africa,Burkina Faso,South Africa,Percy Tau,2,False,False
+2017-10-07,South Africa,Burkina Faso,South Africa,Themba Zwane,34,False,False
+2017-10-07,South Africa,Burkina Faso,South Africa,Sibusiso Vilakazi,45,False,False
+2017-10-07,South Africa,Burkina Faso,Burkina Faso,Alain Traoré,86,False,False
+2017-10-08,Egypt,Congo,Egypt,Mohamed Salah,62,False,False
+2017-10-08,Egypt,Congo,Congo,Arnold Bouka Moutou,87,False,False
+2017-10-08,Egypt,Congo,Egypt,Mohamed Salah,90,False,True
+2017-11-10,South Africa,Senegal,Senegal,Diafra Sakho,11,False,False
+2017-11-10,South Africa,Senegal,Senegal,Thamsanqa Mkhize,38,True,False
+2017-11-11,DR Congo,Guinea,DR Congo,Ousmane Sidibé,61,True,False
+2017-11-11,DR Congo,Guinea,Guinea,Keita Karamokoba,71,False,False
+2017-11-11,DR Congo,Guinea,DR Congo,Jonathan Bolingi,90,False,True
+2017-11-11,DR Congo,Guinea,DR Congo,Neeskens Kebano,90,False,False
+2017-11-11,Ivory Coast,Morocco,Morocco,Nabil Dirar,24,False,False
+2017-11-11,Ivory Coast,Morocco,Morocco,Medhi Benatia,30,False,False
+2017-11-11,Zambia,Cameroon,Zambia,Patson Daka,25,False,False
+2017-11-11,Zambia,Cameroon,Cameroon,André-Frank Zambo Anguissa,30,False,False
+2017-11-11,Zambia,Cameroon,Zambia,Brian Mwila,64,False,False
+2017-11-11,Zambia,Cameroon,Cameroon,Banana Yaya,90,False,False
+2017-11-12,Congo,Uganda,Congo,Marvin Baudry,10,False,False
+2017-11-12,Congo,Uganda,Uganda,Milton Karisa,11,False,False
+2017-11-12,Ghana,Egypt,Egypt,Shikabala,61,False,False
+2017-11-12,Ghana,Egypt,Ghana,Edwin Gyasi,63,False,False
+2017-11-14,Burkina Faso,Cape Verde,Burkina Faso,Préjuce Nakoulma,45,False,False
+2017-11-14,Burkina Faso,Cape Verde,Burkina Faso,Préjuce Nakoulma,57,False,False
+2017-11-14,Burkina Faso,Cape Verde,Burkina Faso,Préjuce Nakoulma,62,False,False
+2017-11-14,Burkina Faso,Cape Verde,Burkina Faso,Banou Diawara,90,False,False
+2017-11-14,Senegal,South Africa,Senegal,Opa Nguette,55,False,False
+2017-11-14,Senegal,South Africa,South Africa,Percy Tau,63,False,False
+2017-11-14,Senegal,South Africa,Senegal,Kara Mbodji,90,False,False
+2018-06-15,Egypt,Uruguay,Uruguay,José María Giménez,89,False,False
+2018-06-15,Morocco,Iran,Iran,Aziz Bouhaddouz,90,True,False
+2018-06-16,Croatia,Nigeria,Croatia,Oghenekaro Etebo,32,True,False
+2018-06-16,Croatia,Nigeria,Croatia,Luka Modrić,71,False,True
+2018-06-18,Tunisia,England,England,Harry Kane,11,False,False
+2018-06-18,Tunisia,England,Tunisia,Ferjani Sassi,35,False,True
+2018-06-18,Tunisia,England,England,Harry Kane,90,False,False
+2018-06-19,Poland,Senegal,Senegal,Thiago Cionek,37,True,False
+2018-06-19,Poland,Senegal,Senegal,M'Baye Niang,60,False,False
+2018-06-19,Poland,Senegal,Poland,Grzegorz Krychowiak,86,False,False
+2018-06-19,Russia,Egypt,Russia,Ahmed Fathy,47,True,False
+2018-06-19,Russia,Egypt,Russia,Denis Cheryshev,59,False,False
+2018-06-19,Russia,Egypt,Russia,Artem Dzyuba,62,False,False
+2018-06-19,Russia,Egypt,Egypt,Mohamed Salah,73,False,True
+2018-06-20,Portugal,Morocco,Portugal,Cristiano Ronaldo,4,False,False
+2018-06-22,Nigeria,Iceland,Nigeria,Ahmed Musa,49,False,False
+2018-06-22,Nigeria,Iceland,Nigeria,Ahmed Musa,75,False,False
+2018-06-23,Belgium,Tunisia,Belgium,Eden Hazard,6,False,True
+2018-06-23,Belgium,Tunisia,Belgium,Romelu Lukaku,16,False,False
+2018-06-23,Belgium,Tunisia,Tunisia,Dylan Bronn,18,False,False
+2018-06-23,Belgium,Tunisia,Belgium,Romelu Lukaku,45,False,False
+2018-06-23,Belgium,Tunisia,Belgium,Eden Hazard,51,False,False
+2018-06-23,Belgium,Tunisia,Belgium,Michy Batshuayi,90,False,False
+2018-06-23,Belgium,Tunisia,Tunisia,Wahbi Khazri,90,False,False
+2018-06-24,Japan,Senegal,Senegal,Sadio Mané,11,False,False
+2018-06-24,Japan,Senegal,Japan,Takashi Inui,34,False,False
+2018-06-24,Japan,Senegal,Senegal,Moussa Wagué,71,False,False
+2018-06-24,Japan,Senegal,Japan,Keisuke Honda,78,False,False
+2018-06-25,Saudi Arabia,Egypt,Egypt,Mohamed Salah,22,False,False
+2018-06-25,Saudi Arabia,Egypt,Saudi Arabia,Salman Al-Faraj,45,False,True
+2018-06-25,Saudi Arabia,Egypt,Saudi Arabia,Salem Al-Dawsari,90,False,False
+2018-06-25,Spain,Morocco,Morocco,Khalid Boutaïb,14,False,False
+2018-06-25,Spain,Morocco,Spain,Isco,19,False,False
+2018-06-25,Spain,Morocco,Morocco,Youssef En-Nesyri,81,False,False
+2018-06-25,Spain,Morocco,Spain,Iago Aspas,90,False,False
+2018-06-26,Nigeria,Argentina,Argentina,Lionel Messi,14,False,False
+2018-06-26,Nigeria,Argentina,Nigeria,Victor Moses,51,False,True
+2018-06-26,Nigeria,Argentina,Argentina,Marcos Rojo,86,False,False
+2018-06-28,Panama,Tunisia,Panama,Yassine Meriah,33,True,False
+2018-06-28,Panama,Tunisia,Tunisia,Fakhreddine Ben Youssef,51,False,False
+2018-06-28,Panama,Tunisia,Tunisia,Wahbi Khazri,66,False,False
+2018-06-28,Senegal,Colombia,Colombia,Yerry Mina,74,False,False
+2019-06-21,Egypt,Zimbabwe,Egypt,Trézéguet,41,False,False
+2019-06-22,DR Congo,Uganda,Uganda,Patrick Kaddu,14,False,False
+2019-06-22,DR Congo,Uganda,Uganda,Emmanuel Okwi,48,False,False
+2019-06-22,Guinea,Madagascar,Guinea,Sory Kaba,34,False,False
+2019-06-22,Guinea,Madagascar,Madagascar,Anicet Abel,49,False,False
+2019-06-22,Guinea,Madagascar,Madagascar,Carolus Andriamatsinoro,55,False,False
+2019-06-22,Guinea,Madagascar,Guinea,François Kamano,66,False,True
+2019-06-22,Nigeria,Burundi,Nigeria,Odion Ighalo,77,False,False
+2019-06-23,Algeria,Kenya,Algeria,Baghdad Bounedjah,34,False,True
+2019-06-23,Algeria,Kenya,Algeria,Riyad Mahrez,43,False,False
+2019-06-23,Morocco,Namibia,Morocco,Itamunua Keimuine,89,True,False
+2019-06-23,Senegal,Tanzania,Senegal,Keita Baldé,28,False,False
+2019-06-23,Senegal,Tanzania,Senegal,Krépin Diatta,64,False,False
+2019-06-24,Ivory Coast,South Africa,Ivory Coast,Jonathan Kodjia,64,False,False
+2019-06-24,Mali,Mauritania,Mali,Abdoulay Diaby,37,False,False
+2019-06-24,Mali,Mauritania,Mali,Moussa Marega,45,False,True
+2019-06-24,Mali,Mauritania,Mali,Adama Traoré,55,False,False
+2019-06-24,Mali,Mauritania,Mauritania,Moctar Sidi El Hacen,72,False,True
+2019-06-24,Mali,Mauritania,Mali,Adama Traoré,74,False,False
+2019-06-24,Tunisia,Angola,Tunisia,Youssef Msakni,34,False,True
+2019-06-24,Tunisia,Angola,Angola,Djalma Campos,73,False,False
+2019-06-25,Cameroon,Guinea-Bissau,Cameroon,Banana Yaya,66,False,False
+2019-06-25,Cameroon,Guinea-Bissau,Cameroon,Stéphane Bahoken,69,False,False
+2019-06-25,Ghana,Benin,Benin,Mickaël Poté,2,False,False
+2019-06-25,Ghana,Benin,Ghana,André Ayew,9,False,False
+2019-06-25,Ghana,Benin,Ghana,Jordan Ayew,42,False,False
+2019-06-25,Ghana,Benin,Benin,Mickaël Poté,63,False,False
+2019-06-26,Egypt,DR Congo,Egypt,Ahmed Elmohamady,25,False,False
+2019-06-26,Egypt,DR Congo,Egypt,Mohamed Salah,43,False,False
+2019-06-26,Nigeria,Guinea,Nigeria,Kenneth Omeruo,73,False,False
+2019-06-26,Uganda,Zimbabwe,Uganda,Emmanuel Okwi,12,False,False
+2019-06-26,Uganda,Zimbabwe,Zimbabwe,Khama Billiat,40,False,False
+2019-06-27,Kenya,Tanzania,Tanzania,Simon Msuva,6,False,False
+2019-06-27,Kenya,Tanzania,Kenya,Michael Olunga,39,False,False
+2019-06-27,Kenya,Tanzania,Tanzania,Mbwana Samatta,40,False,False
+2019-06-27,Kenya,Tanzania,Kenya,Johanna Omolo,62,False,False
+2019-06-27,Kenya,Tanzania,Kenya,Michael Olunga,80,False,False
+2019-06-27,Madagascar,Burundi,Madagascar,Marco Ilaimaharitra,76,False,False
+2019-06-27,Senegal,Algeria,Algeria,Youcef Belaïli,49,False,False
+2019-06-28,Morocco,Ivory Coast,Morocco,Youssef En-Nesyri,23,False,False
+2019-06-28,South Africa,Namibia,South Africa,Bongani Zungu,68,False,False
+2019-06-28,Tunisia,Mali,Mali,Diadie Samassékou,60,False,False
+2019-06-28,Tunisia,Mali,Tunisia,Wahbi Khazri,70,False,False
+2019-06-30,Burundi,Guinea,Guinea,Mohamed Yattara,25,False,False
+2019-06-30,Burundi,Guinea,Guinea,Mohamed Yattara,52,False,False
+2019-06-30,Egypt,Uganda,Egypt,Mohamed Salah,36,False,False
+2019-06-30,Egypt,Uganda,Egypt,Ahmed Elmohamady,45,False,False
+2019-06-30,Madagascar,Nigeria,Madagascar,Lalaïna Nomenjanahary,13,False,False
+2019-06-30,Madagascar,Nigeria,Madagascar,Carolus Andriamatsinoro,53,False,False
+2019-06-30,Zimbabwe,DR Congo,DR Congo,Jonathan Bolingi,4,False,False
+2019-06-30,Zimbabwe,DR Congo,DR Congo,Cédric Bakambu,34,False,False
+2019-06-30,Zimbabwe,DR Congo,DR Congo,Cédric Bakambu,65,False,True
+2019-06-30,Zimbabwe,DR Congo,DR Congo,Britt Assombalonga,78,False,False
+2019-07-01,Kenya,Senegal,Senegal,Ismaïla Sarr,63,False,False
+2019-07-01,Kenya,Senegal,Senegal,Sadio Mané,71,False,False
+2019-07-01,Kenya,Senegal,Senegal,Sadio Mané,78,False,True
+2019-07-01,Namibia,Ivory Coast,Ivory Coast,Max Gradel,39,False,False
+2019-07-01,Namibia,Ivory Coast,Ivory Coast,Serey Dié,58,False,False
+2019-07-01,Namibia,Ivory Coast,Namibia,Joslin Kamatuka,71,False,False
+2019-07-01,Namibia,Ivory Coast,Ivory Coast,Wilfried Zaha,84,False,False
+2019-07-01,Namibia,Ivory Coast,Ivory Coast,Maxwel Cornet,89,False,False
+2019-07-01,South Africa,Morocco,Morocco,Mbark Boussoufa,90,False,False
+2019-07-01,Tanzania,Algeria,Algeria,Islam Slimani,35,False,False
+2019-07-01,Tanzania,Algeria,Algeria,Adam Ounas,39,False,False
+2019-07-01,Tanzania,Algeria,Algeria,Adam Ounas,45,False,False
+2019-07-02,Angola,Mali,Mali,Amadou Haidara,37,False,False
+2019-07-02,Guinea-Bissau,Ghana,Ghana,Jordan Ayew,46,False,False
+2019-07-02,Guinea-Bissau,Ghana,Ghana,Thomas Partey,72,False,False
+2019-07-05,Morocco,Benin,Benin,Moise Adilehou,53,False,False
+2019-07-05,Morocco,Benin,Morocco,Youssef En-Nesyri,76,False,False
+2019-07-05,Uganda,Senegal,Senegal,Sadio Mané,15,False,False
+2019-07-06,Egypt,South Africa,South Africa,Thembinkosi Lorch,85,False,False
+2019-07-06,Nigeria,Cameroon,Nigeria,Odion Ighalo,19,False,False
+2019-07-06,Nigeria,Cameroon,Cameroon,Stéphane Bahoken,41,False,False
+2019-07-06,Nigeria,Cameroon,Cameroon,Clinton N'Jie,44,False,False
+2019-07-06,Nigeria,Cameroon,Nigeria,Odion Ighalo,63,False,False
+2019-07-06,Nigeria,Cameroon,Nigeria,Alex Iwobi,66,False,False
+2019-07-07,Algeria,Guinea,Algeria,Youcef Belaïli,24,False,False
+2019-07-07,Algeria,Guinea,Algeria,Riyad Mahrez,57,False,False
+2019-07-07,Algeria,Guinea,Algeria,Adam Ounas,82,False,False
+2019-07-07,Madagascar,DR Congo,Madagascar,Ibrahim Amada,9,False,False
+2019-07-07,Madagascar,DR Congo,DR Congo,Cédric Bakambu,21,False,False
+2019-07-07,Madagascar,DR Congo,Madagascar,Faneva Imà Andriatsima,77,False,False
+2019-07-07,Madagascar,DR Congo,DR Congo,Chancel Mbemba,90,False,False
+2019-07-08,Ghana,Tunisia,Tunisia,Taha Yassine Khenissi,73,False,False
+2019-07-08,Ghana,Tunisia,Ghana,Rami Bedoui,90,True,False
+2019-07-08,Mali,Ivory Coast,Ivory Coast,Wilfried Zaha,76,False,False
+2019-07-10,Nigeria,South Africa,Nigeria,Samuel Chukwueze,27,False,False
+2019-07-10,Nigeria,South Africa,South Africa,Bongani Zungu,71,False,False
+2019-07-10,Nigeria,South Africa,Nigeria,William Troost-Ekong,89,False,False
+2019-07-10,Senegal,Benin,Senegal,Idrissa Gueye,70,False,False
+2019-07-11,Ivory Coast,Algeria,Algeria,Sofiane Feghouli,20,False,False
+2019-07-11,Ivory Coast,Algeria,Ivory Coast,Jonathan Kodjia,62,False,False
+2019-07-11,Madagascar,Tunisia,Tunisia,Ferjani Sassi,52,False,False
+2019-07-11,Madagascar,Tunisia,Tunisia,Youssef Msakni,60,False,False
+2019-07-11,Madagascar,Tunisia,Tunisia,Naïm Sliti,90,False,False
+2019-07-14,Algeria,Nigeria,Algeria,William Troost-Ekong,40,True,False
+2019-07-14,Algeria,Nigeria,Nigeria,Odion Ighalo,72,False,True
+2019-07-14,Algeria,Nigeria,Algeria,Riyad Mahrez,90,False,False
+2019-07-14,Senegal,Tunisia,Senegal,Dylan Bronn,101,True,False
+2019-07-17,Tunisia,Nigeria,Nigeria,Odion Ighalo,3,False,False
+2019-07-19,Senegal,Algeria,Algeria,Baghdad Bounedjah,2,False,False
+2019-09-04,Burundi,Tanzania,Burundi,Cédric Amissi,81,False,False
+2019-09-04,Burundi,Tanzania,Tanzania,Simon Msuva,85,False,False
+2019-09-04,Eritrea,Namibia,Namibia,Peter Shalulile,50,False,False
+2019-09-04,Eritrea,Namibia,Namibia,Esey Tesfay,58,True,False
+2019-09-04,Eritrea,Namibia,Eritrea,Ali Sulieman,65,False,False
+2019-09-04,Liberia,Sierra Leone,Liberia,Terrence Tisdell,18,False,True
+2019-09-04,Liberia,Sierra Leone,Sierra Leone,Kwame Quee,56,False,False
+2019-09-04,Liberia,Sierra Leone,Liberia,Mohammed Sangare,82,False,True
+2019-09-04,Liberia,Sierra Leone,Liberia,Sam Johnson,88,False,False
+2019-09-04,Mauritius,Mozambique,Mozambique,Telinho,10,False,False
+2019-09-04,South Sudan,Equatorial Guinea,Equatorial Guinea,Luis Meseguer,34,False,False
+2019-09-04,South Sudan,Equatorial Guinea,South Sudan,Niko Kata,75,True,False
+2019-09-04,São Tomé and Príncipe,Guinea-Bissau,Guinea-Bissau,Joseph Mendes,85,False,True
+2019-09-05,Chad,Sudan,Sudan,Ramadan Agab,13,False,False
+2019-09-05,Chad,Sudan,Sudan,Ramadan Agab,67,False,False
+2019-09-05,Chad,Sudan,Sudan,Ramadan Agab,74,False,False
+2019-09-05,Chad,Sudan,Chad,Ezechiel N'Douassel,85,False,True
+2019-09-05,Seychelles,Rwanda,Rwanda,Muhadjiri Hakizimana,32,False,False
+2019-09-05,Seychelles,Rwanda,Rwanda,Yannick Mukunzi,36,False,False
+2019-09-05,Seychelles,Rwanda,Rwanda,Meddie Kagere,80,False,False
+2019-09-05,Somalia,Zimbabwe,Somalia,Anwar Shakunda,86,False,False
+2019-09-06,Comoros,Togo,Togo,Kodjo Fo-Doh Laba,34,False,False
+2019-09-06,Comoros,Togo,Comoros,Ibroihim Djoudja,49,False,False
+2019-09-06,Gambia,Angola,Angola,Wilson Gaspar,31,False,False
+2019-09-08,Equatorial Guinea,South Sudan,Equatorial Guinea,Emilio Nsue,72,False,False
+2019-09-08,Lesotho,Ethiopia,Ethiopia,Nkau Lerotholi,50,True,False
+2019-09-08,Lesotho,Ethiopia,Lesotho,Tsepo Seturumane,56,False,False
+2019-09-08,Sierra Leone,Liberia,Sierra Leone,Kei Kamara,55,False,False
+2019-09-08,Tanzania,Burundi,Tanzania,Mbwana Samatta,29,False,False
+2019-09-08,Tanzania,Burundi,Burundi,Fiston Abdul Razak,45,False,False
+2019-09-10,Angola,Gambia,Angola,Geraldo,41,False,False
+2019-09-10,Angola,Gambia,Gambia,Assan Ceesay,65,False,False
+2019-09-10,Angola,Gambia,Angola,Fábio Abreu,68,False,False
+2019-09-10,Guinea-Bissau,São Tomé and Príncipe,São Tomé and Príncipe,Iniesta,12,False,False
+2019-09-10,Guinea-Bissau,São Tomé and Príncipe,Guinea-Bissau,Joseph Mendes,66,False,False
+2019-09-10,Guinea-Bissau,São Tomé and Príncipe,Guinea-Bissau,Joseph Mendes,77,False,False
+2019-09-10,Malawi,Botswana,Malawi,Gerald Phiri Jr.,81,False,True
+2019-09-10,Mozambique,Mauritius,Mozambique,Clésio,6,False,False
+2019-09-10,Mozambique,Mauritius,Mozambique,Geny Catamo,77,False,True
+2019-09-10,Namibia,Eritrea,Namibia,Absalom Iimbondi,25,False,False
+2019-09-10,Namibia,Eritrea,Namibia,Peter Shalulile,90,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Djihad Bizimana,16,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Meddie Kagere,27,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Jacques Tuyisenge,29,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Jacques Tuyisenge,34,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Meddie Kagere,51,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Yannick Mukunzi,57,False,False
+2019-09-10,Rwanda,Seychelles,Rwanda,Muhadjiri Hakizimana,79,False,False
+2019-09-10,Togo,Comoros,Togo,Kassim M'Dahoma,10,True,False
+2019-09-10,Togo,Comoros,Togo,Gilles Sunu,71,False,False
+2019-09-10,Zimbabwe,Somalia,Zimbabwe,Marshall Munetsi,77,False,False
+2019-09-10,Zimbabwe,Somalia,Somalia,Omar Mohamed,85,False,False
+2019-09-10,Zimbabwe,Somalia,Zimbabwe,Admiral Muskwe,86,False,False
+2019-09-10,Zimbabwe,Somalia,Zimbabwe,Khama Billiat,90,False,False
+2021-09-01,Central African Republic,Cape Verde,Cape Verde,Júlio Tavares,36,False,False
+2021-09-01,Central African Republic,Cape Verde,Central African Republic,Tresór Toropité,53,False,False
+2021-09-01,Egypt,Angola,Egypt,Mohamed Magdy,5,False,True
+2021-09-01,Guinea-Bissau,Guinea,Guinea,François Kamano,7,False,False
+2021-09-01,Guinea-Bissau,Guinea,Guinea-Bissau,Joseph Mendes,51,False,False
+2021-09-01,Libya,Gabon,Gabon,André Biyogo Poko,11,False,False
+2021-09-01,Libya,Gabon,Libya,Ali Salama,27,False,False
+2021-09-01,Libya,Gabon,Libya,Sanad Al Warfali,90,False,False
+2021-09-01,Mali,Rwanda,Mali,Adama Traoré,19,False,False
+2021-09-01,Senegal,Togo,Senegal,Sadio Mané,56,False,False
+2021-09-01,Senegal,Togo,Senegal,Abdou Diallo,81,False,False
+2021-09-02,Algeria,Djibouti,Algeria,Islam Slimani,5,False,False
+2021-09-02,Algeria,Djibouti,Algeria,Islam Slimani,25,False,True
+2021-09-02,Algeria,Djibouti,Algeria,Ramy Bensebaini,27,False,False
+2021-09-02,Algeria,Djibouti,Algeria,Baghdad Bounedjah,40,False,True
+2021-09-02,Algeria,Djibouti,Algeria,Islam Slimani,46,False,False
+2021-09-02,Algeria,Djibouti,Algeria,Islam Slimani,53,False,False
+2021-09-02,Algeria,Djibouti,Algeria,Riyad Mahrez,67,False,False
+2021-09-02,Algeria,Djibouti,Algeria,Ramiz Zerrouki,69,False,False
+2021-09-02,DR Congo,Tanzania,DR Congo,Dieumerci Mbokani,23,False,False
+2021-09-02,DR Congo,Tanzania,Tanzania,Simon Msuva,36,False,False
+2021-09-02,Madagascar,Benin,Benin,Steve Mounié,22,False,False
+2021-09-02,Morocco,Sudan,Morocco,Nayef Aguerd,10,False,False
+2021-09-02,Morocco,Sudan,Morocco,Abuaagla Abdalla,53,True,False
+2021-09-02,Namibia,Congo,Namibia,Charles Hambira,24,False,False
+2021-09-02,Namibia,Congo,Congo,Charles Hambira,57,True,False
+2021-09-02,Niger,Burkina Faso,Burkina Faso,Lassina Traoré,76,False,True
+2021-09-02,Niger,Burkina Faso,Burkina Faso,Mohamed Konaté,79,False,False
+2021-09-03,Cameroon,Malawi,Cameroon,Vincent Aboubakar,9,False,False
+2021-09-03,Cameroon,Malawi,Cameroon,Michael Ngadeu-Ngadjui,22,False,False
+2021-09-03,Ghana,Ethiopia,Ghana,Mubarak Wakaso,35,False,False
+2021-09-03,Mauritania,Zambia,Zambia,Enock Mwepu,10,False,False
+2021-09-03,Mauritania,Zambia,Zambia,Prince Mumba,57,False,False
+2021-09-03,Mauritania,Zambia,Mauritania,Mamadou Niass,69,False,False
+2021-09-03,Nigeria,Liberia,Nigeria,Kelechi Iheanacho,22,False,False
+2021-09-03,Nigeria,Liberia,Nigeria,Kelechi Iheanacho,44,False,False
+2021-09-03,Tunisia,Equatorial Guinea,Tunisia,Dylan Bronn,54,False,False
+2021-09-03,Tunisia,Equatorial Guinea,Tunisia,Ellyes Skhiri,78,False,False
+2021-09-03,Tunisia,Equatorial Guinea,Tunisia,Wahbi Khazri,82,False,True
+2021-09-05,Gabon,Egypt,Gabon,Jim Allevinah,73,False,False
+2021-09-05,Gabon,Egypt,Egypt,Mostafa Mohamed,90,False,False
+2021-09-05,Rwanda,Kenya,Kenya,Michael Olunga,10,False,False
+2021-09-05,Rwanda,Kenya,Rwanda,Abdul Rwatubyaye,21,False,False
+2021-09-05,Togo,Namibia,Namibia,Elmo Kambindu,53,False,False
+2021-09-06,Benin,DR Congo,DR Congo,Dieumerci Mbokani,11,False,False
+2021-09-06,Benin,DR Congo,Benin,Jordan Adéoti,33,False,False
+2021-09-06,Djibouti,Niger,Djibouti,Anas Farah Ali,32,False,False
+2021-09-06,Djibouti,Niger,Niger,Victorien Adebayor,49,False,False
+2021-09-06,Djibouti,Niger,Niger,Victorien Adebayor,56,False,False
+2021-09-06,Djibouti,Niger,Niger,Mohamed Wonkoye,65,False,True
+2021-09-06,Djibouti,Niger,Niger,Amadou Sabo,68,False,False
+2021-09-06,Djibouti,Niger,Djibouti,Warsama Hassan,90,False,False
+2021-09-06,Ivory Coast,Cameroon,Ivory Coast,Sébastien Haller,20,False,True
+2021-09-06,Ivory Coast,Cameroon,Ivory Coast,Sébastien Haller,29,False,False
+2021-09-06,Ivory Coast,Cameroon,Cameroon,Moumi Ngamaleu,61,False,True
+2021-09-06,Liberia,Central African Republic,Liberia,Kpah Sherman,86,False,False
+2021-09-06,South Africa,Ghana,South Africa,Bongokuhle Hlongwane,83,False,False
+2021-09-07,Angola,Libya,Libya,Omar Al Khouja,43,False,False
+2021-09-07,Burkina Faso,Algeria,Algeria,Sofiane Feghouli,18,False,False
+2021-09-07,Burkina Faso,Algeria,Burkina Faso,Abdoul Tapsoba,64,False,False
+2021-09-07,Cape Verde,Nigeria,Cape Verde,Dylan Tavares,19,False,False
+2021-09-07,Cape Verde,Nigeria,Nigeria,Victor Osimhen,30,False,False
+2021-09-07,Cape Verde,Nigeria,Nigeria,Kenny Rocha Santos,76,True,False
+2021-09-07,Congo,Senegal,Senegal,Boulaye Dia,27,False,False
+2021-09-07,Congo,Senegal,Congo,Silvère Ganvoula,45,False,True
+2021-09-07,Congo,Senegal,Senegal,Ismaïla Sarr,82,False,False
+2021-09-07,Congo,Senegal,Senegal,Sadio Mané,87,False,True
+2021-09-07,Equatorial Guinea,Mauritania,Equatorial Guinea,Iban Salvador,59,False,True
+2021-09-07,Ethiopia,Zimbabwe,Ethiopia,Aschalew Tamene,90,False,True
+2021-09-07,Malawi,Mozambique,Malawi,Richard Mbulu,10,False,False
+2021-09-07,Sudan,Guinea-Bissau,Guinea-Bissau,Piqueti,8,False,False
+2021-09-07,Sudan,Guinea-Bissau,Guinea-Bissau,Frédéric Mendy,11,False,False
+2021-09-07,Sudan,Guinea-Bissau,Guinea-Bissau,Piqueti,39,False,False
+2021-09-07,Sudan,Guinea-Bissau,Sudan,Mohamed Abdelrahman,55,False,False
+2021-09-07,Sudan,Guinea-Bissau,Guinea-Bissau,Mama Baldé,82,False,False
+2021-09-07,Sudan,Guinea-Bissau,Sudan,Mohamed Abdelrahman,90,False,False
+2021-09-07,Tanzania,Madagascar,Tanzania,Erasto Nyoni,2,False,True
+2021-09-07,Tanzania,Madagascar,Tanzania,Novatus Dismas,26,False,False
+2021-09-07,Tanzania,Madagascar,Madagascar,Njiva Rakotoharimalala,36,False,False
+2021-09-07,Tanzania,Madagascar,Madagascar,Thomas Fontaine,45,False,False
+2021-09-07,Tanzania,Madagascar,Tanzania,Feisal Salum,53,False,False
+2021-09-07,Zambia,Tunisia,Tunisia,Wahbi Khazri,8,False,True
+2021-09-07,Zambia,Tunisia,Tunisia,Anis Ben Slimane,90,False,False
+2021-10-06,Morocco,Guinea-Bissau,Morocco,Achraf Hakimi,31,False,False
+2021-10-06,Morocco,Guinea-Bissau,Morocco,Imran Louza,45,False,True
+2021-10-06,Morocco,Guinea-Bissau,Morocco,Ilias Chair,49,False,False
+2021-10-06,Morocco,Guinea-Bissau,Morocco,Ayoub El Kaabi,62,False,False
+2021-10-06,Morocco,Guinea-Bissau,Morocco,Munir El Haddadi,82,False,False
+2021-10-06,Sudan,Guinea,Guinea,Mohamed Bayo,56,False,False
+2021-10-06,Sudan,Guinea,Sudan,Seif Teiri,72,False,False
+2021-10-07,DR Congo,Madagascar,DR Congo,Chadrac Akolo,35,False,False
+2021-10-07,DR Congo,Madagascar,DR Congo,Dieumerci Mbokani,78,False,True
+2021-10-07,Equatorial Guinea,Zambia,Equatorial Guinea,Saúl Coco,35,False,False
+2021-10-07,Equatorial Guinea,Zambia,Equatorial Guinea,Emilio Nsue,88,False,False
+2021-10-07,Liberia,Cape Verde,Liberia,Van-Dave Harmon,45,False,False
+2021-10-07,Liberia,Cape Verde,Cape Verde,Jamiro Monteiro,52,False,False
+2021-10-07,Liberia,Cape Verde,Cape Verde,Garry Rodrigues,90,False,False
+2021-10-07,Mali,Kenya,Mali,Adama Traoré,8,False,False
+2021-10-07,Mali,Kenya,Mali,Ibrahima Koné,22,False,False
+2021-10-07,Mali,Kenya,Mali,Ibrahima Koné,36,False,False
+2021-10-07,Mali,Kenya,Mali,Ibrahima Koné,45,False,True
+2021-10-07,Mali,Kenya,Mali,Moussa Doumbia,85,False,False
+2021-10-07,Nigeria,Central African Republic,Central African Republic,Karl Namnganda,90,False,False
+2021-10-07,Rwanda,Uganda,Uganda,Fahad Bayo,41,False,False
+2021-10-07,Tanzania,Benin,Benin,Steve Mounié,72,False,False
+2021-10-07,Tunisia,Mauritania,Tunisia,Ellyes Skhiri,15,False,False
+2021-10-07,Tunisia,Mauritania,Tunisia,Wahbi Khazri,42,False,False
+2021-10-07,Tunisia,Mauritania,Tunisia,Seifeddine Jaziri,86,False,False
+2021-10-08,Algeria,Niger,Algeria,Riyad Mahrez,27,False,False
+2021-10-08,Algeria,Niger,Algeria,Youssouf Oumarou,47,True,False
+2021-10-08,Algeria,Niger,Niger,Daniel Sosah,50,False,False
+2021-10-08,Algeria,Niger,Algeria,Riyad Mahrez,60,False,True
+2021-10-08,Algeria,Niger,Algeria,Zakariya Souleymane,70,True,False
+2021-10-08,Algeria,Niger,Algeria,Islam Slimani,76,False,False
+2021-10-08,Algeria,Niger,Algeria,Islam Slimani,88,False,False
+2021-10-08,Angola,Gabon,Angola,Zini,25,False,False
+2021-10-08,Angola,Gabon,Angola,Ary Papel,56,False,False
+2021-10-08,Angola,Gabon,Gabon,Axel Méyé,83,False,False
+2021-10-08,Angola,Gabon,Angola,Jonathan Buatu,90,False,False
+2021-10-08,Cameroon,Mozambique,Cameroon,Eric Maxim Choupo-Moting,28,False,False
+2021-10-08,Cameroon,Mozambique,Cameroon,Eric Maxim Choupo-Moting,51,False,False
+2021-10-08,Cameroon,Mozambique,Cameroon,Karl Toko Ekambi,63,False,False
+2021-10-08,Cameroon,Mozambique,Mozambique,Geny Catamo,81,False,False
+2021-10-08,Djibouti,Burkina Faso,Burkina Faso,Abdoul Tapsoba,45,False,False
+2021-10-08,Djibouti,Burkina Faso,Burkina Faso,Abdoul Tapsoba,48,False,False
+2021-10-08,Djibouti,Burkina Faso,Burkina Faso,Issa Kaboré,51,False,False
+2021-10-08,Djibouti,Burkina Faso,Burkina Faso,Mohamed Konaté,60,False,False
+2021-10-08,Egypt,Libya,Egypt,Omar Marmoush,49,False,False
+2021-10-08,Malawi,Ivory Coast,Ivory Coast,Max Gradel,36,False,False
+2021-10-08,Malawi,Ivory Coast,Ivory Coast,Ibrahim Sangaré,85,False,False
+2021-10-08,Malawi,Ivory Coast,Ivory Coast,Jérémie Boga,90,False,False
+2021-10-09,Ethiopia,South Africa,South Africa,Teboho Mokoena,45,False,False
+2021-10-09,Ethiopia,South Africa,Ethiopia,Getaneh Kebede,67,False,False
+2021-10-09,Ethiopia,South Africa,South Africa,Mothobi Mvala,71,False,False
+2021-10-09,Ethiopia,South Africa,South Africa,Evidence Makgopa,90,False,False
+2021-10-09,Ghana,Zimbabwe,Ghana,Mohammed Kudus,5,False,False
+2021-10-09,Ghana,Zimbabwe,Zimbabwe,Knowledge Musona,49,False,True
+2021-10-09,Ghana,Zimbabwe,Ghana,Thomas Partey,66,False,False
+2021-10-09,Ghana,Zimbabwe,Ghana,André Ayew,87,False,False
+2021-10-09,Guinea,Sudan,Guinea,José Kanté,48,False,False
+2021-10-09,Guinea,Sudan,Sudan,Ahmed Al-Tash,64,False,False
+2021-10-09,Guinea,Sudan,Guinea,Mohamed Bayo,67,False,False
+2021-10-09,Guinea,Sudan,Sudan,Amir Kamal,88,False,False
+2021-10-09,Morocco,Guinea-Bissau,Morocco,Ayoub El Kaabi,10,False,False
+2021-10-09,Morocco,Guinea-Bissau,Morocco,Aymen Barkok,20,False,False
+2021-10-09,Morocco,Guinea-Bissau,Morocco,Ayoub El Kaabi,70,False,False
+2021-10-09,Senegal,Namibia,Senegal,Idrissa Gueye,10,False,False
+2021-10-09,Senegal,Namibia,Senegal,Famara Diédhiou,38,False,False
+2021-10-09,Senegal,Namibia,Senegal,Sadio Mané,54,False,False
+2021-10-09,Senegal,Namibia,Namibia,Joslin Kamatuka,75,False,False
+2021-10-09,Senegal,Namibia,Senegal,Keita Baldé,83,False,False
+2021-10-09,Togo,Congo,Congo,Alaixys Romao,21,True,False
+2021-10-09,Togo,Congo,Togo,Euloge Placca Fessou,56,False,False
+2021-10-10,Benin,Tanzania,Tanzania,Simon Msuva,6,False,False
+2021-10-10,Cape Verde,Liberia,Cape Verde,Ryan Mendes,90,False,False
+2021-10-10,Central African Republic,Nigeria,Nigeria,Leon Balogun,29,False,False
+2021-10-10,Central African Republic,Nigeria,Nigeria,Victor Osimhen,45,False,False
+2021-10-10,Kenya,Mali,Mali,Ibrahima Koné,55,False,False
+2021-10-10,Madagascar,DR Congo,Madagascar,Njiva Rakotoharimalala,1,False,False
+2021-10-10,Uganda,Rwanda,Uganda,Fahad Bayo,22,False,False
+2021-10-10,Zambia,Equatorial Guinea,Zambia,Fashion Sakala,65,False,False
+2021-10-10,Zambia,Equatorial Guinea,Equatorial Guinea,Federico Bikoro,82,False,False
+2021-10-11,Burkina Faso,Djibouti,Burkina Faso,Issoufou Dayo,30,False,False
+2021-10-11,Burkina Faso,Djibouti,Burkina Faso,Abdoul Tapsoba,63,False,False
+2021-10-11,Gabon,Angola,Gabon,Pierre-Emerick Aubameyang,74,False,False
+2021-10-11,Gabon,Angola,Gabon,Alex Moucketou-Moussounda,84,False,False
+2021-10-11,Ivory Coast,Malawi,Ivory Coast,Nicolas Pépé,2,False,False
+2021-10-11,Ivory Coast,Malawi,Malawi,Khuda Muyaba,20,False,False
+2021-10-11,Ivory Coast,Malawi,Ivory Coast,Franck Kessié,66,False,True
+2021-10-11,Libya,Egypt,Egypt,Ahmed Abou El Fotouh,39,False,False
+2021-10-11,Libya,Egypt,Egypt,Mostafa Mohamed,45,False,False
+2021-10-11,Libya,Egypt,Egypt,Ramadan Sobhi,72,False,False
+2021-10-11,Mozambique,Cameroon,Cameroon,Michael Ngadeu-Ngadjui,68,False,False
+2021-10-12,Congo,Togo,Togo,Euloge Placca Fessou,43,False,False
+2021-10-12,Congo,Togo,Congo,Guy Mbenza,71,False,False
+2021-10-12,Congo,Togo,Togo,Kévin Denkey,77,False,False
+2021-10-12,Morocco,Guinea,Morocco,Ayoub El Kaabi,21,False,False
+2021-10-12,Morocco,Guinea,Guinea,Mamadou Kané,31,False,False
+2021-10-12,Morocco,Guinea,Morocco,Selim Amallah,43,False,False
+2021-10-12,Morocco,Guinea,Morocco,Selim Amallah,65,False,False
+2021-10-12,Morocco,Guinea,Morocco,Sofiane Boufal,89,False,False
+2021-10-12,Namibia,Senegal,Senegal,Famara Diédhiou,22,False,False
+2021-10-12,Namibia,Senegal,Namibia,Peter Shalulile,27,False,False
+2021-10-12,Namibia,Senegal,Senegal,Famara Diédhiou,51,False,False
+2021-10-12,Namibia,Senegal,Senegal,Famara Diédhiou,84,False,False
+2021-10-12,Niger,Algeria,Algeria,Riyad Mahrez,21,False,False
+2021-10-12,Niger,Algeria,Algeria,Aïssa Mandi,33,False,False
+2021-10-12,Niger,Algeria,Algeria,Ismaël Bennacer,48,False,False
+2021-10-12,Niger,Algeria,Algeria,Baghdad Bounedjah,54,False,False
+2021-10-12,South Africa,Ethiopia,South Africa,Getaneh Kebede,11,True,False
+2021-10-12,Zimbabwe,Ghana,Ghana,Thomas Partey,31,False,False
+2021-11-11,Benin,Madagascar,Benin,Jodel Dossou,43,False,False
+2021-11-11,Benin,Madagascar,Benin,Steve Mounié,79,False,False
+2021-11-11,Congo,Namibia,Namibia,Peter Shalulile,42,False,False
+2021-11-11,Congo,Namibia,Congo,Guy Mbenza,54,False,False
+2021-11-11,Ethiopia,Ghana,Ghana,André Ayew,22,False,False
+2021-11-11,Ethiopia,Ghana,Ethiopia,Getaneh Kebede,72,False,False
+2021-11-11,Rwanda,Mali,Mali,Moussa Djenepo,19,False,False
+2021-11-11,Rwanda,Mali,Mali,Ibrahima Koné,21,False,False
+2021-11-11,Rwanda,Mali,Mali,Kalifa Coulibaly,87,False,False
+2021-11-11,South Africa,Zimbabwe,South Africa,Teboho Mokoena,26,False,False
+2021-11-11,Tanzania,DR Congo,DR Congo,Gaël Kakuta,6,False,False
+2021-11-11,Tanzania,DR Congo,DR Congo,Nathan Fasika,66,False,False
+2021-11-11,Tanzania,DR Congo,DR Congo,Ben Malango,85,False,False
+2021-11-11,Togo,Senegal,Togo,Pape Abou Cissé,45,True,False
+2021-11-11,Togo,Senegal,Senegal,Habib Diallo,90,False,False
+2021-11-11,Uganda,Kenya,Kenya,Michael Olunga,62,False,False
+2021-11-11,Uganda,Kenya,Uganda,Fahad Bayo,89,False,False
+2021-11-12,Angola,Egypt,Angola,Hélder Costa,25,False,False
+2021-11-12,Angola,Egypt,Angola,M'Bala Nzola,35,False,True
+2021-11-12,Angola,Egypt,Egypt,Mohamed Elneny,45,False,False
+2021-11-12,Angola,Egypt,Egypt,Akram Tawfik,59,False,False
+2021-11-12,Burkina Faso,Niger,Niger,Youssouf Oumarou,34,False,True
+2021-11-12,Burkina Faso,Niger,Burkina Faso,Issoufou Dayo,55,False,True
+2021-11-12,Djibouti,Algeria,Algeria,Youcef Belaïli,29,False,False
+2021-11-12,Djibouti,Algeria,Algeria,Saïd Benrahma,40,False,False
+2021-11-12,Djibouti,Algeria,Algeria,Sofiane Feghouli,42,False,False
+2021-11-12,Djibouti,Algeria,Algeria,Islam Slimani,87,False,False
+2021-11-12,Gabon,Libya,Gabon,Pierre-Emerick Aubameyang,54,False,True
+2021-11-12,Morocco,Sudan,Morocco,Ryan Mmaee,3,False,False
+2021-11-12,Morocco,Sudan,Morocco,Ryan Mmaee,61,False,False
+2021-11-12,Morocco,Sudan,Morocco,Imran Louza,90,False,False
+2021-11-13,Cape Verde,Central African Republic,Central African Republic,Isaac Ngoma,11,False,False
+2021-11-13,Cape Verde,Central African Republic,Cape Verde,Júlio Tavares,51,False,False
+2021-11-13,Cape Verde,Central African Republic,Cape Verde,Stopira,75,False,False
+2021-11-13,Equatorial Guinea,Tunisia,Equatorial Guinea,Pablo Ganet,84,False,False
+2021-11-13,Ivory Coast,Mozambique,Ivory Coast,Max Gradel,10,False,False
+2021-11-13,Ivory Coast,Mozambique,Ivory Coast,Maxwel Cornet,61,False,False
+2021-11-13,Ivory Coast,Mozambique,Ivory Coast,Jean Michaël Seri,90,False,False
+2021-11-13,Liberia,Nigeria,Nigeria,Victor Osimhen,15,False,True
+2021-11-13,Liberia,Nigeria,Nigeria,Ahmed Musa,90,False,True
+2021-11-13,Malawi,Cameroon,Cameroon,Vincent Aboubakar,22,False,True
+2021-11-13,Malawi,Cameroon,Cameroon,André-Frank Zambo Anguissa,42,False,False
+2021-11-13,Malawi,Cameroon,Cameroon,Christian Bassogog,85,False,False
+2021-11-13,Malawi,Cameroon,Cameroon,Christian Bassogog,87,False,False
+2021-11-13,Zambia,Mauritania,Zambia,Patson Daka,34,False,False
+2021-11-13,Zambia,Mauritania,Zambia,Fashion Sakala,37,False,False
+2021-11-13,Zambia,Mauritania,Zambia,Fashion Sakala,45,False,True
+2021-11-13,Zambia,Mauritania,Zambia,Fashion Sakala,63,False,False
+2021-11-14,DR Congo,Benin,DR Congo,Dieumerci Mbokani,10,False,True
+2021-11-14,DR Congo,Benin,DR Congo,Ben Malango,74,False,False
+2021-11-14,Ghana,South Africa,Ghana,André Ayew,33,False,True
+2021-11-14,Madagascar,Tanzania,Tanzania,Simon Msuva,25,False,False
+2021-11-14,Madagascar,Tanzania,Madagascar,Hakim Abdallah,74,False,False
+2021-11-14,Mali,Uganda,Mali,Kalifa Coulibaly,19,False,False
+2021-11-14,Senegal,Congo,Senegal,Ismaïla Sarr,14,False,False
+2021-11-14,Senegal,Congo,Senegal,Ismaïla Sarr,24,False,False
+2021-11-14,Zimbabwe,Ethiopia,Zimbabwe,Kudakwashe Mahachi,39,False,False
+2021-11-14,Zimbabwe,Ethiopia,Ethiopia,Abubeker Nassir,86,False,False
+2021-11-15,Kenya,Rwanda,Kenya,Michael Olunga,2,False,False
+2021-11-15,Kenya,Rwanda,Kenya,Richard Odada,15,False,True
+2021-11-15,Kenya,Rwanda,Rwanda,Olivier Niyonzima,66,False,False
+2021-11-15,Namibia,Togo,Togo,Euloge Placca Fessou,88,False,False
+2021-11-15,Niger,Djibouti,Niger,Victorien Adebayor,14,False,False
+2021-11-15,Niger,Djibouti,Djibouti,Youssouf Abdi Ahmed,33,False,False
+2021-11-15,Niger,Djibouti,Niger,Victorien Adebayor,36,False,False
+2021-11-15,Niger,Djibouti,Niger,Mohamed Wonkoye,62,False,False
+2021-11-15,Niger,Djibouti,Niger,Daniel Sosah,64,False,False
+2021-11-15,Niger,Djibouti,Niger,Victorien Adebayor,75,False,False
+2021-11-15,Niger,Djibouti,Djibouti,Yabe Siad Isman,84,False,False
+2021-11-15,Niger,Djibouti,Niger,Issa Djibrilla,85,False,False
+2021-11-15,Niger,Djibouti,Niger,Issa Djibrilla,87,False,False
+2021-11-16,Algeria,Burkina Faso,Algeria,Riyad Mahrez,21,False,False
+2021-11-16,Algeria,Burkina Faso,Burkina Faso,Zakaria Sanogo,37,False,False
+2021-11-16,Algeria,Burkina Faso,Algeria,Sofiane Feghouli,68,False,False
+2021-11-16,Algeria,Burkina Faso,Burkina Faso,Issoufou Dayo,84,False,True
+2021-11-16,Cameroon,Ivory Coast,Cameroon,Karl Toko Ekambi,21,False,False
+2021-11-16,Egypt,Gabon,Egypt,Mohamed Magdy,4,False,True
+2021-11-16,Egypt,Gabon,Gabon,Jim Allevinah,54,False,False
+2021-11-16,Egypt,Gabon,Egypt,Johann Obiang,75,True,False
+2021-11-16,Liberia,Central African Republic,Liberia,Marcus Macauley,2,False,False
+2021-11-16,Liberia,Central African Republic,Liberia,Peter Wilson,8,False,False
+2021-11-16,Liberia,Central African Republic,Central African Republic,Isaac Ngoma,61,False,False
+2021-11-16,Liberia,Central African Republic,Liberia,Peter Wilson,74,False,False
+2021-11-16,Libya,Angola,Libya,Sanad Al Warfali,49,False,True
+2021-11-16,Libya,Angola,Angola,Zini,81,False,False
+2021-11-16,Mauritania,Equatorial Guinea,Mauritania,Aboubakar Kamara,22,False,False
+2021-11-16,Mauritania,Equatorial Guinea,Equatorial Guinea,Saúl Coco,59,False,False
+2021-11-16,Morocco,Guinea,Morocco,Ryan Mmaee,21,False,True
+2021-11-16,Morocco,Guinea,Morocco,Ryan Mmaee,29,False,False
+2021-11-16,Morocco,Guinea,Morocco,Ayoub El Kaabi,60,False,False
+2021-11-16,Mozambique,Malawi,Mozambique,Limbikani Mzava,51,True,False
+2021-11-16,Nigeria,Cape Verde,Nigeria,Victor Osimhen,1,False,False
+2021-11-16,Nigeria,Cape Verde,Cape Verde,Stopira,5,False,False
+2021-11-16,Tunisia,Zambia,Tunisia,Aïssa Laïdouni,18,False,False
+2021-11-16,Tunisia,Zambia,Tunisia,Mohamed Dräger,31,False,False
+2021-11-16,Tunisia,Zambia,Tunisia,Ali Maâloul,43,False,False
+2021-11-16,Tunisia,Zambia,Zambia,Fashion Sakala,80,False,False
+2022-01-09,Cameroon,Burkina Faso,Burkina Faso,Gustavo Sangaré,24,False,False
+2022-01-09,Cameroon,Burkina Faso,Cameroon,Vincent Aboubakar,40,False,True
+2022-01-09,Cameroon,Burkina Faso,Cameroon,Vincent Aboubakar,45,False,True
+2022-01-09,Ethiopia,Cape Verde,Cape Verde,Júlio Tavares,45,False,False
+2022-01-10,Comoros,Gabon,Gabon,Aaron Boupendza,16,False,False
+2022-01-10,Guinea,Malawi,Guinea,Issiaga Sylla,35,False,False
+2022-01-10,Morocco,Ghana,Morocco,Sofiane Boufal,83,False,False
+2022-01-10,Senegal,Zimbabwe,Senegal,Sadio Mané,90,False,True
+2022-01-11,Nigeria,Egypt,Nigeria,Kelechi Iheanacho,30,False,False
+2022-01-12,Equatorial Guinea,Ivory Coast,Ivory Coast,Max Gradel,5,False,False
+2022-01-12,Mauritania,Gambia,Gambia,Ablie Jallow,10,False,False
+2022-01-12,Tunisia,Mali,Mali,Ibrahima Koné,48,False,True
+2022-01-13,Cameroon,Ethiopia,Ethiopia,Dawa Hotessa,4,False,False
+2022-01-13,Cameroon,Ethiopia,Cameroon,Karl Toko Ekambi,8,False,False
+2022-01-13,Cameroon,Ethiopia,Cameroon,Vincent Aboubakar,53,False,False
+2022-01-13,Cameroon,Ethiopia,Cameroon,Vincent Aboubakar,55,False,False
+2022-01-13,Cameroon,Ethiopia,Cameroon,Karl Toko Ekambi,68,False,False
+2022-01-13,Cape Verde,Burkina Faso,Burkina Faso,Hassane Bandé,39,False,False
+2022-01-14,Gabon,Ghana,Ghana,André Ayew,18,False,False
+2022-01-14,Gabon,Ghana,Gabon,Jim Allevinah,88,False,False
+2022-01-14,Malawi,Zimbabwe,Zimbabwe,Ishmael Wadi,38,False,False
+2022-01-14,Malawi,Zimbabwe,Malawi,Gabadinho Mhango,43,False,False
+2022-01-14,Malawi,Zimbabwe,Malawi,Gabadinho Mhango,58,False,False
+2022-01-14,Morocco,Comoros,Morocco,Selim Amallah,16,False,False
+2022-01-14,Morocco,Comoros,Morocco,Zakaria Aboukhlal,88,False,False
+2022-01-15,Guinea-Bissau,Egypt,Egypt,Mohamed Salah,69,False,False
+2022-01-15,Nigeria,Sudan,Nigeria,Samuel Chukwueze,3,False,False
+2022-01-15,Nigeria,Sudan,Nigeria,Taiwo Awoniyi,45,False,False
+2022-01-15,Nigeria,Sudan,Nigeria,Moses Simon,46,False,False
+2022-01-15,Nigeria,Sudan,Sudan,Walieldin Khedr,70,False,True
+2022-01-16,Algeria,Equatorial Guinea,Equatorial Guinea,Esteban Obiang,70,False,False
+2022-01-16,Gambia,Mali,Mali,Ibrahima Koné,79,False,True
+2022-01-16,Gambia,Mali,Gambia,Musa Barrow,90,False,True
+2022-01-16,Ivory Coast,Sierra Leone,Ivory Coast,Sébastien Haller,25,False,False
+2022-01-16,Ivory Coast,Sierra Leone,Sierra Leone,Musa Noah Kamara,55,False,False
+2022-01-16,Ivory Coast,Sierra Leone,Ivory Coast,Nicolas Pépé,65,False,False
+2022-01-16,Ivory Coast,Sierra Leone,Sierra Leone,Alhaji Kamara,90,False,False
+2022-01-16,Tunisia,Mauritania,Tunisia,Hamza Mathlouthi,4,False,False
+2022-01-16,Tunisia,Mauritania,Tunisia,Wahbi Khazri,9,False,False
+2022-01-16,Tunisia,Mauritania,Tunisia,Wahbi Khazri,64,False,False
+2022-01-16,Tunisia,Mauritania,Tunisia,Seifeddine Jaziri,66,False,False
+2022-01-17,Burkina Faso,Ethiopia,Burkina Faso,Cyrille Bayala,25,False,False
+2022-01-17,Burkina Faso,Ethiopia,Ethiopia,Getaneh Kebede,52,False,True
+2022-01-17,Cameroon,Cape Verde,Cameroon,Vincent Aboubakar,39,False,False
+2022-01-17,Cameroon,Cape Verde,Cape Verde,Garry Rodrigues,53,False,False
+2022-01-18,Gabon,Morocco,Gabon,Jim Allevinah,21,False,False
+2022-01-18,Gabon,Morocco,Morocco,Sofiane Boufal,74,False,True
+2022-01-18,Gabon,Morocco,Gabon,Nayef Aguerd,81,True,False
+2022-01-18,Gabon,Morocco,Morocco,Achraf Hakimi,84,False,False
+2022-01-18,Ghana,Comoros,Comoros,El Fardou Ben Nabouhane,4,False,False
+2022-01-18,Ghana,Comoros,Comoros,Ahmed Mogni,62,False,False
+2022-01-18,Ghana,Comoros,Ghana,Richmond Boakye,64,False,False
+2022-01-18,Ghana,Comoros,Ghana,Alexander Djiku,77,False,False
+2022-01-18,Ghana,Comoros,Comoros,Ahmed Mogni,85,False,False
+2022-01-18,Zimbabwe,Guinea,Zimbabwe,Knowledge Musona,26,False,False
+2022-01-18,Zimbabwe,Guinea,Zimbabwe,Kudakwashe Mahachi,43,False,False
+2022-01-18,Zimbabwe,Guinea,Guinea,Naby Keïta,49,False,False
+2022-01-19,Egypt,Sudan,Egypt,Mohamed Abdelmonem,35,False,False
+2022-01-19,Guinea-Bissau,Nigeria,Nigeria,Umar Sadiq,56,False,False
+2022-01-19,Guinea-Bissau,Nigeria,Nigeria,William Troost-Ekong,75,False,False
+2022-01-20,Gambia,Tunisia,Gambia,Ablie Jallow,90,False,False
+2022-01-20,Ivory Coast,Algeria,Ivory Coast,Franck Kessié,22,False,False
+2022-01-20,Ivory Coast,Algeria,Ivory Coast,Ibrahim Sangaré,39,False,False
+2022-01-20,Ivory Coast,Algeria,Ivory Coast,Nicolas Pépé,54,False,False
+2022-01-20,Ivory Coast,Algeria,Algeria,Sofiane Bendebka,73,False,False
+2022-01-20,Mali,Mauritania,Mali,Massadio Haïdara,2,False,False
+2022-01-20,Mali,Mauritania,Mali,Ibrahima Koné,49,False,True
+2022-01-20,Sierra Leone,Equatorial Guinea,Equatorial Guinea,Pablo Ganet,38,False,False
+2022-01-23,Burkina Faso,Gabon,Burkina Faso,Bertrand Traoré,28,False,False
+2022-01-23,Burkina Faso,Gabon,Gabon,Adama Guira,90,True,False
+2022-01-23,Nigeria,Tunisia,Tunisia,Youssef Msakni,47,False,False
+2022-01-24,Cameroon,Comoros,Cameroon,Karl Toko Ekambi,29,False,False
+2022-01-24,Cameroon,Comoros,Cameroon,Vincent Aboubakar,70,False,False
+2022-01-24,Cameroon,Comoros,Comoros,Youssouf M'Changama,81,False,False
+2022-01-24,Guinea,Gambia,Gambia,Musa Barrow,71,False,False
+2022-01-25,Morocco,Malawi,Malawi,Gabadinho Mhango,7,False,False
+2022-01-25,Morocco,Malawi,Morocco,Youssef En-Nesyri,45,False,False
+2022-01-25,Morocco,Malawi,Morocco,Achraf Hakimi,70,False,False
+2022-01-25,Senegal,Cape Verde,Senegal,Sadio Mané,63,False,False
+2022-01-25,Senegal,Cape Verde,Senegal,Bamba Dieng,90,False,False
+2022-01-29,Burkina Faso,Tunisia,Burkina Faso,Dango Ouattara,45,False,False
+2022-01-29,Cameroon,Gambia,Cameroon,Karl Toko Ekambi,50,False,False
+2022-01-29,Cameroon,Gambia,Cameroon,Karl Toko Ekambi,57,False,False
+2022-01-30,Egypt,Morocco,Morocco,Sofiane Boufal,7,False,True
+2022-01-30,Egypt,Morocco,Egypt,Mohamed Salah,53,False,False
+2022-01-30,Egypt,Morocco,Egypt,Trézéguet,100,False,False
+2022-01-30,Senegal,Equatorial Guinea,Senegal,Famara Diédhiou,28,False,False
+2022-01-30,Senegal,Equatorial Guinea,Equatorial Guinea,Jannick Buyla,57,False,False
+2022-01-30,Senegal,Equatorial Guinea,Senegal,Cheikhou Kouyaté,68,False,False
+2022-01-30,Senegal,Equatorial Guinea,Senegal,Ismaïla Sarr,79,False,False
+2022-02-02,Burkina Faso,Senegal,Senegal,Abdou Diallo,70,False,False
+2022-02-02,Burkina Faso,Senegal,Senegal,Idrissa Gueye,76,False,False
+2022-02-02,Burkina Faso,Senegal,Burkina Faso,Blati Touré,82,False,False
+2022-02-02,Burkina Faso,Senegal,Senegal,Sadio Mané,87,False,False
+2022-02-05,Cameroon,Burkina Faso,Burkina Faso,Steeve Yago,24,False,False
+2022-02-05,Cameroon,Burkina Faso,Burkina Faso,André Onana,43,True,False
+2022-02-05,Cameroon,Burkina Faso,Burkina Faso,Djibril Ouattara,49,False,False
+2022-02-05,Cameroon,Burkina Faso,Cameroon,Stéphane Bahoken,71,False,False
+2022-02-05,Cameroon,Burkina Faso,Cameroon,Vincent Aboubakar,85,False,False
+2022-02-05,Cameroon,Burkina Faso,Cameroon,Vincent Aboubakar,87,False,False
+2022-03-25,Cameroon,Algeria,Algeria,Islam Slimani,40,False,False
+2022-03-25,DR Congo,Morocco,DR Congo,Yoane Wissa,12,False,False
+2022-03-25,DR Congo,Morocco,Morocco,Tarik Tissoudali,76,False,False
+2022-03-25,Egypt,Senegal,Egypt,Saliou Ciss,4,True,False
+2022-03-25,Mali,Tunisia,Tunisia,Moussa Sissako,36,True,False
+2022-03-29,Algeria,Cameroon,Cameroon,Eric Maxim Choupo-Moting,22,False,False
+2022-03-29,Algeria,Cameroon,Algeria,Ahmed Touba,118,False,False
+2022-03-29,Algeria,Cameroon,Cameroon,Karl Toko Ekambi,120,False,False
+2022-03-29,Morocco,DR Congo,Morocco,Azzedine Ounahi,21,False,False
+2022-03-29,Morocco,DR Congo,Morocco,Tarik Tissoudali,45,False,False
+2022-03-29,Morocco,DR Congo,Morocco,Azzedine Ounahi,54,False,False
+2022-03-29,Morocco,DR Congo,Morocco,Achraf Hakimi,69,False,False
+2022-03-29,Morocco,DR Congo,DR Congo,Ben Malango,77,False,False
+2022-03-29,Nigeria,Ghana,Ghana,Thomas Partey,10,False,False
+2022-03-29,Nigeria,Ghana,Nigeria,William Troost-Ekong,22,False,True
+2022-03-29,Senegal,Egypt,Senegal,Boulaye Dia,3,False,False
+2022-11-21,Senegal,Netherlands,Netherlands,Cody Gakpo,84,False,False
+2022-11-21,Senegal,Netherlands,Netherlands,Davy Klaassen,90,False,False
+2022-11-24,Portugal,Ghana,Portugal,Cristiano Ronaldo,65,False,True
+2022-11-24,Portugal,Ghana,Ghana,André Ayew,73,False,False
+2022-11-24,Portugal,Ghana,Portugal,João Félix,78,False,False
+2022-11-24,Portugal,Ghana,Portugal,Rafael Leão,80,False,False
+2022-11-24,Portugal,Ghana,Ghana,Osman Bukari,89,False,False
+2022-11-24,Switzerland,Cameroon,Switzerland,Breel Embolo,48,False,False
+2022-11-25,Qatar,Senegal,Senegal,Boulaye Dia,41,False,False
+2022-11-25,Qatar,Senegal,Senegal,Famara Diédhiou,48,False,False
+2022-11-25,Qatar,Senegal,Qatar,Mohammed Muntari,78,False,False
+2022-11-25,Qatar,Senegal,Senegal,Bamba Dieng,84,False,False
+2022-11-26,Tunisia,Australia,Australia,Mitchell Duke,23,False,False
+2022-11-27,Belgium,Morocco,Morocco,Romain Saïss,73,False,False
+2022-11-27,Belgium,Morocco,Morocco,Zakaria Aboukhlal,90,False,False
+2022-11-28,Cameroon,Serbia,Cameroon,Jean-Charles Castelletto,29,False,False
+2022-11-28,Cameroon,Serbia,Serbia,Strahinja Pavlović,45,False,False
+2022-11-28,Cameroon,Serbia,Serbia,Sergej Milinković-Savić,45,False,False
+2022-11-28,Cameroon,Serbia,Serbia,Aleksandar Mitrović,53,False,False
+2022-11-28,Cameroon,Serbia,Cameroon,Vincent Aboubakar,63,False,False
+2022-11-28,Cameroon,Serbia,Cameroon,Eric Maxim Choupo-Moting,66,False,False
+2022-11-28,South Korea,Ghana,Ghana,Mohammed Salisu,24,False,False
+2022-11-28,South Korea,Ghana,Ghana,Mohammed Kudus,34,False,False
+2022-11-28,South Korea,Ghana,South Korea,Cho Gue-sung,58,False,False
+2022-11-28,South Korea,Ghana,South Korea,Cho Gue-sung,61,False,False
+2022-11-28,South Korea,Ghana,Ghana,Mohammed Kudus,68,False,False
+2022-11-29,Ecuador,Senegal,Senegal,Ismaïla Sarr,44,False,True
+2022-11-29,Ecuador,Senegal,Ecuador,Moisés Caicedo,67,False,False
+2022-11-29,Ecuador,Senegal,Senegal,Kalidou Koulibaly,70,False,False
+2022-11-30,Tunisia,France,Tunisia,Wahbi Khazri,58,False,False
+2022-12-01,Canada,Morocco,Morocco,Hakim Ziyech,4,False,False
+2022-12-01,Canada,Morocco,Morocco,Youssef En-Nesyri,23,False,False
+2022-12-01,Canada,Morocco,Canada,Nayef Aguerd,40,True,False
+2022-12-02,Cameroon,Brazil,Cameroon,Vincent Aboubakar,90,False,False
+2022-12-02,Ghana,Uruguay,Uruguay,Giorgian de Arrascaeta,26,False,False
+2022-12-02,Ghana,Uruguay,Uruguay,Giorgian de Arrascaeta,32,False,False
+2022-12-04,England,Senegal,England,Jordan Henderson,38,False,False
+2022-12-04,England,Senegal,England,Harry Kane,45,False,False
+2022-12-04,England,Senegal,England,Bukayo Saka,57,False,False
+2022-12-10,Morocco,Portugal,Morocco,Youssef En-Nesyri,42,False,False
+2022-12-14,France,Morocco,France,Théo Hernandez,5,False,False
+2022-12-14,France,Morocco,France,Randal Kolo Muani,79,False,False
+2022-12-17,Croatia,Morocco,Croatia,Joško Gvardiol,7,False,False
+2022-12-17,Croatia,Morocco,Morocco,Achraf Dari,9,False,False
+2022-12-17,Croatia,Morocco,Croatia,Mislav Oršić,42,False,False
+2024-01-13,Ivory Coast,Guinea-Bissau,Ivory Coast,Seko Fofana,4,False,False
+2024-01-13,Ivory Coast,Guinea-Bissau,Ivory Coast,Jean-Philippe Krasso,58,False,False
+2024-01-14,Egypt,Mozambique,Egypt,Mostafa Mohamed,2,False,False
+2024-01-14,Egypt,Mozambique,Mozambique,Witi,55,False,False
+2024-01-14,Egypt,Mozambique,Mozambique,Clésio,58,False,False
+2024-01-14,Egypt,Mozambique,Egypt,Mohamed Salah,90,False,True
+2024-01-14,Ghana,Cape Verde,Cape Verde,Jamiro Monteiro,17,False,False
+2024-01-14,Ghana,Cape Verde,Ghana,Alexander Djiku,56,False,False
+2024-01-14,Ghana,Cape Verde,Cape Verde,Garry Rodrigues,90,False,False
+2024-01-14,Nigeria,Equatorial Guinea,Equatorial Guinea,Iban Salvador,36,False,False
+2024-01-14,Nigeria,Equatorial Guinea,Nigeria,Victor Osimhen,38,False,False
+2024-01-15,Algeria,Angola,Algeria,Baghdad Bounedjah,18,False,False
+2024-01-15,Algeria,Angola,Angola,Mabululu,68,False,True
+2024-01-15,Cameroon,Guinea,Guinea,Mohamed Bayo,10,False,False
+2024-01-15,Cameroon,Guinea,Cameroon,Frank Magri,51,False,False
+2024-01-15,Senegal,Gambia,Senegal,Pape Gueye,4,False,False
+2024-01-15,Senegal,Gambia,Senegal,Lamine Camara,52,False,False
+2024-01-15,Senegal,Gambia,Senegal,Lamine Camara,86,False,False
+2024-01-16,Burkina Faso,Mauritania,Burkina Faso,Bertrand Traoré,90,False,True
+2024-01-16,Mali,South Africa,Mali,Hamari Traoré,60,False,False
+2024-01-16,Mali,South Africa,Mali,Lassine Sinayoko,66,False,False
+2024-01-16,Tunisia,Namibia,Namibia,Deon Hotto,88,False,False
+2024-01-17,DR Congo,Zambia,Zambia,Kings Kangwa,23,False,False
+2024-01-17,DR Congo,Zambia,DR Congo,Yoane Wissa,27,False,False
+2024-01-17,Morocco,Tanzania,Morocco,Romain Saïss,30,False,False
+2024-01-17,Morocco,Tanzania,Morocco,Azzedine Ounahi,77,False,False
+2024-01-17,Morocco,Tanzania,Morocco,Youssef En-Nesyri,80,False,False
+2024-01-18,Egypt,Ghana,Ghana,Mohammed Kudus,45,False,False
+2024-01-18,Egypt,Ghana,Egypt,Omar Marmoush,69,False,False
+2024-01-18,Egypt,Ghana,Ghana,Mohammed Kudus,71,False,False
+2024-01-18,Egypt,Ghana,Egypt,Mostafa Mohamed,74,False,False
+2024-01-18,Equatorial Guinea,Guinea-Bissau,Equatorial Guinea,Emilio Nsue,21,False,False
+2024-01-18,Equatorial Guinea,Guinea-Bissau,Guinea-Bissau,Esteban Obiang,37,True,False
+2024-01-18,Equatorial Guinea,Guinea-Bissau,Equatorial Guinea,Josete Miranda,46,False,False
+2024-01-18,Equatorial Guinea,Guinea-Bissau,Equatorial Guinea,Emilio Nsue,51,False,False
+2024-01-18,Equatorial Guinea,Guinea-Bissau,Equatorial Guinea,Emilio Nsue,61,False,False
+2024-01-18,Equatorial Guinea,Guinea-Bissau,Guinea-Bissau,Zé Turbo,90,False,False
+2024-01-18,Ivory Coast,Nigeria,Nigeria,William Troost-Ekong,55,False,True
+2024-01-19,Cape Verde,Mozambique,Cape Verde,Bebé,32,False,False
+2024-01-19,Cape Verde,Mozambique,Cape Verde,Ryan Mendes,51,False,False
+2024-01-19,Cape Verde,Mozambique,Cape Verde,Kevin Pina,69,False,False
+2024-01-19,Guinea,Gambia,Guinea,Aguibou Camara,69,False,False
+2024-01-19,Senegal,Cameroon,Senegal,Ismaïla Sarr,16,False,False
+2024-01-19,Senegal,Cameroon,Senegal,Habib Diallo,71,False,False
+2024-01-19,Senegal,Cameroon,Cameroon,Jean-Charles Castelletto,83,False,False
+2024-01-19,Senegal,Cameroon,Senegal,Sadio Mané,90,False,False
+2024-01-20,Algeria,Burkina Faso,Burkina Faso,Mohamed Konaté,45,False,False
+2024-01-20,Algeria,Burkina Faso,Algeria,Baghdad Bounedjah,51,False,False
+2024-01-20,Algeria,Burkina Faso,Burkina Faso,Bertrand Traoré,71,False,True
+2024-01-20,Algeria,Burkina Faso,Algeria,Baghdad Bounedjah,90,False,False
+2024-01-20,Mauritania,Angola,Angola,Gelson Dala,30,False,False
+2024-01-20,Mauritania,Angola,Mauritania,Sidi Bouna Amar,43,False,False
+2024-01-20,Mauritania,Angola,Angola,Gelson Dala,50,False,False
+2024-01-20,Mauritania,Angola,Angola,Gilberto,53,False,False
+2024-01-20,Mauritania,Angola,Mauritania,Aboubakary Koita,58,False,False
+2024-01-20,Tunisia,Mali,Mali,Lassine Sinayoko,10,False,False
+2024-01-20,Tunisia,Mali,Tunisia,Hamza Rafia,20,False,False
+2024-01-21,Morocco,DR Congo,Morocco,Achraf Hakimi,6,False,False
+2024-01-21,Morocco,DR Congo,DR Congo,Silas Katompa Mvumpa,76,False,False
+2024-01-21,South Africa,Namibia,South Africa,Percy Tau,14,False,True
+2024-01-21,South Africa,Namibia,South Africa,Themba Zwane,25,False,False
+2024-01-21,South Africa,Namibia,South Africa,Themba Zwane,40,False,False
+2024-01-21,South Africa,Namibia,South Africa,Thapelo Maseko,75,False,False
+2024-01-21,Zambia,Tanzania,Tanzania,Simon Msuva,11,False,False
+2024-01-21,Zambia,Tanzania,Zambia,Patson Daka,88,False,False
+2024-01-22,Cape Verde,Egypt,Cape Verde,Gilson Tavares,45,False,False
+2024-01-22,Cape Verde,Egypt,Egypt,Trézéguet,50,False,False
+2024-01-22,Cape Verde,Egypt,Cape Verde,Bryan Teixeira,90,False,False
+2024-01-22,Cape Verde,Egypt,Egypt,Mostafa Mohamed,90,False,False
+2024-01-22,Guinea-Bissau,Nigeria,Nigeria,Opa Sanganté,36,True,False
+2024-01-22,Ivory Coast,Equatorial Guinea,Equatorial Guinea,Emilio Nsue,42,False,False
+2024-01-22,Ivory Coast,Equatorial Guinea,Equatorial Guinea,Pablo Ganet,73,False,False
+2024-01-22,Ivory Coast,Equatorial Guinea,Equatorial Guinea,Emilio Nsue,75,False,False
+2024-01-22,Ivory Coast,Equatorial Guinea,Equatorial Guinea,Jannick Buyla,88,False,False
+2024-01-22,Mozambique,Ghana,Ghana,Jordan Ayew,15,False,True
+2024-01-22,Mozambique,Ghana,Ghana,Jordan Ayew,70,False,True
+2024-01-22,Mozambique,Ghana,Mozambique,Geny Catamo,90,False,True
+2024-01-22,Mozambique,Ghana,Mozambique,Reinildo Mandava,90,False,False
+2024-01-23,Angola,Burkina Faso,Angola,Mabululu,36,False,False
+2024-01-23,Angola,Burkina Faso,Angola,Zini,90,False,False
+2024-01-23,Gambia,Cameroon,Cameroon,Karl Toko Ekambi,56,False,False
+2024-01-23,Gambia,Cameroon,Gambia,Ablie Jallow,72,False,False
+2024-01-23,Gambia,Cameroon,Gambia,Ebrima Colley,85,False,False
+2024-01-23,Gambia,Cameroon,Cameroon,James Gomez,87,True,False
+2024-01-23,Gambia,Cameroon,Cameroon,Christopher Wooh,90,False,False
+2024-01-23,Guinea,Senegal,Senegal,Abdoulaye Seck,61,False,False
+2024-01-23,Guinea,Senegal,Senegal,Iliman Ndiaye,90,False,False
+2024-01-23,Mauritania,Algeria,Mauritania,Mohamed Dellahi Yali,37,False,False
+2024-01-24,Zambia,Morocco,Morocco,Hakim Ziyech,37,False,False
+2024-01-27,Angola,Namibia,Angola,Gelson Dala,38,False,False
+2024-01-27,Angola,Namibia,Angola,Gelson Dala,42,False,False
+2024-01-27,Angola,Namibia,Angola,Mabululu,66,False,False
+2024-01-27,Nigeria,Cameroon,Nigeria,Ademola Lookman,36,False,False
+2024-01-27,Nigeria,Cameroon,Nigeria,Ademola Lookman,90,False,False
+2024-01-28,Egypt,DR Congo,DR Congo,Meschak Elia,37,False,False
+2024-01-28,Egypt,DR Congo,Egypt,Mostafa Mohamed,45,False,True
+2024-01-28,Equatorial Guinea,Guinea,Guinea,Mohamed Bayo,90,False,False
+2024-01-29,Cape Verde,Mauritania,Cape Verde,Ryan Mendes,88,False,True
+2024-01-29,Ivory Coast,Senegal,Senegal,Habib Diallo,4,False,False
+2024-01-29,Ivory Coast,Senegal,Ivory Coast,Franck Kessié,86,False,True
+2024-01-30,Mali,Burkina Faso,Mali,Edmond Tapsoba,3,True,False
+2024-01-30,Mali,Burkina Faso,Mali,Lassine Sinayoko,47,False,False
+2024-01-30,Mali,Burkina Faso,Burkina Faso,Bertrand Traoré,57,False,True
+2024-01-30,Morocco,South Africa,South Africa,Evidence Makgopa,57,False,False
+2024-01-30,Morocco,South Africa,South Africa,Teboho Mokoena,90,False,False
+2024-02-02,DR Congo,Guinea,Guinea,Mohamed Bayo,21,False,True
+2024-02-02,DR Congo,Guinea,DR Congo,Chancel Mbemba,27,False,False
+2024-02-02,DR Congo,Guinea,DR Congo,Yoane Wissa,65,False,True
+2024-02-02,DR Congo,Guinea,DR Congo,Arthur Masuaku,82,False,False
+2024-02-02,Nigeria,Angola,Nigeria,Ademola Lookman,41,False,False
+2024-02-03,Ivory Coast,Mali,Mali,Nene Dorgeles,71,False,False
+2024-02-03,Ivory Coast,Mali,Ivory Coast,Simon Adingra,90,False,False
+2024-02-03,Ivory Coast,Mali,Ivory Coast,Oumar Diakité,120,False,False
+2024-02-07,Ivory Coast,DR Congo,Ivory Coast,Sébastien Haller,65,False,False
+2024-02-07,Nigeria,South Africa,Nigeria,William Troost-Ekong,67,False,True
+2024-02-07,Nigeria,South Africa,South Africa,Teboho Mokoena,90,False,True
+2024-02-11,Ivory Coast,Nigeria,Nigeria,William Troost-Ekong,38,False,False
+2024-02-11,Ivory Coast,Nigeria,Ivory Coast,Franck Kessié,62,False,False
+2024-02-11,Ivory Coast,Nigeria,Ivory Coast,Sébastien Haller,81,False,False
